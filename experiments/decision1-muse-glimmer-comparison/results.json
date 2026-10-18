@@ -1,0 +1,496 @@
+{
+  "n": 487,
+  "phase_scores": {
+    "decision": {
+      "original": {
+        "n": 487,
+        "correct": 457,
+        "accuracy": 0.9383983572895277,
+        "invalid": 0
+      },
+      "swapped": {
+        "n": 487,
+        "correct": 455,
+        "accuracy": 0.9342915811088296,
+        "invalid": 0
+      }
+    },
+    "muse": {
+      "original": {
+        "n": 487,
+        "correct": 454,
+        "accuracy": 0.9322381930184805,
+        "invalid": 0
+      },
+      "swapped": {
+        "n": 487,
+        "correct": 451,
+        "accuracy": 0.9260780287474333,
+        "invalid": 0
+      }
+    }
+  },
+  "within_model_paired": {
+    "decision": {
+      "both_correct": 448,
+      "first_only": 9,
+      "second_only": 7,
+      "both_wrong": 23,
+      "invalid_pair": 0,
+      "same_content": 471
+    },
+    "muse": {
+      "both_correct": 441,
+      "first_only": 13,
+      "second_only": 10,
+      "both_wrong": 23,
+      "invalid_pair": 0,
+      "same_content": 464
+    }
+  },
+  "cross_model_correctness": {
+    "original": {
+      "both_correct": 441,
+      "first_only": 16,
+      "second_only": 13,
+      "both_wrong": 17
+    },
+    "swapped": {
+      "both_correct": 435,
+      "first_only": 20,
+      "both_wrong": 16,
+      "second_only": 16
+    }
+  },
+  "gap_correct_decision_minus_muse": {
+    "original": 3,
+    "swapped": 4
+  },
+  "all_equipment": {
+    "aero gas turbine": {
+      "n": 33,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 33,
+            "correct": 33,
+            "accuracy": 1.0,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 33,
+            "correct": 33,
+            "accuracy": 1.0,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 33,
+            "correct": 33,
+            "accuracy": 1.0,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 33,
+            "correct": 32,
+            "accuracy": 0.9696969696969697,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 0,
+        "muse": 0
+      }
+    },
+    "compressor": {
+      "n": 28,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 28,
+            "correct": 27,
+            "accuracy": 0.9642857142857143,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 28,
+            "correct": 27,
+            "accuracy": 0.9642857142857143,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 28,
+            "correct": 27,
+            "accuracy": 0.9642857142857143,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 28,
+            "correct": 25,
+            "accuracy": 0.8928571428571429,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 1,
+        "muse": 1
+      }
+    },
+    "electric generator": {
+      "n": 72,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 72,
+            "correct": 65,
+            "accuracy": 0.9027777777777778,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 72,
+            "correct": 65,
+            "accuracy": 0.9027777777777778,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 72,
+            "correct": 68,
+            "accuracy": 0.9444444444444444,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 72,
+            "correct": 67,
+            "accuracy": 0.9305555555555556,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 4,
+        "muse": 1
+      }
+    },
+    "electric motor": {
+      "n": 64,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 64,
+            "correct": 58,
+            "accuracy": 0.90625,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 64,
+            "correct": 59,
+            "accuracy": 0.921875,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 64,
+            "correct": 60,
+            "accuracy": 0.9375,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 64,
+            "correct": 59,
+            "accuracy": 0.921875,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 5,
+        "muse": 3
+      }
+    },
+    "fan": {
+      "n": 45,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 45,
+            "correct": 44,
+            "accuracy": 0.9777777777777777,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 45,
+            "correct": 43,
+            "accuracy": 0.9555555555555556,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 45,
+            "correct": 43,
+            "accuracy": 0.9555555555555556,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 45,
+            "correct": 43,
+            "accuracy": 0.9555555555555556,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 1,
+        "muse": 1
+      }
+    },
+    "industrial gas turbine": {
+      "n": 40,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 40,
+            "correct": 38,
+            "accuracy": 0.95,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 40,
+            "correct": 38,
+            "accuracy": 0.95,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 40,
+            "correct": 36,
+            "accuracy": 0.9,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 40,
+            "correct": 34,
+            "accuracy": 0.85,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 0,
+        "muse": 3
+      }
+    },
+    "power transformer": {
+      "n": 77,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 77,
+            "correct": 73,
+            "accuracy": 0.948051948051948,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 77,
+            "correct": 72,
+            "accuracy": 0.935064935064935,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 77,
+            "correct": 74,
+            "accuracy": 0.961038961038961,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 77,
+            "correct": 74,
+            "accuracy": 0.961038961038961,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 3,
+        "muse": 3
+      }
+    },
+    "pump": {
+      "n": 32,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 32,
+            "correct": 31,
+            "accuracy": 0.96875,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 32,
+            "correct": 30,
+            "accuracy": 0.9375,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 32,
+            "correct": 28,
+            "accuracy": 0.875,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 32,
+            "correct": 29,
+            "accuracy": 0.90625,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 1,
+        "muse": 3
+      }
+    },
+    "reciprocating internal combustion engine": {
+      "n": 70,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 70,
+            "correct": 70,
+            "accuracy": 1.0,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 70,
+            "correct": 70,
+            "accuracy": 1.0,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 70,
+            "correct": 67,
+            "accuracy": 0.9571428571428572,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 70,
+            "correct": 70,
+            "accuracy": 1.0,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 0,
+        "muse": 0
+      }
+    },
+    "steam turbine": {
+      "n": 26,
+      "scores": {
+        "decision": {
+          "original": {
+            "n": 26,
+            "correct": 18,
+            "accuracy": 0.6923076923076923,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 26,
+            "correct": 18,
+            "accuracy": 0.6923076923076923,
+            "invalid": 0
+          }
+        },
+        "muse": {
+          "original": {
+            "n": 26,
+            "correct": 18,
+            "accuracy": 0.6923076923076923,
+            "invalid": 0
+          },
+          "swapped": {
+            "n": 26,
+            "correct": 18,
+            "accuracy": 0.6923076923076923,
+            "invalid": 0
+          }
+        }
+      },
+      "both_wrong": {
+        "decision": 8,
+        "muse": 8
+      }
+    }
+  },
+  "repeated_error_overlap": {
+    "shared_ids": [
+      "failure_mode_sensor_analysis:1792",
+      "failure_mode_sensor_analysis:1839",
+      "failure_mode_sensor_analysis:1896",
+      "failure_mode_sensor_analysis:1897",
+      "failure_mode_sensor_analysis:1898",
+      "failure_mode_sensor_analysis:1899",
+      "failure_mode_sensor_analysis:1900",
+      "failure_mode_sensor_analysis:1901",
+      "failure_mode_sensor_analysis:1902",
+      "failure_mode_sensor_analysis:1903",
+      "failure_mode_sensor_analysis:2144",
+      "failure_mode_sensor_analysis:2204",
+      "failure_mode_sensor_analysis:2381"
+    ],
+    "decision_only_ids": [
+      "failure_mode_sensor_analysis:1590",
+      "failure_mode_sensor_analysis:1737",
+      "failure_mode_sensor_analysis:1833",
+      "failure_mode_sensor_analysis:1835",
+      "failure_mode_sensor_analysis:1837",
+      "failure_mode_sensor_analysis:1838",
+      "failure_mode_sensor_analysis:2377",
+      "failure_mode_sensor_analysis:2378",
+      "failure_mode_sensor_analysis:2379",
+      "failure_mode_sensor_analysis:2650"
+    ],
+    "muse_only_ids": [
+      "failure_mode_sensor_analysis:1587",
+      "failure_mode_sensor_analysis:1806",
+      "failure_mode_sensor_analysis:1808",
+      "failure_mode_sensor_analysis:2081",
+      "failure_mode_sensor_analysis:2085",
+      "failure_mode_sensor_analysis:2089",
+      "failure_mode_sensor_analysis:2146",
+      "failure_mode_sensor_analysis:2147",
+      "failure_mode_sensor_analysis:2651",
+      "failure_mode_sensor_analysis:2652"
+    ]
+  },
+  "decision_repetitions_context": {
+    "runs": 5,
+    "correct_per_run": [
+      455,
+      452,
+      456,
+      454,
+      453
+    ],
+    "always_correct": 449,
+    "always_wrong": 30,
+    "variable": 8,
+    "same_content_all_repeats": 479
+  }
+}

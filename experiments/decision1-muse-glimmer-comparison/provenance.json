@@ -1,0 +1,70 @@
+{
+  "scope": "Retrospective descriptive comparison of saved results; accuracy and content consistency only",
+  "dataset": {
+    "repository": "ibm-research/FailureSensorIQ",
+    "revision": "5f9a736201916597345285bb6e712e3b8f4f0cfe",
+    "file": "failuresensoriq_standard/all.jsonl",
+    "sha256": "bdc032ab8d73d136372c9ae69276360eb3d85af4d8bfd72ac43bd40d05267898",
+    "url": "https://huggingface.co/datasets/ibm-research/FailureSensorIQ/resolve/5f9a736201916597345285bb6e712e3b8f4f0cfe/failuresensoriq_standard/all.jsonl",
+    "selection": "All 487 rows with exactly two options, in source order; original source population2667",
+    "license_declarations": {
+      "hugging_face_metadata": "Apache-2.0",
+      "ibm_github_license": "CC-BY-4.0",
+      "status": "Declarations differ; unresolved. Dataset not redistributed in this package."
+    },
+    "attribution": "IBM Research; Constantinides et al., FailureSensorIQ,2025",
+    "repository_url": "https://github.com/IBM/FailureSensorIQ",
+    "license_url": "https://github.com/IBM/FailureSensorIQ/blob/main/LICENSE"
+  },
+  "models": {
+    "decision": {
+      "name": "Microsoft-Decision-1",
+      "version": "1",
+      "hosting": "Microsoft Foundry GlobalStandard on author personal Azure subscription",
+      "interface": "native choice; selected option and probabilities",
+      "instruction": "Select exactly one correct option for the question in the state."
+    },
+    "muse": {
+      "name": "muse-glimmer:latest",
+      "digest": "de878ce33ad81d060001db1469a02eebe4d86f0ad58cfe52dc062fdcbe4464c1",
+      "quantization": "Q4_K_M",
+      "hosting": "author local personal workstation; recorded accelerator NVIDIA GB10",
+      "runtime": "Ollama0.40.4",
+      "context": 8192,
+      "concurrency": 1,
+      "temperature": 1,
+      "top_k": 64,
+      "top_p": 0.95,
+      "thinking": "provider default high",
+      "instruction": "Select exactly one correct option. Return only its option ID as a JSON string."
+    }
+  },
+  "presentation": {
+    "original": "Original question/options and source order",
+    "swapped": "Original A content moves to B and B content to A; gold moves with content",
+    "prompt_template": "{question}\nOptions:\nA) {option_A}\nB) {option_B}",
+    "native_interface_note": "Decision uses this text as state plus native choice instructions/criteria; Muse appends its JSON-string instruction as one user message."
+  },
+  "frozen_source_result_locks": {
+    "decision_original_binary_arm": "81fcd7abe125ececd316965c389ab95eb904cd6ff99ee69a526ad0eada4036e3",
+    "decision_first_swap": "13eb88ece68ecc4b497b3c94aeefd44892363ebe4d024ab1f55b814da77c901c",
+    "decision_five_swaps": "5ede87f4dbd3ec7f020b45fb943b11c4acb742a6798e1eb7d0bc89fb99d56223",
+    "muse_original_and_swap": "53da969244a3cdef54756fe7ddf1517d5f1b464bd8031c7ed82ccc8f166cdd40",
+    "comparison": "40eaf7965881fd4473fe664244eceb275d64a5564b307f7b1a0d7a54bd140e45"
+  },
+  "raw_journal_sha256": {
+    "decision_original": "5afc9de5fd508d3f60ab108a12b4fe25fe2ed7dce1b351c60715b135b7ace4ee",
+    "decision_swapped": "5fcc3dbff558277a8ab1393040ff0d389a8ddb0be2af3493f971615c9c8c6352",
+    "muse_original": "95b393886d9c5041130fb5b60527cd396e4e61be5771ec308b4859c6d9840e7f",
+    "muse_swapped": "1ea42f76f8bfcb7b0d7f26da787d95f8fa70bc047e8aa63e5fefbd6dfc5b79e9",
+    "decision_swapped_repeat_1": "5fcc3dbff558277a8ab1393040ff0d389a8ddb0be2af3493f971615c9c8c6352",
+    "decision_swapped_repeat_2": "f78c6da75041979100320f70601cbfaf8d8d82be410ea029cea1eab6d07d4e02",
+    "decision_swapped_repeat_3": "2581d5a63cb98c581e6a00d6450aebf6823f531f58c15a56db9a1536856574de",
+    "decision_swapped_repeat_4": "14980f1f3d4ec05e9f6d7c0186c9d30516ee0d364d55d2fba63acee6c5a6f643",
+    "decision_swapped_repeat_5": "399403c3faf5cf4066ced17be51ae00c748cdfd1db99e78c722f2f86a461df6c"
+  },
+  "source_review": "Completed source studies and comparative analysis accepted B/CHECK_GO; scientific model review, not academic peer review",
+  "operations": "Muse reboot interrupted one in-flight original request;309 saved answers preserved, unfinished request reconciled and retried. No completed answers replayed; all four487panels valid. Primary Decision original came from a999question run.",
+  "export": "Deliberate projection to public question IDs and option selections; account endpoints, deployment identifiers, response/request IDs, generated reasoning, private paths, credentials and reviewer transcripts omitted. Public manifest binds this export, not the full private evidence.",
+  "reproduction": "Offline scoring replay from saved choices and exact upstream dataset; no inference or network calls. Stochastic fresh model runs are not guaranteed to reproduce these outputs."
+}

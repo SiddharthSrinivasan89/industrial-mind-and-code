@@ -35,6 +35,7 @@ of whether independently consistent classifications are more likely to be correc
 
 | Experiment | Track | Main result |
 |---|---|---|
+| `decision1-muse-glimmer-comparison` | Maintenance / local inference | Local Muse Glimmer finished 3/4 answers behind cloud-hosted Decision-1 on 487 matched binary questions; descriptive comparison only. |
 | `agentic-bullwhip-v1-direct-ordering` | Supply chain | All LLM configurations amplified demand variance. |
 | `agentic-bullwhip-v2-context-model-interactions` | Supply chain | Every heuristic beat every LLM condition on OVAR and stockouts. |
 | `agentic-bullwhip-v2a-sarvam-evaluation` | Supply chain | sarvam-30b showed no meaningful difference from gpt-oss 120B in the tested conditions. |

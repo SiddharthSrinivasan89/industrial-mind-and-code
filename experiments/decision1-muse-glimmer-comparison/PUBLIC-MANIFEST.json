@@ -1,0 +1,11 @@
+{
+  "scope": "Sanitized offline scoring reproduction package",
+  "files": {
+    "README.md": "79808d732317f8f9430eb00f5e6b6f13e7664a7bf8460e54822d517723271ee5",
+    "provenance.json": "cc43ae21001d5a28f2ba09d098cb8054fd3e64952f41ed9cc907b921c2a54343",
+    "records.jsonl": "14d7416ccbc29fa5e69d0d3ca0a549f2599c115a0576c9e3452b5a2eed69e5a1",
+    "reproduce.py": "f53a7751316320fbccf89df28a9a4a9082394e7f00a1c6bb4a62331c798d8712",
+    "results.json": "666599de8680f51033b368de34328b83b8f6d6168a508549531501bd7e28a18f",
+    "test_reproduce.py": "4f5ab88c21bee256a7385d16a913affb1f794c1bb65154e5bc38a7363f5b7e87"
+  }
+}
