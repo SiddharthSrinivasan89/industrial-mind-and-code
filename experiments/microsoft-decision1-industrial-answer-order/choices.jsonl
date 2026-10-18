@@ -1,0 +1,487 @@
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:83","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:84","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:85","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:86","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:87","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:88","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:89","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:90","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:91","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:92","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:93","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:978","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:979","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:980","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:981","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:982","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:983","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:984","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:985","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:986","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:987","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:988","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:989","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:990","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:991","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:992","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:993","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:994","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:995","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:996","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:997","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:998","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:999","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1000","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1001","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1033","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1034","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1035","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1036","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1037","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1038","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1039","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1040","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1041","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1042","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1043","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1044","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1045","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1046","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1047","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1048","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1049","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1050","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1134","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1135","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1136","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1137","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1138","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1139","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1140","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1141","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1142","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1143","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1144","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1145","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1146","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1147","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1148","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1149","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1150","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1151","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1152","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1153","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1154","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"aero gas turbine","id":"failure_mode_sensor_analysis:1155","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1212","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1213","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1214","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1215","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1216","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1217","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1218","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1219","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1220","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1221","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1222","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1223","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1224","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1225","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1226","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1227","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1228","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1229","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1230","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1231","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1232","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:1233","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1252","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1253","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1254","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1255","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1256","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1257","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1258","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1259","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1260","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1261","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1262","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1263","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1264","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1265","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1266","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1267","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1268","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:1269","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1308","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1309","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1310","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1311","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1312","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1313","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1314","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1315","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1316","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1324","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1325","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1326","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1327","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1328","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1329","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1330","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1331","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:1332","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1401","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1402","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1403","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1404","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1405","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1406","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1407","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1408","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1409","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1410","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1411","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1432","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1433","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1434","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1435","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1436","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1437","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1438","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1439","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1440","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1441","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1442","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1443","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1444","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1445","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1446","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1447","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1448","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1449","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1450","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1451","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1452","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1453","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1454","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1455","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1456","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1457","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1458","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1459","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1460","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1461","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1462","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1463","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:1464","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1524","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1525","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1526","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1527","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1528","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1529","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1530","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1531","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1532","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1533","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1534","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1535","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1536","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1537","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1538","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1539","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1540","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1541","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1542","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1543","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1544","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1545","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1546","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:1547","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1555","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1556","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1557","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1558","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1559","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1560","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1561","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1562","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1563","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1575","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1576","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1577","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1578","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1579","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1580","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1581","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1582","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1583","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1584","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1585","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1586","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1587","original_choice":"A","original_gold":"A","swapped_choices":["A","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1588","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1589","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1590","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1591","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1592","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1593","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1594","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1595","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1596","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1597","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1598","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1599","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1600","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:1601","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1736","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1737","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1738","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1739","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1740","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1741","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1742","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1743","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1744","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1745","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1746","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1747","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1748","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1749","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1750","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1751","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1752","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1753","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1754","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1755","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1756","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1757","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1758","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1759","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1760","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1761","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1762","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1763","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1764","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1765","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1780","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1781","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1782","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1783","original_choice":"B","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1784","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1785","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1786","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1787","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1788","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1789","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1790","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1791","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1792","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1793","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:1794","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1803","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1804","original_choice":"B","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1805","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1806","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1807","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1808","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1809","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1810","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1811","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1812","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1813","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1814","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1815","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1816","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1817","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1818","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1832","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1833","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1834","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1835","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1836","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1837","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1838","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1839","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1847","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1848","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1849","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1850","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1851","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1852","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1853","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1854","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1860","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1861","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1862","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1863","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1864","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1865","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1866","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric motor","id":"failure_mode_sensor_analysis:1867","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1896","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1897","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1898","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1899","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1900","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1901","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1902","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"steam turbine","id":"failure_mode_sensor_analysis:1903","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2081","original_choice":"A","original_gold":"B","swapped_choices":["A","B","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2082","original_choice":"B","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2083","original_choice":"B","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2084","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2085","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2086","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2087","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2088","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2089","original_choice":"B","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2097","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2098","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2099","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2100","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2101","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2102","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2103","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2104","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"industrial gas turbine","id":"failure_mode_sensor_analysis:2105","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2106","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2107","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2108","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2109","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2110","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2111","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2112","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2143","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2144","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2145","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2146","original_choice":"A","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2147","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2148","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"pump","id":"failure_mode_sensor_analysis:2149","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2203","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2204","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2205","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2206","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","A"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2207","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2208","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2209","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2210","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2211","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"compressor","id":"failure_mode_sensor_analysis:2212","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2246","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2247","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2248","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2249","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2250","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2251","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2252","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2253","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2254","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2255","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2256","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2257","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2258","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2324","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2325","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2326","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2327","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2328","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2329","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2330","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2331","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2332","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2333","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2334","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2335","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"reciprocating internal combustion engine","id":"failure_mode_sensor_analysis:2336","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2346","original_choice":"B","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2347","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2348","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2349","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2350","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2351","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2352","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2353","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2354","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2355","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2356","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2357","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2358","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2359","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2360","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2361","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2362","original_choice":"B","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2363","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2364","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2365","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2366","original_choice":"A","original_gold":"B","swapped_choices":["A","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2367","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2368","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2369","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2377","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2378","original_choice":"B","original_gold":"A","swapped_choices":["A","A","A","A","A"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2379","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2380","original_choice":"A","original_gold":"A","swapped_choices":["B","A","B","A","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2381","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2382","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2383","original_choice":"B","original_gold":"B","swapped_choices":["B","B","A","B","B"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2384","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2392","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2393","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2394","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2395","original_choice":"B","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2396","original_choice":"B","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2397","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2398","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2399","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2406","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2407","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2408","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2409","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2410","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2411","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2412","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"electric generator","id":"failure_mode_sensor_analysis:2413","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2420","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2421","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2422","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2423","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2424","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2425","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2426","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2427","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"fan","id":"failure_mode_sensor_analysis:2428","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2635","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2636","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2637","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2638","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2639","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2640","original_choice":"B","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2641","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","B"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2642","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2643","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2644","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2645","original_choice":"B","original_gold":"B","swapped_choices":["A","B","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2646","original_choice":"B","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2647","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2648","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2649","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2650","original_choice":"A","original_gold":"B","swapped_choices":["B","B","B","B","B"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2651","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2652","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2653","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2654","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2655","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2656","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2657","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2658","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2659","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2660","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2661","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2662","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2663","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2664","original_choice":"B","original_gold":"B","swapped_choices":["A","A","A","A","A"],"swapped_gold":"A"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2665","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}
+{"asset":"power transformer","id":"failure_mode_sensor_analysis:2666","original_choice":"A","original_gold":"A","swapped_choices":["B","B","B","B","B"],"swapped_gold":"B"}

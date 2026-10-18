@@ -1,0 +1,10 @@
+{
+  "classification": "Public projection; not the original complete private evidence lock",
+  "files": {
+    "README.md": "d60da5832924bf330c0b6935acd9fde8503cdb0a8254479dabd685ec098031c5",
+    "analysis.json": "983ef63424805ee87ee6c847af756e9be339b0bba9a69f99eb700eb955b5d270",
+    "choices.jsonl": "c19d5a2736480db9513388561a21a9df4d68f52d22f643836ae259d920752a1b",
+    "provenance.json": "807997d2e28b2239db5446fe05c1340c8ffd4bcc4bd80e59d02ae2e073069a83",
+    "reproduce.py": "bde08eba69e42b6e0b9d6ec1589509cca941f27b3536587fdf0a46ce953c9b41"
+  }
+}

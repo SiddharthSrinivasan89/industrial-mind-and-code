@@ -1,0 +1,19 @@
+{
+  "article_source_revision": "5077a0ed44bf24f9515de11289e2b68776726908",
+  "dataset_file": "failuresensoriq_standard/all.jsonl",
+  "dataset_revision": "5f9a736201916597345285bb6e712e3b8f4f0cfe",
+  "dataset_sha256": "bdc032ab8d73d136372c9ae69276360eb3d85af4d8bfd72ac43bd40d05267898",
+  "dataset_source_repository": "https://github.com/IBM/FailureSensorIQ",
+  "dataset_url": "https://huggingface.co/datasets/ibm-research/FailureSensorIQ",
+  "hosting": "Microsoft Foundry GlobalStandard",
+  "interface": "native choice",
+  "limits": "Unadjudicated labels, related questions, unknown training overlap; original order interleaved nonbinary requests and ran at a different time; no causal or industrial readiness claim.",
+  "method": "All487binary source questions; historical original order; five identical full A/B reversals with fresh calls; local reversed gold labels.",
+  "model": "Microsoft-Decision-1",
+  "original_order_run_result_sha256": "81fcd7abe125ececd316965c389ab95eb904cd6ff99ee69a526ad0eada4036e3",
+  "private_candidate_lock_sha256": "a4537538345d620cfa931843383b17522632f032f2a2d084261c722d4d7d8ee6",
+  "private_result_lock_sha256": "5ede87f4dbd3ec7f020b45fb943b11c4acb742a6798e1eb7d0bc89fb99d56223",
+  "projection": "Allowlisted saved choices only; provider IDs, account endpoints, auth, transcripts and question text excluded.",
+  "reproduction_scope": "Offline saved-choice counts, not raw HTTP replay, confidence calibration or new live inference.",
+  "version": "1"
+}

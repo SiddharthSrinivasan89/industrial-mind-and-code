@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Microsoft-Decision-1 on Industrial Questions: Consistent Answers, Persistent Errors | Industrial Mind &amp; Code</title><meta name="description" content="Microsoft-Decision-1 matched 93.84% of 487 industrial benchmark answers. Five reversed-option runs revealed stable choices and persistent errors.">
+<link rel="canonical" href="https://www.industrialmindandcode.ai/blog/microsoft-decision1-industrial-questions.html"><link rel="stylesheet" href="../site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
+<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Microsoft-Decision-1 on Industrial Questions: Consistent Answers, Persistent Errors</h1>
+<p class="meta">Siddharth Srinivasan · October 2026</p>
+<h2>A new type of AI model</h2>
+<p class="lead">In October 2026, Microsoft introduced <strong>Microsoft-Decision-1</strong>, a model designed for making structured decisions rather than generating conversational responses.</p>
+<p>Built by further training the Qwen3.5-9B language model, Decision-1 focuses on classification, routing, prioritization, and decision scoring.</p>
+<p>Unlike a conventional generative language model that produces written explanations, Decision-1 evaluates a defined question and returns a structured result. It can select an option from a supplied list, evaluate a yes-or-no condition, or assign a numerical score. For multiple-choice decisions, it also returns probabilities for each option.</p>
+<p>This approach has interesting implications for industrial software. Many industrial workflows involve bounded decisions: identifying a sensor associated with equipment failure, classifying maintenance requests, or determining which operational condition requires attention.</p>
+<p>Rather than asking a general-purpose language model to explain its reasoning, an application could use a specialized decision model to select from known alternatives.</p>
+<p>But how reliable are these decisions when applied to industrial engineering questions?</p>
+<h2>The experiment</h2>
+<p>I evaluated Microsoft-Decision-1 version 1 using <a href="https://huggingface.co/datasets/ibm-research/FailureSensorIQ">IBM Research's FailureSensorIQ</a>, a benchmark covering relationships between industrial sensors and equipment failure modes.</p>
+<p>The study used <strong>487 two-option questions across ten equipment classes</strong>, including pumps, compressors, electric motors, generators, and turbines.</p>
+<p>The objective was to measure two things: how accurately Decision-1 selected the benchmark answer, and whether its selections remained consistent when the answer options were reversed.</p>
+<p>Using Microsoft Foundry, I evaluated the questions in their original order, then reversed options A and B and evaluated the same questions five times. The questions and answer content remained unchanged.</p>
+<p>This allowed me to examine both answer-order sensitivity and consistency across repeated evaluations.</p>
+<h2>What I found</h2>
+<h3>1. High accuracy on industrial questions</h3>
+<p>Decision-1 matched <strong>457 of 487 benchmark answers (93.84%)</strong> in the original evaluation.</p>
+<p>With the options reversed, accuracy remained between <strong>92.81% and 93.63%</strong> across five evaluations, averaging <strong>93.22%</strong>.</p>
+<p>The model also preserved its original answer choice, regardless of whether that answer appeared as A or B, on approximately <strong>97%</strong> of questions in each reversed-order evaluation.</p>
+<p>This indicates substantial answer-order stability, although the original and reversed evaluations were conducted at different times, preventing a controlled causal comparison.</p>
+<h3>2. Consistency did not guarantee correctness</h3>
+<p>The more interesting finding emerged from examining individual questions across the five repeated evaluations.</p>
+<div class="table-scroll"><table><caption>Benchmark-label agreement across the five swapped runs on the same 487 questions.</caption>
+<thead>
+<tr>
+<th scope="col">Outcome</th>
+<th scope="col" style="text-align: right;">Questions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Correct in all five evaluations</td>
+<td style="text-align: right;">449</td>
+</tr>
+<tr>
+<td>Incorrect in all five evaluations</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td>Changed between correct and incorrect</td>
+<td style="text-align: right;">8</td>
+</tr>
+</tbody>
+</table></div>
+<p>Decision-1 selected exactly the same answer text across all five repetitions for <strong>479 of the 487 questions (98.36%)</strong>.</p>
+<p>However, this included 30 questions where the model consistently disagreed with the benchmark answer.</p>
+<p>The distinction is important. A model that repeatedly produces the same answer may appear reliable, but consistency alone does not establish correctness.</p>
+<h3>3. Performance varied across equipment types</h3>
+<p>Accuracy was not uniform across the benchmark. Decision-1 matched every answer for aero gas turbines and reciprocating internal combustion engines, while steam-turbine questions achieved only <strong>69.23%</strong> accuracy.</p>
+<p>These differences suggest that aggregate accuracy can conceal weaker performance in particular question groups. The equipment groups also contain different question mixes, so the results do not establish that equipment type itself caused the differences.</p>
+<h2>What does this mean for industrial AI?</h2>
+<p>Decision-1 demonstrated strong benchmark agreement and highly repeatable selections on this limited industrial question set.</p>
+<p>However, the findings highlight an important distinction between a model's ability to make a consistent decision and its ability to make a correct engineering judgment.</p>
+<p>This study also has boundaries. Most questions concerned irrelevant sensor–failure relationships, the benchmark labels were not independently re-adjudicated, and possible overlap with the model's training data is unknown. The results therefore cannot establish performance in live industrial environments.</p>
+<p>For industrial decision-support applications, specialized decision models may offer a useful way to select among predefined alternatives. But their outputs still need validation against domain knowledge, particularly when an incorrect choice could have operational consequences.</p>
+<h2>Conclusion</h2>
+<p>Microsoft-Decision-1 performed well on the tested industrial benchmark, demonstrating high accuracy and strong consistency even when answer positions changed.</p>
+<p>The important finding is that <strong>consistency and correctness are not the same thing</strong>. Some incorrect answers remained just as stable as correct ones.</p>
+<p>The next step is to examine these persistent disagreements with industrial domain experts and evaluate the model on unseen questions supported by engineering references.</p>
+<p>Decision models introduce an interesting architectural possibility for industrial AI: separating structured decision-making from open-ended language generation. Understanding where those decisions can be trusted—and where they require further validation—is the question worth pursuing.</p>
+
+<p><a href="https://commandline.microsoft.com/microsoft-decision-1-model-foundry/">Microsoft-Decision-1</a> · <a href="https://huggingface.co/datasets/ibm-research/FailureSensorIQ">FailureSensorIQ dataset</a></p>
+<p><em>This is independent, self-funded personal research. The views expressed are my own and do not represent my employer or any model or service provider.</em></p>
+<p class="meta">Saved choices, source provenance and offline count verification:</p><div class="actions"><a class="icon-link" href="https://github.com/SiddharthSrinivasan89/industrial-mind-and-code/tree/main/experiments/microsoft-decision1-industrial-answer-order"><span>Supporting results on GitHub</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7.3a5.7 5.7 0 0 0-1.5-4 5.3 5.3 0 0 0-.2-4s-1.2-.4-4.1 1.5a14 14 0 0 0-7.4 0C4.7-.4 3.5 0 3.5 0a5.3 5.3 0 0 0-.2 4 5.7 5.7 0 0 0-1.5 4c0 5.7 3.5 6.9 6.8 7.3A3.5 3.5 0 0 0 7.5 18v4" transform="translate(1 1) scale(.9)"/></svg></a></div></article></main><footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer></div></body></html>

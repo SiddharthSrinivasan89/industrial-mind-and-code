@@ -1,0 +1,154 @@
+{
+  "correct_count_distribution": {
+    "0": 30,
+    "1": 2,
+    "2": 0,
+    "3": 1,
+    "4": 5,
+    "5": 449
+  },
+  "correct_per_run": [
+    455,
+    452,
+    456,
+    454,
+    453
+  ],
+  "equipment": {
+    "aero gas turbine": {
+      "mean_swapped_accuracy": 1.0,
+      "original_correct": 33,
+      "questions": 33,
+      "swapped_correct_per_run": [
+        33,
+        33,
+        33,
+        33,
+        33
+      ]
+    },
+    "compressor": {
+      "mean_swapped_accuracy": 0.9571428571428572,
+      "original_correct": 27,
+      "questions": 28,
+      "swapped_correct_per_run": [
+        27,
+        27,
+        27,
+        27,
+        26
+      ]
+    },
+    "electric generator": {
+      "mean_swapped_accuracy": 0.8888888888888888,
+      "original_correct": 65,
+      "questions": 72,
+      "swapped_correct_per_run": [
+        65,
+        63,
+        65,
+        63,
+        64
+      ]
+    },
+    "electric motor": {
+      "mean_swapped_accuracy": 0.921875,
+      "original_correct": 58,
+      "questions": 64,
+      "swapped_correct_per_run": [
+        59,
+        59,
+        59,
+        59,
+        59
+      ]
+    },
+    "fan": {
+      "mean_swapped_accuracy": 0.9733333333333334,
+      "original_correct": 44,
+      "questions": 45,
+      "swapped_correct_per_run": [
+        43,
+        44,
+        44,
+        44,
+        44
+      ]
+    },
+    "industrial gas turbine": {
+      "mean_swapped_accuracy": 0.945,
+      "original_correct": 38,
+      "questions": 40,
+      "swapped_correct_per_run": [
+        38,
+        37,
+        38,
+        38,
+        38
+      ]
+    },
+    "power transformer": {
+      "mean_swapped_accuracy": 0.9298701298701298,
+      "original_correct": 73,
+      "questions": 77,
+      "swapped_correct_per_run": [
+        72,
+        71,
+        72,
+        72,
+        71
+      ]
+    },
+    "pump": {
+      "mean_swapped_accuracy": 0.9375,
+      "original_correct": 31,
+      "questions": 32,
+      "swapped_correct_per_run": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ]
+    },
+    "reciprocating internal combustion engine": {
+      "mean_swapped_accuracy": 1.0,
+      "original_correct": 70,
+      "questions": 70,
+      "swapped_correct_per_run": [
+        70,
+        70,
+        70,
+        70,
+        70
+      ]
+    },
+    "steam turbine": {
+      "mean_swapped_accuracy": 0.6923076923076923,
+      "original_correct": 18,
+      "questions": 26,
+      "swapped_correct_per_run": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ]
+    }
+  },
+  "original_accuracy": 0.9383983572895277,
+  "original_correct": 457,
+  "pooled_swapped_accuracy": 0.9322381930184805,
+  "repeated_responses": 2435,
+  "same_text_all_five": 479,
+  "same_text_as_original_per_run": [
+    471,
+    472,
+    474,
+    472,
+    471
+  ],
+  "swap_runs": 5,
+  "total_swapped_correct": 2270,
+  "unique_questions": 487
+}
