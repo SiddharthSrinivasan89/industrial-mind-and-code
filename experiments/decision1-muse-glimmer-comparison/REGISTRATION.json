@@ -1,0 +1,13 @@
+{
+  "experiment_id": "IMC-EXP-013",
+  "number": 13,
+  "title": "Muse Glimmer vs Microsoft-Decision-1: Local AI Within Four Answers",
+  "registered_on": "2026-10-21",
+  "scope": "Identity metadata for the already published comparison; methods, saved choices, scoring, results and original scientific review unchanged",
+  "numbering_basis": "Next unused number after checking the current IM&C 001\u2013012 experiment namespace",
+  "public_package_identifier": "decision1-muse-glimmer-comparison",
+  "article_url": "https://www.industrialmindandcode.ai/blog/muse-glimmer-vs-decision1.html",
+  "original_comparison_lock_sha256": "40eaf7965881fd4473fe664244eceb275d64a5564b307f7b1a0d7a54bd140e45",
+  "original_publication_lock_sha256": "21669f09f06b0272829ba31adaa5e6a5ab2a6d8fe7f86468289747b8cdfcd6e8",
+  "public_urls_preserved": true
+}

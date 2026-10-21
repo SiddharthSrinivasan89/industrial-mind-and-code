@@ -1,4 +1,6 @@
-# Muse Glimmer vs Microsoft-Decision-1: local and cloud on 487 industrial questions
+# IMC-EXP-013 — Muse Glimmer vs Microsoft-Decision-1: local and cloud on 487 industrial questions
+
+Experiment identity: **IMC-EXP-013**. [Registration](REGISTRATION.json) was added on 21 October 2026; the existing package URL and scientific evidence are unchanged.
 
 This package reproduces the scoring behind the article using saved option
 selections and the pinned public IBM Research FailureSensorIQ dataset.
