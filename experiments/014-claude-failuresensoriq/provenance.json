@@ -1,0 +1,36 @@
+{
+  "experiment": "IMC-EXP-014",
+  "dataset": {
+    "repository": "https://huggingface.co/datasets/ibm-research/FailureSensorIQ",
+    "revision": "5f9a736201916597345285bb6e712e3b8f4f0cfe",
+    "url": "https://huggingface.co/datasets/ibm-research/FailureSensorIQ/resolve/5f9a736201916597345285bb6e712e3b8f4f0cfe/failuresensoriq_standard/all.jsonl",
+    "bytes": 1444382,
+    "sha256": "bdc032ab8d73d136372c9ae69276360eb3d85af4d8bfd72ac43bd40d05267898",
+    "rows": 2667
+  },
+  "models": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "settings": {
+    "route": "Claude Platform Message Batches",
+    "max_tokens": 16384,
+    "thinking_effort_temperature_top_p": "Omitted; provider defaults, not matched compute"
+  },
+  "prompt_template": "{question}\n\n{options_as_letter_dot_space_text_one_per_line}\n\nSelect the single best answer. For automated scoring, return only the uppercase option letter as plain text.",
+  "sampling": "sorted(random.Random(42).sample(range(2667),500)); then positions sorted(random.Random(250).sample(range(500),250))",
+  "execution_note": "Exploratory amended subset of an earlier larger saved run; 499 reused outputs and one originally canceled Sonnet response recovered later with the same prompt/settings. It received no strict credit. All 500 final outcomes succeeded/end_turn. No fresh factorial inference.",
+  "gold": "IBM source answer key; no independent industrial adjudication",
+  "accepted_source_locks": {
+    "original_candidate": "c4a379e0c6e0b2c369061d502dc220e530d975367d7aeff619b93d9ad2487c07",
+    "amended_candidate": "336b87e628c86625f9e29809a4de0a0b0b6958706db0ed8287bf54105f73647b",
+    "primary_results": "12369da8394a97dc5bd04182f4af9188dfd98c092fbc99ec11df5bf837d866de",
+    "factorial_results": "30152ecd96a857c7208d3828e94948d5a11a125c015d77a8d2984da64e0838f5"
+  },
+  "source_result_review": {
+    "primary": "B/CHECK_GO",
+    "factorial": "B/CHECK_GO",
+    "checker": "claude-opus-5, high; Claude Code 2.1.291"
+  },
+  "projection": "Visible final text from scored records, source row indices, model and stop reason only. Hidden thinking, provider identifiers, account metadata, usage and private review transcripts excluded. Gold/factors fetched from pinned upstream dataset."
+}
