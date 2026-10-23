@@ -29,3 +29,13 @@ The accepted primary and factorial results each received B / CHECK_GO from a dir
 ## Source attribution
 
 IBM Research, [FailureSensorIQ](https://huggingface.co/datasets/ibm-research/FailureSensorIQ), revision `5f9a736201916597345285bb6e712e3b8f4f0cfe`. The pinned Hugging Face card lists Apache-2.0, while IBM's related GitHub repository lists CC BY 4.0. This package does not resolve that difference or redistribute the full dataset; consult upstream terms before reuse. Upstream material remains subject to its own terms; this release does not grant additional rights to it.
+
+## Relative cost metrics
+
+The article's cost update uses percentage differences only, with Sonnet as the reference. Run this additional offline replay after fetching the same pinned dataset:
+
+```sh
+python3 cost_metrics.py --dataset /tmp/failuresensoriq-exp014.jsonl
+```
+
+`usage.json` projects returned input/output and cache token counts for each selected response; it contains no hidden reasoning text, provider request IDs, or account information. `relative-pricing.json` records relative Batch tariff weights verified against [official pricing](https://platform.claude.com/docs/en/about-claude/pricing#batch-processing). Output tokens already include billed thinking; nothing is added twice. The comparison excludes the wider earlier run. Cost per strictly correct answer includes the cost of every selected response, including wrong and invalid answers. Results are retrospective token-based estimates, not invoice totals, controlled-compute comparisons, or deployment ROI.

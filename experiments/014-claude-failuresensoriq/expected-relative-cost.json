@@ -1,0 +1,9 @@
+{
+  "baseline": "claude-sonnet-5-5",
+  "comparison": "claude-opus-5-5",
+  "unit": "percent change relative to baseline",
+  "strict_accuracy_change_percent": 32.0,
+  "estimated_token_cost_change_percent": 173.15943953317725,
+  "cost_per_strictly_correct_change_percent": 106.9389693433161,
+  "billed_output_tokens_change_percent": 41.89070901588096
+}

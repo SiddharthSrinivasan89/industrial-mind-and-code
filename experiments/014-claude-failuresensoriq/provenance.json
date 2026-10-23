@@ -32,5 +32,5 @@
     "factorial": "B/CHECK_GO",
     "checker": "claude-opus-5, high; Claude Code 2.1.291"
   },
-  "projection": "Visible final text from scored records, source row indices, model and stop reason only. Hidden thinking, provider identifiers, account metadata, usage and private review transcripts excluded. Gold/factors fetched from pinned upstream dataset."
+  "projection": "responses.json preserves visible final text, source row indices, model and stop reason only. usage.json separately preserves numeric input/output/cache token counters for relative cost replay. Hidden thinking text, provider identifiers, account metadata and private review transcripts are excluded. Gold/factors fetched from pinned upstream dataset."
 }

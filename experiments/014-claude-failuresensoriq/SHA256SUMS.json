@@ -1,9 +1,14 @@
 {
-  "README.md": "c0b346fd4e8e88567c29593bdeaebde5d02b65f5f6334e5ea852acd18ed4c991",
+  "README.md": "94b51a1841beb749ca1db1e06855bc02b1e68c7aa7aecdd3e86f704145d19c32",
+  "cost_metrics.py": "adf3d369c1cffd2a3a17d3b908f2441b9d52f13ee0a41b392a75984597ff3581",
   "expected-analysis.json": "5491c1c96ad919280dba097cf50e2f983bf38306f625873ec738435b9974ccf8",
+  "expected-relative-cost.json": "c9e3387cb13e917636f8d269b7ca1edb84c211ea1d3479bece60d7bce4dd0990",
   "factorial.py": "94a45e6df65fe0ed731b41f64978c0b9262bb115342734c8207ec76cbfb5db34",
-  "provenance.json": "7da390a40a5a9138c3ec730e280f71d414894456469888014972af96ca3dfaba",
+  "provenance.json": "4a4774c9973d396d4855cb6d96b978a1b0ec3de1e4ac31bc71eff942de9ac9e7",
+  "relative-pricing.json": "6e0aaedd5e36461b1971730b6fb532806fc1a34a79aa41c3fc548259ac21cf9a",
   "replay.py": "58f4d4c383ea779f72d78009b5a36bbf5b2bfb19bc58c3f65cb13ddb16758aeb",
   "responses.json": "0a43d805945d252591c70201d43cae39f497bf8d654276ed0e964621b201a3a3",
-  "test_replay.py": "6f7d1bab8fc63db0569249ab520a48f112f4d79c07723eab442123aa1d1b341b"
+  "test_cost_metrics.py": "ac70d8ed7d2c4fd22cfcae5d6ff41b1d5566c6d585d7d52d4627f92296d26b12",
+  "test_replay.py": "6f7d1bab8fc63db0569249ab520a48f112f4d79c07723eab442123aa1d1b341b",
+  "usage.json": "8d73d72f6589ea626a2b1e731e4fb6ff75c924694fdb226ef83354e149bf2475"
 }
