@@ -1,0 +1,662 @@
+{
+  "all": {
+    "query_only": {
+      "calls": 802,
+      "anomalies": 400,
+      "normals": 402,
+      "correct_detections": 238,
+      "correct_clearances": 338,
+      "false_alarms": 64,
+      "misses": 162,
+      "valid": 802,
+      "exact_labels_all": 392,
+      "exact_labels_defects": 54,
+      "localized": 61,
+      "labels": {
+        "bent": {
+          "gold": 50,
+          "predicted": 93,
+          "true_positive": 35
+        },
+        "melt": {
+          "gold": 152,
+          "predicted": 3,
+          "true_positive": 1
+        },
+        "scratch": {
+          "gold": 83,
+          "predicted": 32,
+          "true_positive": 19
+        },
+        "missing": {
+          "gold": 92,
+          "predicted": 21,
+          "true_positive": 8
+        },
+        "burnt": {
+          "gold": 8,
+          "predicted": 17,
+          "true_positive": 4
+        },
+        "damage": {
+          "gold": 21,
+          "predicted": 45,
+          "true_positive": 7
+        },
+        "extra": {
+          "gold": 30,
+          "predicted": 25,
+          "true_positive": 2
+        },
+        "wrong place": {
+          "gold": 13,
+          "predicted": 10,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 42,
+          "predicted": 73,
+          "true_positive": 15
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 6,
+          "true_positive": 0
+        }
+      }
+    },
+    "references": {
+      "calls": 802,
+      "anomalies": 400,
+      "normals": 402,
+      "correct_detections": 341,
+      "correct_clearances": 260,
+      "false_alarms": 142,
+      "misses": 59,
+      "valid": 802,
+      "exact_labels_all": 364,
+      "exact_labels_defects": 104,
+      "localized": 98,
+      "labels": {
+        "bent": {
+          "gold": 50,
+          "predicted": 175,
+          "true_positive": 47
+        },
+        "melt": {
+          "gold": 152,
+          "predicted": 4,
+          "true_positive": 1
+        },
+        "scratch": {
+          "gold": 83,
+          "predicted": 54,
+          "true_positive": 30
+        },
+        "missing": {
+          "gold": 92,
+          "predicted": 68,
+          "true_positive": 58
+        },
+        "burnt": {
+          "gold": 8,
+          "predicted": 30,
+          "true_positive": 6
+        },
+        "damage": {
+          "gold": 21,
+          "predicted": 67,
+          "true_positive": 15
+        },
+        "extra": {
+          "gold": 30,
+          "predicted": 71,
+          "true_positive": 12
+        },
+        "wrong place": {
+          "gold": 13,
+          "predicted": 12,
+          "true_positive": 2
+        },
+        "dirt": {
+          "gold": 42,
+          "predicted": 57,
+          "true_positive": 18
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 33,
+          "true_positive": 0
+        }
+      }
+    }
+  },
+  "pcb1": {
+    "query_only": {
+      "calls": 200,
+      "anomalies": 100,
+      "normals": 100,
+      "correct_detections": 57,
+      "correct_clearances": 89,
+      "false_alarms": 11,
+      "misses": 43,
+      "valid": 200,
+      "exact_labels_all": 109,
+      "exact_labels_defects": 20,
+      "localized": 22,
+      "labels": {
+        "bent": {
+          "gold": 15,
+          "predicted": 31,
+          "true_positive": 12
+        },
+        "melt": {
+          "gold": 54,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "scratch": {
+          "gold": 21,
+          "predicted": 10,
+          "true_positive": 6
+        },
+        "missing": {
+          "gold": 20,
+          "predicted": 9,
+          "true_positive": 5
+        },
+        "burnt": {
+          "gold": 0,
+          "predicted": 1,
+          "true_positive": 0
+        },
+        "damage": {
+          "gold": 0,
+          "predicted": 6,
+          "true_positive": 0
+        },
+        "extra": {
+          "gold": 0,
+          "predicted": 3,
+          "true_positive": 0
+        },
+        "wrong place": {
+          "gold": 0,
+          "predicted": 2,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 0,
+          "predicted": 6,
+          "true_positive": 0
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 1,
+          "true_positive": 0
+        }
+      }
+    },
+    "references": {
+      "calls": 200,
+      "anomalies": 100,
+      "normals": 100,
+      "correct_detections": 79,
+      "correct_clearances": 83,
+      "false_alarms": 17,
+      "misses": 21,
+      "valid": 200,
+      "exact_labels_all": 116,
+      "exact_labels_defects": 33,
+      "localized": 31,
+      "labels": {
+        "bent": {
+          "gold": 15,
+          "predicted": 49,
+          "true_positive": 15
+        },
+        "melt": {
+          "gold": 54,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "scratch": {
+          "gold": 21,
+          "predicted": 9,
+          "true_positive": 7
+        },
+        "missing": {
+          "gold": 20,
+          "predicted": 16,
+          "true_positive": 15
+        },
+        "burnt": {
+          "gold": 0,
+          "predicted": 2,
+          "true_positive": 0
+        },
+        "damage": {
+          "gold": 0,
+          "predicted": 8,
+          "true_positive": 0
+        },
+        "extra": {
+          "gold": 0,
+          "predicted": 10,
+          "true_positive": 0
+        },
+        "wrong place": {
+          "gold": 0,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 0,
+          "predicted": 7,
+          "true_positive": 0
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 0,
+          "true_positive": 0
+        }
+      }
+    }
+  },
+  "pcb2": {
+    "query_only": {
+      "calls": 200,
+      "anomalies": 100,
+      "normals": 100,
+      "correct_detections": 76,
+      "correct_clearances": 72,
+      "false_alarms": 28,
+      "misses": 24,
+      "valid": 200,
+      "exact_labels_all": 93,
+      "exact_labels_defects": 21,
+      "localized": 19,
+      "labels": {
+        "bent": {
+          "gold": 15,
+          "predicted": 24,
+          "true_positive": 12
+        },
+        "melt": {
+          "gold": 55,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "scratch": {
+          "gold": 20,
+          "predicted": 16,
+          "true_positive": 10
+        },
+        "missing": {
+          "gold": 19,
+          "predicted": 8,
+          "true_positive": 3
+        },
+        "burnt": {
+          "gold": 0,
+          "predicted": 7,
+          "true_positive": 0
+        },
+        "damage": {
+          "gold": 0,
+          "predicted": 9,
+          "true_positive": 0
+        },
+        "extra": {
+          "gold": 0,
+          "predicted": 9,
+          "true_positive": 0
+        },
+        "wrong place": {
+          "gold": 0,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 0,
+          "predicted": 37,
+          "true_positive": 0
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 0,
+          "true_positive": 0
+        }
+      }
+    },
+    "references": {
+      "calls": 200,
+      "anomalies": 100,
+      "normals": 100,
+      "correct_detections": 89,
+      "correct_clearances": 56,
+      "false_alarms": 44,
+      "misses": 11,
+      "valid": 200,
+      "exact_labels_all": 84,
+      "exact_labels_defects": 28,
+      "localized": 22,
+      "labels": {
+        "bent": {
+          "gold": 15,
+          "predicted": 50,
+          "true_positive": 15
+        },
+        "melt": {
+          "gold": 55,
+          "predicted": 1,
+          "true_positive": 1
+        },
+        "scratch": {
+          "gold": 20,
+          "predicted": 28,
+          "true_positive": 13
+        },
+        "missing": {
+          "gold": 19,
+          "predicted": 13,
+          "true_positive": 9
+        },
+        "burnt": {
+          "gold": 0,
+          "predicted": 8,
+          "true_positive": 0
+        },
+        "damage": {
+          "gold": 0,
+          "predicted": 5,
+          "true_positive": 0
+        },
+        "extra": {
+          "gold": 0,
+          "predicted": 18,
+          "true_positive": 0
+        },
+        "wrong place": {
+          "gold": 0,
+          "predicted": 1,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 0,
+          "predicted": 19,
+          "true_positive": 0
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 1,
+          "true_positive": 0
+        }
+      }
+    }
+  },
+  "pcb3": {
+    "query_only": {
+      "calls": 201,
+      "anomalies": 100,
+      "normals": 101,
+      "correct_detections": 35,
+      "correct_clearances": 92,
+      "false_alarms": 9,
+      "misses": 65,
+      "valid": 201,
+      "exact_labels_all": 104,
+      "exact_labels_defects": 12,
+      "localized": 3,
+      "labels": {
+        "bent": {
+          "gold": 20,
+          "predicted": 25,
+          "true_positive": 11
+        },
+        "melt": {
+          "gold": 43,
+          "predicted": 1,
+          "true_positive": 1
+        },
+        "scratch": {
+          "gold": 25,
+          "predicted": 2,
+          "true_positive": 1
+        },
+        "missing": {
+          "gold": 20,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "burnt": {
+          "gold": 0,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "damage": {
+          "gold": 0,
+          "predicted": 5,
+          "true_positive": 0
+        },
+        "extra": {
+          "gold": 0,
+          "predicted": 6,
+          "true_positive": 0
+        },
+        "wrong place": {
+          "gold": 0,
+          "predicted": 4,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 0,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 2,
+          "true_positive": 0
+        }
+      }
+    },
+    "references": {
+      "calls": 201,
+      "anomalies": 100,
+      "normals": 101,
+      "correct_detections": 74,
+      "correct_clearances": 71,
+      "false_alarms": 30,
+      "misses": 26,
+      "valid": 201,
+      "exact_labels_all": 98,
+      "exact_labels_defects": 27,
+      "localized": 13,
+      "labels": {
+        "bent": {
+          "gold": 20,
+          "predicted": 53,
+          "true_positive": 17
+        },
+        "melt": {
+          "gold": 43,
+          "predicted": 0,
+          "true_positive": 0
+        },
+        "scratch": {
+          "gold": 25,
+          "predicted": 9,
+          "true_positive": 6
+        },
+        "missing": {
+          "gold": 20,
+          "predicted": 15,
+          "true_positive": 12
+        },
+        "burnt": {
+          "gold": 0,
+          "predicted": 1,
+          "true_positive": 0
+        },
+        "damage": {
+          "gold": 0,
+          "predicted": 11,
+          "true_positive": 0
+        },
+        "extra": {
+          "gold": 0,
+          "predicted": 17,
+          "true_positive": 0
+        },
+        "wrong place": {
+          "gold": 0,
+          "predicted": 6,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 0,
+          "predicted": 1,
+          "true_positive": 0
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 0,
+          "true_positive": 0
+        }
+      }
+    }
+  },
+  "pcb4": {
+    "query_only": {
+      "calls": 201,
+      "anomalies": 100,
+      "normals": 101,
+      "correct_detections": 70,
+      "correct_clearances": 85,
+      "false_alarms": 16,
+      "misses": 30,
+      "valid": 201,
+      "exact_labels_all": 86,
+      "exact_labels_defects": 1,
+      "localized": 17,
+      "labels": {
+        "bent": {
+          "gold": 0,
+          "predicted": 13,
+          "true_positive": 0
+        },
+        "melt": {
+          "gold": 0,
+          "predicted": 2,
+          "true_positive": 0
+        },
+        "scratch": {
+          "gold": 17,
+          "predicted": 4,
+          "true_positive": 2
+        },
+        "missing": {
+          "gold": 33,
+          "predicted": 4,
+          "true_positive": 0
+        },
+        "burnt": {
+          "gold": 8,
+          "predicted": 9,
+          "true_positive": 4
+        },
+        "damage": {
+          "gold": 21,
+          "predicted": 25,
+          "true_positive": 7
+        },
+        "extra": {
+          "gold": 30,
+          "predicted": 7,
+          "true_positive": 2
+        },
+        "wrong place": {
+          "gold": 13,
+          "predicted": 4,
+          "true_positive": 0
+        },
+        "dirt": {
+          "gold": 42,
+          "predicted": 30,
+          "true_positive": 15
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 3,
+          "true_positive": 0
+        }
+      }
+    },
+    "references": {
+      "calls": 201,
+      "anomalies": 100,
+      "normals": 101,
+      "correct_detections": 99,
+      "correct_clearances": 50,
+      "false_alarms": 51,
+      "misses": 1,
+      "valid": 201,
+      "exact_labels_all": 66,
+      "exact_labels_defects": 16,
+      "localized": 32,
+      "labels": {
+        "bent": {
+          "gold": 0,
+          "predicted": 23,
+          "true_positive": 0
+        },
+        "melt": {
+          "gold": 0,
+          "predicted": 3,
+          "true_positive": 0
+        },
+        "scratch": {
+          "gold": 17,
+          "predicted": 8,
+          "true_positive": 4
+        },
+        "missing": {
+          "gold": 33,
+          "predicted": 24,
+          "true_positive": 22
+        },
+        "burnt": {
+          "gold": 8,
+          "predicted": 19,
+          "true_positive": 6
+        },
+        "damage": {
+          "gold": 21,
+          "predicted": 43,
+          "true_positive": 15
+        },
+        "extra": {
+          "gold": 30,
+          "predicted": 26,
+          "true_positive": 12
+        },
+        "wrong place": {
+          "gold": 13,
+          "predicted": 5,
+          "true_positive": 2
+        },
+        "dirt": {
+          "gold": 42,
+          "predicted": 30,
+          "true_positive": 18
+        },
+        "other": {
+          "gold": 0,
+          "predicted": 32,
+          "true_positive": 0
+        }
+      }
+    }
+  }
+}

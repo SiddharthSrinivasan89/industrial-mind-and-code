@@ -7,9 +7,10 @@ question is practical rather than benchmark-oriented:
 **Can probabilistic AI operate inside deterministic industrial systems without degrading the
 system it is placed into — and where exactly does it belong?**
 
-Each experiment places models in a controlled setting, compares them against deterministic and
-classical baselines, and reports operational outcomes (variance ratios, stockouts, diagnostic
-accuracy, output reliability) rather than text quality. The studies use public, synthetic, or
+The studies place models in controlled settings, using deterministic/classical baselines or
+paired model configurations as appropriate. They report task outcomes (variance ratios,
+stockouts, diagnostic accuracy, defect detection, false alarms and output reliability)
+rather than judging prose alone. The studies use public, synthetic, or
 simulated data; no proprietary data is used. Findings are limited to the tested scope.
 
 The public site is hosted through GitHub Pages at `industrialmindandcode.ai`. GitHub Pages
@@ -31,10 +32,16 @@ includes a four-model baseline of 4B-class local models on IBM's FailureSensorIQ
 component-attribution study on simulated maintenance telemetry, and a repeated-run MaintIE study
 of whether independently consistent classifications are more likely to be correct.
 
+**3. Manufacturing visual inspection.** How do general vision models classify,
+name and locate PCB defects, and how do reference images affect detection and
+false alarms? The first case study uses public VisA images, not a production line.
+
 ## Published experiments
 
 | Experiment | Track | Main result |
 |---|---|---|
+| IMC-EXP-016 · [`016-grok-pcb-defect-inspection`](experiments/016-grok-pcb-defect-inspection/) | Manufacturing / visual inspection | On the same 802 VisA PCB images, four known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. Descriptive case study; no factory-readiness claim. |
+| IMC-EXP-014 · [`014-claude-failuresensoriq`](experiments/014-claude-failuresensoriq/) | Industrial sensor questions | On 250 shared questions, Opus 5.5 scored 66% and Sonnet 5.5 50% under strict output scoring; offline replay and relative cost metrics included. |
 | IMC-EXP-013 · `decision1-muse-glimmer-comparison` | Maintenance / local inference | Local Muse Glimmer finished 3/4 answers behind cloud-hosted Decision-1 on 487 matched binary questions; descriptive comparison only. |
 | `agentic-bullwhip-v1-direct-ordering` | Supply chain | All LLM configurations amplified demand variance. |
 | `agentic-bullwhip-v2-context-model-interactions` | Supply chain | Every heuristic beat every LLM condition on OVAR and stockouts. |
@@ -64,6 +71,21 @@ The `docs/blog/` HTML files are hand-authored public writeups derived from those
 
 ## Reproduction entry points
 
+For the PCB case study, start with the [experiment README](experiments/016-grok-pcb-defect-inspection/).
+Its published results replay with Python's standard library and no API keys:
+
+```sh
+cd experiments/016-grok-pcb-defect-inspection
+python3 -m unittest -v test_replay.py
+python3 replay.py
+```
+
+The package also verifies externally acquired VisA files, renders the original
+scientific requests, and provides an optional paid runner for a reader's own
+Azure deployment. Images, credentials, hidden reasoning and private infrastructure
+metadata are not redistributed. A fresh stochastic run is separate from replaying
+the recorded results; see the experiment README for prerequisites and limits.
+
 Start with the experiment README for the study you want to inspect — each states
 prerequisites, data fetch, run commands, and where results land. Most folders include a
 `code/` directory with a runnable entry point; result summaries are stored as JSON under each
@@ -81,7 +103,7 @@ experiment's `results/` tree.
 
 ## Current technical takeaway
 
-The program's strongest finding is architectural. Across both tracks, model quality alone did
+The supply-chain and maintenance studies emphasize architecture. Across those tracks, model quality alone did
 not decide outcomes: in replenishment, variance amplification persisted until the interface
 changed; in diagnosis, a language model only became competitive once handed the site's
 historical statistics — and still did not exceed a simple rule those statistics imply. The

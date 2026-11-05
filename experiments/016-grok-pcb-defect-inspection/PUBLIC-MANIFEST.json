@@ -1,0 +1,16 @@
+{
+  "experiment_id": "IMC-EXP-016",
+  "files": {
+    ".gitignore": "d23f18a2a43fff3d87733817b51b0c1200db62cad039bb6a269e8c87b3b84cee",
+    "LICENSE-DATASET": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+    "README.md": "5da340872b36e9556bfc53b2505e5ffde1825f2748b7c374f6d9120d7da09dde",
+    "expected.json": "66f9db0494ad37aaff26e3245ba74246c16f3fa4060268470d6699c84d60efdd",
+    "inputs.json": "96d3556ecfe6f15b7a7e60858424575d8ce7fb68d0bd5332ece97c9467ae17aa",
+    "provenance.json": "f4354e3a3465668c598f30844a5643bb9b82a616de9642a375d0c8dd7e3c4db3",
+    "replay.py": "267c4303ca6e75b8276c64bf7312969457a21551d4cddf6d6f33248e11046790",
+    "requests.py": "df31fde65625c05686e219e917983895be3c2fd9641a36f7f840ea6b5a207554",
+    "responses.json": "cf22b2481b3abecd51255bfdebcbf42758c597fe36de9f3f7cd90e27b5a8f488",
+    "run_fresh.py": "737aea7d13a607ce9c1f67dee5c4a8829f4517d82d734fa38f9c9cad9aa85491",
+    "test_replay.py": "14c445323869e5d9930d2c46e79d5b38472fb709fa8f7989371d712a8abd81b8"
+  }
+}

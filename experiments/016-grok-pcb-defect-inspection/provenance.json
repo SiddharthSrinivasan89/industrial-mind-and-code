@@ -1,0 +1,36 @@
+{
+  "experiment_id": "IMC-EXP-016",
+  "model": "grok-4.7",
+  "reported_deployment_version": "1",
+  "design": "Descriptive paired public-dataset census; one generation per query/condition, no significance test or factory-readiness claim",
+  "schedule_seed": 16020261102,
+  "source": {
+    "name": "VisA",
+    "authors": "Yang Zou, Jongheon Jeong, Latha Pemula, Dongqing Zhang, Onkar Dabeer",
+    "paper": "https://arxiv.org/abs/2207.14315",
+    "repository": "https://github.com/amazon-science/spot-diff",
+    "archive": "https://amazon-visual-anomaly.s3.us-west-2.amazonaws.com/VisA_20220922.tar",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "settings": {
+    "reasoning": "high",
+    "image_detail": "high",
+    "format": "json_object",
+    "store": true,
+    "sampling_seed_stop_output_limit": "omitted, provider defaults"
+  },
+  "reviewed_result_sha256": "31afa5d82b2ba5f3a1c2a20fa3b837b1927918f06c306aaad400fb0c31aed70d",
+  "original_plan_sha256": "ca1b900dd0620cf54de6b64d35d5e8d65ced27e213f9b5eb6f5b702b7b43618e",
+  "article_sha256": "31cd6cf8f59ba69d5dafdc36e4b0a92a220dce6ecda41a50f5dd91d61508be42",
+  "scientific_review": "Claude Grade B / CHECK_GO; article additionally Astra Grade B / CHECK_GO",
+  "projection": "Only final visible text/status and public image/annotation mapping. No hidden reasoning, account/endpoint metadata, credentials, provider IDs, raw image payloads or private review transcripts.",
+  "replay_limit": "Replays published detection/naming/rectangle-localization counts from projected outputs and source-derived annotation metadata. Not independent proof of original provider execution. Mask-center, latency, billing and transport history are not replayed.",
+  "limitations": [
+    "One stochastic generation and fixed reference bank",
+    "Unknown training overlap and unadjudicated source labels",
+    "No validated near-duplicate audit",
+    "No factory, AOI or human baseline",
+    "Source images not redistributed; fetch upstream"
+  ]
+}

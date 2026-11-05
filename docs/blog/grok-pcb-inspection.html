@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grok 4.7 for PCB Inspection With and Without Reference Images | Industrial Mind &amp; Code</title><meta name="description" content="On 802 VisA PCB test images, known-good references increased defect detection and false alarms. A paired case study of Azure AI Foundry-hosted Grok 4.7.">
+<link rel="canonical" href="https://www.industrialmindandcode.ai/blog/grok-pcb-inspection.html"><link rel="stylesheet" href="../site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
+<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Grok 4.7 for PCB Inspection With and Without Reference Images</h1><p class="meta">Siddharth Srinivasan · November 2026 · IMC-EXP-016</p><p>When applying a general vision model to automated printed circuit board inspection, an operational question is whether providing known-good visual references improves defect detection, and what trade-offs emerge in false alarms. I tested Azure AI Foundry-hosted Grok 4.7 across 802 PCB test query images under two conditions: evaluating each query image alone, and evaluating it alongside four same-type reference images.</p>
+<p>Providing reference images yielded higher defect detection on anomalous boards, alongside an increase in false alarms on normal boards.</p>
+<h2>What I tested</h2>
+<p>I evaluated the model on the public VisA dataset across its four printed circuit board categories. The test set comprises all 802 official test query images, consisting of 400 defective images and 402 normal images. These counts represent test query images rather than verified unique physical boards.</p>
+<p>I ran two inspection conditions:</p>
+<ol>
+<li><strong>Alone:</strong> The model inspected each query image independently.</li>
+<li><strong>With references:</strong> The model inspected the query image alongside four same-type, known-good reference images.</li>
+</ol>
+<p>The reference pool consisted of 16 normal images taken from the dataset's training split. These images were selected separately and passed visual-suitability review to serve as standard baselines for each board type; they were not matched before-and-after pairs for specific query boards.</p>
+<p>The evaluation gathered 1,604 responses across the two conditions. In each call, Grok 4.7 returned an anomaly decision, bounding boxes, and defect labels when it identified an anomaly, and empty boxes and labels when it classified an image as normal. All 1,604 responses conformed to the requested output schema. Output structure and inspection correctness are separate measures, so schema compliance did not determine accuracy.</p>
+<h2>Detection and clearance trade-offs</h2>
+<p>I scored the model's classifications against the source dataset annotations. The two setups resulted in different balances between defect detection and normal board clearance.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Condition</th>
+<th style="text-align: right;">Defects detected</th>
+<th style="text-align: right;">Normal images cleared</th>
+<th style="text-align: right;">False alarms</th>
+<th style="text-align: right;">Missed defects</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alone</td>
+<td style="text-align: right;">238/400 (59.50%)</td>
+<td style="text-align: right;">338/402 (84.08%)</td>
+<td style="text-align: right;">64/402 (15.92%)</td>
+<td style="text-align: right;">162/400 (40.50%)</td>
+</tr>
+<tr>
+<td>With references</td>
+<td style="text-align: right;">341/400 (85.25%)</td>
+<td style="text-align: right;">260/402 (64.68%)</td>
+<td style="text-align: right;">142/402 (35.32%)</td>
+<td style="text-align: right;">59/400 (14.75%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Inspecting images alone, the model detected 238 of 400 defective queries (59.50%) and cleared 338 of 402 normal queries (84.08%), leaving 162 missed defects (40.50%) and 64 false alarms (15.92%).</p>
+<p>With four reference images provided, defect detection rose to 341 of 400 (85.25%), representing a net difference of 103 additional detected defective queries. These additional detections were net changes across the test set rather than a strict superset of the standalone detections. Concurrently, normal clearance decreased to 260 of 402 (64.68%), producing 142 false alarms (35.32%), a net increase of 78 false alerts on normal images.</p>
+<p>This general pattern of higher defect detection paired with lower normal clearance was present across each of the four individual PCB categories, rather than being confined to the aggregate total.</p>
+<h2>Naming and localization</h2>
+<p>Classifying an anomaly correctly is distinct from identifying the defect label or locating its position on the board. I scored naming and spatial localization across the 400 defective queries in each condition.</p>
+<p>Defect-label exact set matching improved from 54 of 400 (13.50%) alone to 104 of 400 (26.00%) with references. Performance varied across specific defect classes:</p>
+<ul>
+<li>Identifying <code>missing</code> components accounted for 8 of 92 applicable images alone, compared to 58 of 92 with references.</li>
+<li>Identifying <code>bent</code> components went from 35 of 50 images alone to 47 of 50 with references.</li>
+<li>For <code>melt</code>, the model identified 1 of 152 applicable images in both conditions.</li>
+</ul>
+<p>These metrics measure exact correspondence to dataset vocabulary terms rather than assessing general text explanations.</p>
+<p>Spatial localization was scored using bounding-rectangle intersection over union (IoU), with a threshold of 0.3 or higher against a bounding rectangle derived from the annotated defect mask, rather than pixel-level segmentation. Localization met this threshold on 61 of the 400 defective queries (15.25%) alone and on 98 of 400 (24.50%) with references. Meeting the bounding-box overlap threshold indicates spatial alignment, which remains distinct from the semantic precision of the returned defect label.</p>
+<h2>Deployment boundaries</h2>
+<p>These observations describe a fixed experimental setup: a single public benchmark dataset, one inference generation per image per condition, and a fixed reference set. The evaluation does not measure run-to-run variation across multiple generations, nor does it establish performance in a live factory environment, line-rate throughput, or comparisons against dedicated automated optical inspection (AOI) hardware or human operators. The benchmark labels were used as published without secondary adjudication, and considerations such as potential training-data overlap and near-duplicate images in public data remain present.</p>
+<p>The reference-image condition caught more defective queries while also flagging 35.32% of normal query images as anomalous. In an industrial screening workflow, the practical choice of whether to supply reference baselines depends on whether the increase in detected defects warrants the secondary review workload created by the higher false-alarm rate. That trade-off depends on production volume, defect prevalence, and line verification procedures, which need to be evaluated in operational settings.</p><p class="meta">Code, data sources, provenance, and reproduction instructions:</p><div class="actions"><a class="icon-link" href="https://github.com/SiddharthSrinivasan89/industrial-mind-and-code/tree/main/experiments/016-grok-pcb-defect-inspection"><span>Code and data on GitHub</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7.3a5.7 5.7 0 0 0-1.5-4 5.3 5.3 0 0 0-.2-4s-1.2-.4-4.1 1.5a14 14 0 0 0-7.4 0C4.7-.4 3.5 0 3.5 0a5.3 5.3 0 0 0-.2 4 5.7 5.7 0 0 0-1.5 4c0 5.7 3.5 6.9 6.8 7.3A3.5 3.5 0 0 0 7.5 18v4" transform="translate(1 1) scale(.9)"/></svg></a></div></article></main><footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer></div></body></html>

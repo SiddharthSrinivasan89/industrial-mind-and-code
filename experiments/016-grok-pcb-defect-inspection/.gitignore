@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+visa-data/
+VisA_20220922.tar
+requests-*/
+rerun-*/
