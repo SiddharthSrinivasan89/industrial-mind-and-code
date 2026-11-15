@@ -1,4 +1,4 @@
-# Experiment 18: Three Decision Models on Industrial Sensor–Failure Knowledge
+# Three Decision Models on Industrial Sensor–Failure Knowledge
 
 ## Abstract
 
