@@ -1,0 +1,53 @@
+{
+  "experiment": "IMC-EXP-018",
+  "series": "Fresh three-provider five-round follow-up, both answer orders; historical runs not pooled",
+  "source": {
+    "name": "IBM FailureSensorIQ",
+    "revision": "5f9a736201916597345285bb6e712e3b8f4f0cfe",
+    "url": "https://huggingface.co/datasets/ibm-research/FailureSensorIQ/resolve/5f9a736201916597345285bb6e712e3b8f4f0cfe/failuresensoriq_standard/all.jsonl",
+    "sha256": "bdc032ab8d73d136372c9ae69276360eb3d85af4d8bfd72ac43bd40d05267898",
+    "selection": "All487single-answer exactly-two-option rows; original content/labels unchanged"
+  },
+  "models": {
+    "decision": {
+      "name": "Microsoft-Decision-1",
+      "version": "1",
+      "hosting": "Microsoft Foundry GlobalStandard",
+      "interface": "Native decision API"
+    },
+    "openai": {
+      "name": "gpt-6-luna",
+      "hosting": "OpenAI",
+      "interface": "Decisions API"
+    },
+    "google": {
+      "name": "gemini-decision-1",
+      "hosting": "Gemini Developer API",
+      "interface": "Decisions API",
+      "identity_limit": "Requested identifier plus authenticated metadata; no returned per-answer model attestation"
+    }
+  },
+  "settings": "One question/request; native formats/defaults; no examples,retrieval,tools or sampling/seed/reasoning/cache overrides",
+  "scientific_result_lock_sha256": "99e63c64f8b65105486858067d5b92d354787dbe56f8438edd6247a7849d9380",
+  "scientific_analysis_sha256": "d5aa41587e40ba522c488455b45d5b6efb945123feff2f496555637860ddbca2",
+  "scientific_review": "Grok4.7 Foundry high, GradeA/CHECK_GO; scientific result review only",
+  "projection": "Model-generated final choices with original public source IDs. No source questions/options/gold masks, raw provider traces/IDs, private endpoints, hidden reasoning, credentials or private reviews. Source obtained separately.",
+  "replay_limits": "Reconstructs accuracy, strata, pairs and repeatability from published choices plus original source. Does not independently attest API execution, operations, identities, usage or invoice.",
+  "recorded_operations_not_replayed": {
+    "decision_attempts": 4915,
+    "decision_recovered_failures": 45,
+    "openai_attempts": 4870,
+    "google_attempts": 4870,
+    "invalid": 0,
+    "refusals": 0,
+    "invoiced_cost": null
+  },
+  "source_limitations": [
+    "Constructed knowledge questions, not telemetry",
+    "476negative/11positivequestions; related items",
+    "Source-consistency audit, not full independent engineering adjudication",
+    "Unknown training exposure",
+    "Upstream licence declarations differ: dataset card/CroissantApache2.0,repositoryrootCCBY4.0; no source dataset redistribution here"
+  ],
+  "article_sha256": "7e5d84f6ac804564f183ebc18d5475e57121efbc349c51980886a1b5d5595cb2"
+}

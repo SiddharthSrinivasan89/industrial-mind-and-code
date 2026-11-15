@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experiment 18: Three Decision Models on Industrial Sensor–Failure Knowledge | Industrial Mind &amp; Code</title><meta name="description" content="Five fresh runs of Microsoft-Decision-1, OpenAI Decisions and Google gemini-decision-1 on487industrial knowledge questions: accuracy, repeatability and answer-order consistency.">
+<link rel="canonical" href="https://www.industrialmindandcode.ai/blog/three-decision-models-failuresensoriq.html"><link rel="stylesheet" href="../site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
+<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Experiment 18: Three Decision Models on Industrial Sensor–Failure Knowledge</h1><p class="meta">Siddharth Srinivasan · November2026 · IMC-EXP-018</p><h2>Abstract</h2>
+<p>IBM FailureSensorIQ tests knowledge of the relationships between industrial equipment failures and sensors. I evaluated Microsoft-Decision-1, OpenAI’s gpt-6-luna via the Decisions API, and Google’s gemini-decision-1 on all 487 two-option, single-answer questions in the original dataset. Each model completed five fresh rounds in both the original and reversed answer orders, producing 14,610 responses. Average accuracy against the dataset’s reference answers was <strong>94.76% for Google, 93.86% for Microsoft, and 78.23% for OpenAI</strong>. Google and Microsoft scored higher than OpenAI in every round and both answer orders. Google and OpenAI repeated the same answers across all five runs of each ordering, including their errors. These findings are limited to this dataset and experiment parameters.</p>
+<h2>1. Introduction</h2>
+<p>As decision-model APIs are evaluated for industrial maintenance and reliability engineering, it becomes important to measure how accurately they answer questions about industrial knowledge. This experiment compares three native decision APIs—Microsoft-Decision-1, OpenAI’s gpt-6-luna, and Google’s gemini-decision-1—on a fixed set of multiple-choice questions from IBM FailureSensorIQ.</p>
+<p>The questions concern relationships between sensors, equipment failures, and industrial asset classes. They provide a focused test of the knowledge used when considering which measurements may help identify a failure.</p>
+<h2>2. Dataset and Experimental Design</h2>
+<p><strong>Dataset.</strong> The source is <a href="https://huggingface.co/datasets/ibm-research/FailureSensorIQ">IBM FailureSensorIQ</a>, containing 8,296 original questions. It is a constructed, template-generated knowledge benchmark based on author-curated sensor–failure mappings. The <a href="https://arxiv.org/html/2506.03278v2">authors’ paper</a> describes an ISO-document foundation and states that no LLM generated the original questions. These are knowledge questions, rather than factory incident records or sensor time series.</p>
+<p>The dataset spans ten asset classes: aero gas turbines, compressors, electric generators, electric motors, fans, industrial gas turbines, power transformers, pumps, reciprocating internal combustion engines, and steam turbines.</p>
+<p>From the 2,667 single-answer questions, I selected all 487 items with exactly two answer options, preserving their wording, options, and reference labels.</p>
+<p>Of these, <strong>476 ask which sensor or failure mode is irrelevant</strong> to the relationship being considered. The remaining <strong>11 ask which sensor is relevant</strong> to a failure. These are called negative and positive questions, respectively: the distinction concerns what the question asks, not whether equipment is healthy or faulty. Some questions reuse a stem with different answer choices, so the 487 items should not be treated as independent examples of unrelated engineering problems.</p>
+<p><strong>Models and hosting.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Hosting</th>
+<th>Interface</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Microsoft-Decision-1, version 1</td>
+<td>Microsoft Foundry</td>
+<td>Native decision API</td>
+</tr>
+<tr>
+<td>OpenAI gpt-6-luna</td>
+<td>OpenAI</td>
+<td>Decisions API</td>
+</tr>
+<tr>
+<td>Google gemini-decision-1</td>
+<td>Google Gemini Developer API</td>
+<td>Decisions API</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Protocol.</strong> Each model received the same question text and answer contents through its native API format, with no examples, retrieval, or tools. I supplied no temperature, seed, reasoning, or cache overrides and did not tune prompts based on observed errors. Every request contained one question.</p>
+<p>I ran five fresh rounds per model. In each round, questions were presented in two orders:</p>
+<ul>
+<li><strong>Original:</strong> answer contents in the published order.</li>
+<li><strong>Reversed:</strong> the contents of A and B exchanged, with the reference answer following the moved content.</li>
+</ul>
+<p>This yielded <strong>4,870 responses per model</strong> (487 questions × 2 orders × 5 rounds) and <strong>14,610 responses in total</strong>.</p>
+<p>Accuracy means agreement with the released reference answers. Every planned question remained in the denominator, and both answer orders received equal weight.</p>
+<h2>3. Overall Results</h2>
+<p><img alt="Average accuracy: Google 94.76%, Microsoft 93.86%, OpenAI 78.23%." src="../images/exp018-decision-accuracy.svg" style="max-width:100%;height:auto;background:white" /></p>
+<p><em>Average accuracy across five fresh rounds and both answer orders.</em></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Average accuracy</th>
+<th style="text-align: right;">Correct / 4,870</th>
+<th style="text-align: right;">Round-to-round SD, percentage points</th>
+<th style="text-align: right;">Questions with varying answers, original / reversed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google gemini-decision-1</strong></td>
+<td style="text-align: right;"><strong>94.76%</strong></td>
+<td style="text-align: right;">4,615</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0 / 0</td>
+</tr>
+<tr>
+<td><strong>Microsoft-Decision-1</strong></td>
+<td style="text-align: right;"><strong>93.86%</strong></td>
+<td style="text-align: right;">4,571</td>
+<td style="text-align: right;">0.20</td>
+<td style="text-align: right;">3 / 8</td>
+</tr>
+<tr>
+<td><strong>OpenAI gpt-6-luna</strong></td>
+<td style="text-align: right;"><strong>78.23%</strong></td>
+<td style="text-align: right;">3,810</td>
+<td style="text-align: right;">0.00</td>
+<td style="text-align: right;">0 / 0</td>
+</tr>
+</tbody>
+</table></div>
+<p>Google’s average was <strong>0.90 percentage points above Microsoft’s</strong>. Microsoft’s average was <strong>15.63 points above OpenAI’s</strong>. This ordering held in every round and both answer orders.</p>
+<p>Google and OpenAI selected exactly the same answer for each question across all five runs of a given ordering. That is the observed repeatability here: repeating the same request produced the same choice, whether it was correct or incorrect. It does not establish that either service will always behave deterministically on other requests or future runs.</p>
+<p>Microsoft showed small variations: three questions received different answers across original-order runs, and eight did so across reversed-order runs.</p>
+<p>Across all repeated responses, Google made <strong>255 incorrect selections</strong>, Microsoft <strong>299</strong>, and OpenAI <strong>1,060</strong>. These counts include repeated answers to the same questions, rather than that many distinct questions.</p>
+<h3>Did the answer stay the same when A and B were swapped?</h3>
+<p>Repeating the same ordering and reversing the options test different things. For the reversal test, I checked whether each model selected the same <strong>answer content</strong> after it moved to the other letter. For example, choosing a sensor under A originally and that same sensor under B after reversal counts as the same answer.</p>
+<p>Across five rounds, each model had 2,435 original–reversed question pairs:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Same answer content</th>
+<th style="text-align: right;">Changed answer content</th>
+<th style="text-align: right;">Same-answer rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google gemini-decision-1</td>
+<td style="text-align: right;">2,310</td>
+<td style="text-align: right;">125</td>
+<td style="text-align: right;">94.87%</td>
+</tr>
+<tr>
+<td>Microsoft-Decision-1</td>
+<td style="text-align: right;">2,366</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">97.17%</td>
+</tr>
+<tr>
+<td>OpenAI gpt-6-luna</td>
+<td style="text-align: right;">1,995</td>
+<td style="text-align: right;">440</td>
+<td style="text-align: right;">81.93%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Microsoft retained the same answer content most often, even though Google had the highest overall accuracy. Retaining an answer does not necessarily mean it was correct.</p>
+<p>Google changed its answer on 25 of 487 questions in every round. OpenAI changed its answer on 88 in every round, while Microsoft changed between 12 and 17. Some changes corrected an error; others turned a correct answer into an incorrect one. For OpenAI, 49 answers went from correct to incorrect and 39 went from incorrect to correct in each round. Its net loss of ten correct answers therefore conceals 88 changed selections.</p>
+<h2>4. Performance by Asset Class</h2>
+<p>On reciprocating internal combustion engines, Microsoft and Google scored approximately 98.6–100%, while OpenAI scored 88.6%. All three reached 100% on aero gas turbines in the original order, though their reversed-order scores were lower.</p>
+<p><strong>Steam turbines</strong> were a lower-scoring category for Microsoft and Google. Microsoft scored 73.1% in the original order and 72.3% in the reversed order; Google scored 69.2% and 73.1%. OpenAI scored higher than both in this category, at 92.3% and 84.6%, despite its lower overall average.</p>
+<p>For <strong>electric generators</strong>, OpenAI scored 59.7–61.1%, while Microsoft and Google scored approximately 90–93%. OpenAI also scored lower on <strong>power transformers</strong> (71.4–72.7%) and <strong>pumps</strong> (65.6–71.9%), where Microsoft and Google remained above 90%.</p>
+<p>These differences show why an overall score can conceal variation between equipment categories.</p>
+<h2>5. Performance by Question Type</h2>
+<p>The questions test the sensor–failure relationship in three ways.</p>
+<p><strong>Which sensor is relevant to a failure?</strong> All three models answered the 11 questions correctly in the original order. In the reversed order, each answered 10 of 11 correctly, or 90.91%. Checking individual answers confirmed that all three missed the same question. This observation does not establish why they made that error.</p>
+<p><strong>Which sensor is irrelevant to a failure?</strong> Microsoft scored approximately 99.3% in the original order and 99.0% in the reversed order. Google scored 98.9% and 99.6%. OpenAI scored 96.3% and 94.1%.</p>
+<p><strong>Which failure mode is irrelevant to a given sensor?</strong> This category accounted for much of the overall difference. Google scored approximately 90.2% and 87.3%, Microsoft 87.0% and 86.6%, and OpenAI 55.6% and 54.1% in the original and reversed orders, respectively.</p>
+<p>OpenAI therefore answered questions about irrelevant sensors more accurately than questions about irrelevant failure modes in this dataset.</p>
+<h2>6. Questions About Relevance and Irrelevance</h2>
+<p>“Polarity” is the distinction between questions asking for a relevant relationship and those asking for an irrelevant one. Because 476 of the 487 questions ask about irrelevance, these questions dominate the overall average.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th style="text-align: right;">Irrelevance questions: original</th>
+<th style="text-align: right;">Irrelevance questions: reversed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google gemini-decision-1</td>
+<td style="text-align: right;">95.2%</td>
+<td style="text-align: right;">94.3%</td>
+</tr>
+<tr>
+<td>Microsoft-Decision-1</td>
+<td style="text-align: right;">94.0%</td>
+<td style="text-align: right;">93.7%</td>
+</tr>
+<tr>
+<td>OpenAI gpt-6-luna</td>
+<td style="text-align: right;">78.8%</td>
+<td style="text-align: right;">76.9%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 11 relevance questions produced the same aggregate scores for all three models: 100% in the original order and 90.91% in the reversed order. This small group should be interpreted separately from the much larger set of irrelevance questions.</p>
+<h2>7. Operational Observations</h2>
+<p>All 14,610 responses could be scored. No model refused to answer or produced an invalid output. This means the answers had the required structure; it does not mean they were all correct.</p>
+<p>Microsoft experienced 45 transport failures that were recovered through retries. OpenAI and Google recorded no operational failures. No controlled comparison of speed or throughput was made, and actual invoiced costs were unavailable.</p>
+<h2>8. Limitations and Scope</h2>
+<p>These findings are limited to this dataset and experiment parameters. The repeated runs describe consistency on the same questions; they do not create a larger set of independent engineering problems. No statistical significance test was performed.</p>
+<p>Native API formats and service defaults differ by provider. The comparison therefore reflects the tested model-and-API configurations. It does not establish a general ranking of model families or performance in an operating plant.</p>
+<h2>9. Conclusion</h2>
+<p>On IBM FailureSensorIQ’s two-option subset, <strong>Google’s gemini-decision-1 achieved 94.76% average accuracy</strong>, followed by <strong>Microsoft-Decision-1 at 93.86%</strong> and <strong>OpenAI’s gpt-6-luna at 78.23%</strong>. Google and Microsoft performed well on this industrial knowledge task, although their advantage was not uniform across every equipment category. OpenAI scored higher on steam turbines.</p>
+<p>Repeated runs showed stable behavior, but stability preserved errors too. Google and OpenAI repeated their choices across all five runs of each ordering, while Microsoft varied slightly. Reversing answer order also changed performance, including a shared error on one of the 11 relevance questions.</p>
+<p>For practitioners, the useful lesson is to evaluate the exact model and API on the intended task, inspect results by question and equipment type, and distinguish repeatability from correctness.</p><p class="meta">Code, data sources, provenance and reproduction instructions:</p><div class="actions"><a class="icon-link" href="https://github.com/SiddharthSrinivasan89/industrial-mind-and-code/tree/main/experiments/018-openai-decisions-failuresensoriq-binary487"><span>Code and data on GitHub</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7.3a5.7 5.7 0 0 0-1.5-4 5.3 5.3 0 0 0-.2-4s-1.2-.4-4.1 1.5a14 14 0 0 0-7.4 0C4.7-.4 3.5 0 3.5 0a5.3 5.3 0 0 0-.2 4 5.7 5.7 0 0 0-1.5 4c0 5.7 3.5 6.9 6.8 7.3A3.5 3.5 0 0 0 7.5 18v4" transform="translate(1 1) scale(.9)"/></svg></a></div></article></main><footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer></div></body></html>
