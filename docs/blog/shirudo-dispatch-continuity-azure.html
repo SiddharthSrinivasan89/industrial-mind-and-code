@@ -3,7 +3,11 @@
 <title>Can Shirudo keep simulated stations running through a dispatch fault? | Industrial Mind &amp; Code</title><meta name="description" content="In a two-station simulation on Azure, a signed Shirudo rule blocked a four-second dispatch hold. All 2,064 protected orders finished on time.">
 <link rel="canonical" href="https://www.industrialmindandcode.ai/blog/shirudo-dispatch-continuity-azure.html"><link rel="stylesheet" href="../site.css"></head>
 <body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
-<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Can Shirudo keep simulated stations running through a dispatch fault?</h1><p class="meta">Siddharth Srinivasan · December 2026</p><section aria-labelledby="article-tldr">
+<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Can Shirudo keep simulated stations running through a dispatch fault?</h1><p class="meta">Siddharth Srinivasan · December 2026</p><section aria-labelledby="what-is-shirudo">
+<h2 id="what-is-shirudo">What is Shirudo?</h2>
+<p><a href="https://openai.com/index/introducing-shirudo/">Shirudo</a> is an open-source Linux security tool from OpenAI and Cisco. On a compatible Linux system, it lets engineers apply a temporary rule to block a specific operation while an application keeps running. That can give the team time to prepare and roll out a permanent patch.</p>
+</section>
+<section aria-labelledby="article-tldr">
 <h2 id="article-tldr">TL;DR</h2>
 <ul>
 <li>With the Shirudo rule active, all 2,064 orders finished on time. The longest gap between station completions was 396 milliseconds with the rule on and 4.29 seconds with it off.</li>
@@ -16,7 +20,7 @@
 </section>
 <p class="lead">When a shop-floor dispatch server stops sending orders, stations can run out of work even when their machines are healthy. I tested whether a narrowly scoped rule could prevent one kind of dispatch interruption while orders kept reaching two simulated stations. Across four matched pairs, the simulator refused 191 of 2,064 orders with the rule off. With the rule on, all 2,064 orders finished on time.</p>
 <h2>How the simulated fault works</h2>
-<p>To test live intervention without restarting the dispatcher, I used <a href="https://openai.com/index/introducing-shirudo/">Shirudo</a>, an open-source Linux runtime from OpenAI and Cisco for signed, narrowly scoped protections. Shirudo uses eBPF, which lets Linux run small, verified programs at specific points in the operating system.</p>
+<p>Shirudo uses eBPF, which lets Linux run small, verified programs at specific points in the operating system.</p>
 <p>I built a four-second hold into an isolated dispatch simulator. In each run, I scheduled a write to a disposable control file at 19 seconds and set the hold to expire at 23 seconds. When the write succeeded, the dispatcher refused new orders until expiry. Work already sent to a station could finish. Refused orders never reached a station and were never replayed.</p>
 <p>In the protected arm of each test, a signed Linux file-open rule denied a fresh write to that single control file by the dispatcher process. The same dispatcher process stayed running. It could still read the control file and write a different file. A separate process running as the same user could still write the control file. With the rule off, the hold write succeeded. With the rule on, the operating system blocked the write and left the file unchanged, while the underlying simulator logic stayed identical. A signed unload then removed the rule without restarting the dispatcher.</p>
 <h2>Inside the matched lab test</h2>
