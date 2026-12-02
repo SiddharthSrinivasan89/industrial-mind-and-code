@@ -1,48 +1,92 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Can Shirudo keep simulated stations running through a dispatch fault? | Industrial Mind &amp; Code</title><meta name="description" content="In a two-station simulation on Azure, a signed Shirudo rule blocked a four-second dispatch hold. All 2,064 protected orders finished on time.">
+<title>Testing Shirudo on industrial use cases | Industrial Mind &amp; Code</title><meta name="description" content="A simulated shop-floor test in Azure. With the Shirudo rule active, all 2,064 work orders finished on time.">
 <link rel="canonical" href="https://www.industrialmindandcode.ai/blog/shirudo-dispatch-continuity-azure.html"><link rel="stylesheet" href="../site.css"></head>
 <body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
-<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Can Shirudo keep simulated stations running through a dispatch fault?</h1><p class="meta">Siddharth Srinivasan · December 2026</p><section aria-labelledby="what-is-shirudo">
-<h2 id="what-is-shirudo">What is Shirudo?</h2>
-<p><a href="https://openai.com/index/introducing-shirudo/">Shirudo</a> is an open-source Linux security tool from OpenAI and Cisco. On a compatible Linux system, it lets engineers apply a temporary rule to block a specific operation while an application keeps running. That can give the team time to prepare and roll out a permanent patch.</p>
-</section>
-<section aria-labelledby="article-tldr">
+<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Testing Shirudo on industrial use cases</h1><p class="meta">Siddharth Srinivasan · December 2026</p><p class="lead">Can a temporary security rule keep work orders moving? A simulated shop-floor test in Azure.</p>
 <h2 id="article-tldr">TL;DR</h2>
 <ul>
-<li>With the Shirudo rule active, all 2,064 orders finished on time. The longest gap between station completions was 396 milliseconds with the rule on and 4.29 seconds with it off.</li>
-<li>In the rule-off runs, the dispatcher stayed running and refused new work during the hold. This was a built-in simulator fault.</li>
+<li><strong id="what-is-shirudo">What is Shirudo?</strong> An open-source Linux security tool from OpenAI and Cisco. It lets engineers block a specific operation on a compatible Linux system while it’s running, giving them time to prepare a permanent patch. <a href="https://openai.com/index/introducing-shirudo/">OpenAI and Cisco’s introduction</a></li>
+<li><strong>Why should an industrial team care?</strong> The dispatcher is the software that sends work orders to production stations. If it stops sending new orders, the stations can go idle while the server is still up. If a temporary rule can block what caused the interruption, plant engineers could keep work moving while they prepare a fix.</li>
 </ul>
-</section>
-<section aria-labelledby="article-abstract">
 <h2 id="article-abstract">Abstract</h2>
-<p>I tested whether a signed Shirudo rule could keep a Linux dispatch service sending work through a programmed four-second hold. Four nested Linux guests on Azure each ran one matched pair. Within each pair, both runs used the same dispatcher, two simulated stations and order schedule. Two constructed workloads ran in both protection orders. With the rule off, 1,873 of 2,064 orders finished on time and 191 were refused before reaching a station. With the rule on, Shirudo blocked the hold write and all 2,064 orders finished on time without a dispatcher restart. These results apply to the simulated fault and workloads tested on a prepared kernel with a software TPM.</p>
-</section>
-<p class="lead">When a shop-floor dispatch server stops sending orders, stations can run out of work even when their machines are healthy. I tested whether a narrowly scoped rule could prevent one kind of dispatch interruption while orders kept reaching two simulated stations. Across four matched pairs, the simulator refused 191 of 2,064 orders with the rule off. With the rule on, all 2,064 orders finished on time.</p>
-<h2>How the simulated fault works</h2>
-<p>Shirudo uses eBPF, which lets Linux run small, verified programs at specific points in the operating system.</p>
-<p>I built a four-second hold into an isolated dispatch simulator. In each run, I scheduled a write to a disposable control file at 19 seconds and set the hold to expire at 23 seconds. When the write succeeded, the dispatcher refused new orders until expiry. Work already sent to a station could finish. Refused orders never reached a station and were never replayed.</p>
-<p>In the protected arm of each test, a signed Linux file-open rule denied a fresh write to that single control file by the dispatcher process. The same dispatcher process stayed running. It could still read the control file and write a different file. A separate process running as the same user could still write the control file. With the rule off, the hold write succeeded. With the rule on, the operating system blocked the write and left the file unchanged, while the underlying simulator logic stayed identical. A signed unload then removed the rule without restarting the dispatcher.</p>
-<h2>Inside the matched lab test</h2>
-<p>I ran this experiment on December 2, 2026, using Shirudo revision <code>0132734bb2ef04cde6f7<wbr>3f85aedac776a4e60a6c</code>. The testbed used four fresh nested Linux guests on one Azure host, each running a prepared test kernel and a software TPM. I followed the controlled fault-injection approach described in <a href="https://learn.microsoft.com/en-us/azure/well-architected/reliability/reliability-test">Azure's reliability testing guidance</a> in the nested guests.</p>
-<p>Each guest ran one matched pair of 36-second scenarios against the same dispatcher and two station processes. Both arms in a pair received the exact same offered schedule, with the same fault write attempted under load. Each station processed one job at a time across several prescribed cycle durations.</p>
-<p>I tested two traffic profiles. The mixed profile offered 480 orders per arm at a baseline rate of 8 orders per second with bursts of 20 per second. The surge profile offered 552 orders per arm at 10 orders per second with bursts of 22 per second. Each profile ran twice in reversed order, once with the rule off first and once with the rule on first, to check whether the result changed when I reversed the order.</p>
-<h2>What the four pairs produced</h2>
-<p>Across all four pairs, 2,064 orders were offered with the rule off and 2,064 with the rule on. In the unprotected arms, 1,873 orders completed on time and 191 were refused before reaching a station. In the protected arms, all 2,064 orders completed on time with zero refusals. Reversing the run order produced the same pattern.</p>
+<p>I tested a signed Shirudo rule against a fault I built into a shop-floor simulator. The fault made the dispatcher refuse new orders for four seconds. I compared runs with and without the rule across two simulated workloads. Without the rule, 191 of 2,064 orders were refused before reaching a station. With the rule, all 2,064 finished on time.</p>
+<h2>The premise</h2>
+<p>Picture two stations that just finished their jobs and are waiting for the next order. The server is up and the dispatcher is running, but no new orders are reaching either station.</p>
+<p>I wanted to see whether Shirudo could keep work flowing in that situation. I built a test fault that made the dispatcher refuse incoming orders for four seconds. The dispatcher kept running, and the stations could finish work they had already accepted.</p>
+<h2>What I set up</h2>
+<p><strong>Order flow</strong></p>
+<p>Workload generator → Dispatcher → Station A or Station B</p>
+<p>The workload generator sent orders on a schedule. Each order named its destination, and the dispatcher forwarded it to that station. The station acknowledged receipt, simulated one job at a time, and reported completion back to the dispatcher.</p>
+<p>I ran the generator, dispatcher, and both simulated stations inside a single Linux virtual machine. All their messages stayed inside that machine. I used one Azure host and a fresh Linux virtual machine for each of the four test pairs.</p>
+<h2>What I deployed</h2>
+<p>Each Linux virtual machine ran Shirudo on a Linux kernel prepared for the test. A software trusted platform module (TPM) provided signed measurements. I used them to verify the rule had been loaded and removed.</p>
+<p>The dispatcher began refusing orders when its scheduled write to a test control file succeeded. I deployed a signed rule that blocked the dispatcher from opening that one file for writing. With the rule active, the dispatcher could still read the file and write to a different file. A separate test process could still write to the control file.</p>
+<h2>How I tested it</h2>
+<p>Each pair replayed the same 36-second order schedule twice, once with the rule active when the dispatcher attempted the write and once without it. I ran two pairs per workload, reversing which condition went first in the second pair.</p>
 <div class="table-scroll"><table>
-<caption>Orders completed on time out of orders offered in each matched pair.</caption>
-<thead><tr><th scope="col">Workload and first run</th><th scope="col">Rule off</th><th scope="col">Rule on</th></tr></thead><tbody>
-<tr><th scope="row">Mixed, rule off first</th><td>436 / 480</td><td>480 / 480</td></tr>
-<tr><th scope="row">Mixed, rule on first</th><td>436 / 480</td><td>480 / 480</td></tr>
-<tr><th scope="row">Surge, rule off first</th><td>501 / 552</td><td>552 / 552</td></tr>
-<tr><th scope="row">Surge, rule on first</th><td>500 / 552</td><td>552 / 552</td></tr>
-<tr><th scope="row">Total</th><td>1,873 / 2,064</td><td>2,064 / 2,064</td></tr>
-</tbody></table></div>
-<p>The longest gap between consecutive completions at any station reached 4.29 seconds with the rule off and 396 milliseconds with the rule on. This measures time between finished jobs in the simulator. Once the four-second hold expired in the unprotected arms, every station produced its first new completion within 88 milliseconds.</p>
-<p>Before the experiment, I set deadlines of 250 milliseconds for acknowledgment and 750 milliseconds for completion, both measured from each order’s scheduled release. Every protected order and every accepted rule-off order met both limits. In the protected arms, the worst acknowledgment took 16.8 milliseconds and the worst completion took 81.3 milliseconds. At both stations in all eight runs, accepted jobs finished in sequence and station cycles never overlapped. The largest overrun beyond a prescribed cycle duration was 10.8 milliseconds.</p>
-<h2>What the lab evidence covers</h2>
-<p>Each guest successfully loaded and removed the signed rule. I checked 24 attestation records from the guests’ software TPMs (simulated trusted platform modules). All matched the expected histories of loading and removing the rule. Hardware-backed trust was outside the scope of the lab. After the runs, I verified that all four guests stopped, deallocated the outer Azure VM, and removed its temporary public IP. A separate read-only review with Claude Opus 5.5 reproduced the experiment summary and verified all 256 archive entries against their recorded hashes.</p>
-<p>I designed the fault around a write that the rule could intercept and tested it on a prepared kernel with constructed workloads. Real exploits, production compatibility, performance overhead, server crashes and equipment safety were outside the test.</p>
-<h2>Conclusion</h2>
-<p>The operating question during patch preparation is whether a temporary rule can block the fault while the service keeps doing its job. In this experiment, the same dispatcher kept sending work to both simulated stations because Shirudo blocked the write that would have put dispatch on hold. The result held across both workloads and both run orders for this specific fault.</p>
+<caption>Order schedules used for each run.</caption>
+<thead>
+<tr>
+<th scope="col">Workload</th>
+<th scope="col">Orders per run</th>
+<th scope="col">Normal rate</th>
+<th scope="col">Rate during each of two eight-second bursts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Mixed</th>
+<td>480</td>
+<td>8 orders/s</td>
+<td>20 orders/s</td>
+</tr>
+<tr>
+<th scope="row">Surge</th>
+<td>552</td>
+<td>10 orders/s</td>
+<td>22 orders/s</td>
+</tr>
+</tbody>
+</table></div>
+<p>I scheduled the write for second 19. If it succeeded, the dispatcher would resume accepting orders at second 23. In the protected runs, I loaded the rule before the attempt and removed it later in the same run. The dispatcher kept running through both changes.</p>
+<p>I measured timing from each order’s scheduled release. To count as on time, the station’s acknowledgment had to reach the dispatcher within 250 milliseconds, and its completion report within 750 milliseconds.</p>
+<h2>What I found</h2>
+<div class="table-scroll"><table>
+<caption>Results across four matched test pairs.</caption>
+<thead>
+<tr>
+<th scope="col">Across four matched pairs</th>
+<th scope="col">Rule off when the write was attempted</th>
+<th scope="col">Rule on when the write was attempted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Orders offered</th>
+<td>2,064</td>
+<td>2,064</td>
+</tr>
+<tr>
+<th scope="row">Orders completed on time</th>
+<td>1,873</td>
+<td>2,064</td>
+</tr>
+<tr>
+<th scope="row">Orders refused before reaching a station</th>
+<td>191</td>
+<td>0</td>
+</tr>
+<tr>
+<th scope="row">Longest gap between successive completions at any station</th>
+<td>4.29 s</td>
+<td>396 ms</td>
+</tr>
+</tbody>
+</table></div>
+<p>Without protection, both stations ran out of work. After the interruption ended, each station completed its first new order within 88 milliseconds. With protection, the write was blocked and both stations kept receiving new orders. The longest gap between completions was 396 milliseconds, about the same as the longest gap during normal dispatch with the rule off.</p>
+<p>I chose a fault triggered by an operation Shirudo could intercept. The results cover that fault, the prepared Linux kernel, and the two simulated workloads. Real exploits, compatibility with production systems, and equipment safety were outside the test.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>In the simulator, Shirudo blocked the write that would have interrupted dispatch. The dispatcher kept running in both conditions. Refused orders and the gaps between completed jobs showed whether the stations were still getting work.</p>
+<p>For a plant where a permanent patch requires downtime, the value would be keeping dispatch working until a planned maintenance window. If a rule can block the trigger and preserve normal dispatch on the plant’s own Linux system, operations and IT teams could keep work moving while they prepare the patch. They would apply the permanent fix during the maintenance window.</p>
 <p class="meta">Upstream Shirudo source at the revision used in the lab.</p><div class="actions"><a class="icon-link" href="https://github.com/shirudo-dev/shirudo/tree/0132734bb2ef04cde6f73f85aedac776a4e60a6c"><span>Tested Shirudo source on GitHub</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.8-1.6 6.8-7.3a5.7 5.7 0 0 0-1.5-4 5.3 5.3 0 0 0-.2-4s-1.2-.4-4.1 1.5a14 14 0 0 0-7.4 0C4.7-.4 3.5 0 3.5 0a5.3 5.3 0 0 0-.2 4 5.7 5.7 0 0 0-1.5 4c0 5.7 3.5 6.9 6.8 7.3A3.5 3.5 0 0 0 7.5 18v4" transform="translate(1 1) scale(.9)"/></svg></a></div></article></main><footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer></div></body></html>
