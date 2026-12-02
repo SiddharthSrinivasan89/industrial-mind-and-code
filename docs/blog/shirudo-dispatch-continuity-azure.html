@@ -86,6 +86,11 @@
 </table></div>
 <p>Without protection, both stations ran out of work. After the interruption ended, each station completed its first new order within 88 milliseconds. With protection, the write was blocked and both stations kept receiving new orders. The longest gap between completions was 396 milliseconds, about the same as the longest gap during normal dispatch with the rule off.</p>
 <p>I chose a fault triggered by an operation Shirudo could intercept. The results cover that fault, the prepared Linux kernel, and the two simulated workloads. Real exploits, compatibility with production systems, and equipment safety were outside the test.</p>
+<section aria-labelledby="ai-agents">
+<h2 id="ai-agents">What this could mean for AI agents</h2>
+<p>Imagine an AI maintenance agent that reads work orders. Someone slips an instruction into one asking the agent to overwrite a protected configuration file. That’s a prompt injection attempt. If the agent follows the instruction, Linux could still deny the write under a Shirudo rule that covers the file and the process that actually opens it. The agent could carry on reading work orders and performing other permitted tasks.</p>
+<p>I tested that file-write control with the simulated dispatcher. For an agent, the same mechanism could apply to actions a tool performs on the protected Linux host. If a remote service makes the change on the agent’s behalf, that service needs to enforce the agent’s permissions.</p>
+</section>
 <h2 id="conclusion">Conclusion</h2>
 <p>In the simulator, Shirudo blocked the write that would have interrupted dispatch. The dispatcher kept running in both conditions. Refused orders and the gaps between completed jobs showed whether the stations were still getting work.</p>
 <p>For a plant where a permanent patch requires downtime, the value would be keeping dispatch working until a planned maintenance window. If a rule can block the trigger and preserve normal dispatch on the plant’s own Linux system, operations and IT teams could keep work moving while they prepare the patch. They would apply the permanent fix during the maintenance window.</p>
