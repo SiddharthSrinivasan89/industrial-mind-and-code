@@ -40,7 +40,6 @@ false alarms? The first case study uses public VisA images, not a production lin
 
 | Experiment | Track | Main result |
 |---|---|---|
-| IMC-EXP-024 · [`024-two-plant-downtime`](experiments/024-two-plant-downtime/) | Plant analytics / downtime reporting | Both approaches answered 11 of 12 hard questions correctly with the same rules. Plain text had the lower median answer time. |
 | IMC-EXP-016 · [`016-grok-pcb-defect-inspection`](experiments/016-grok-pcb-defect-inspection/) | Manufacturing / visual inspection | On the same 802 VisA PCB images, four known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. Descriptive case study; no factory-readiness claim. |
 | IMC-EXP-014 · [`014-claude-failuresensoriq`](experiments/014-claude-failuresensoriq/) | Industrial sensor questions | On 250 shared questions, Opus 5.5 scored 66% and Sonnet 5.5 50% under strict output scoring; offline replay and relative cost metrics included. |
 | IMC-EXP-013 · `decision1-muse-glimmer-comparison` | Maintenance / local inference | Local Muse Glimmer finished 3/4 answers behind cloud-hosted Decision-1 on 487 matched binary questions; descriptive comparison only. |
@@ -55,6 +54,10 @@ false alarms? The first case study uses public VisA images, not a production lin
 | `pdm-component-attribution-v1-azure` | Diagnosis | On simulated maintenance telemetry, a trained classifier (0.995 macro-F1) and a one-line recent-error rule (0.923) beat every LLM; models reached 0.86–0.91 only when given the training-period history, and never exceeded the rule. |
 | `004-maintie-operational-reliability` | Maintenance classification | Cross-level consistency repeatedly marked more accurate subsets across five new runs per model, but consistent mistakes remained common. |
 | `012-ibm-failuresensoriq-provider-defaults` | Diagnosis | On 170 matched questions at provider defaults, Pro93/170 and Flash92/170 differed by one answer; multiple selections materially affected strict accuracy. |
+
+## Published pilots
+
+- [Testing Auto Ontology on plant downtime](experiments/two-plant-downtime/). With the same downtime rules, both approaches answered 11 of 12 hard questions correctly.
 
 ## Repository layout
 
