@@ -1,0 +1,20 @@
+{
+  "experiment_id": "IMC-EXP-024",
+  "answering_model": "GPT-6.2 Sol",
+  "answering_model_version": "2026-11-17",
+  "context_entries_per_question_max": 12,
+  "max_model_output_tokens_per_turn": 8192,
+  "max_model_requested_sql_calls": 2,
+  "model_response_format": "JSON object",
+  "question_count": 240,
+  "group_count": 60,
+  "questions_per_group": 4,
+  "plain_text_retrieval": "BM25 ranking followed by a second pass using site identifiers",
+  "ontology_retrieval": "Native lexical term search followed by native relationships based on shared site views",
+  "embedding_retrieval": false,
+  "group_bootstrap": {
+    "seed": 20261203,
+    "draws": 10000,
+    "interval_indices_zero_based": [249, 9749]
+  }
+}

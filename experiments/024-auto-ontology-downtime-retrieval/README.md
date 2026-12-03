@@ -26,3 +26,25 @@ and week in both cases.
 
 [Published article](https://www.industrialmindandcode.ai/blog/auto-ontology-plant-downtime.html)
 · [Experiment registration](REGISTRATION.json)
+
+## Replay the reported scores
+
+Clone the public repository and run the replay with Python 3.10 or later. The
+script uses the standard library and requires no model, database, or credentials.
+
+```sh
+cd experiments/024-auto-ontology-downtime-retrieval
+python3 replay.py
+```
+
+The [paired outcomes](paired-outcomes.csv) contain one row per scored question.
+The plant-pair numbers are newly assigned for this release. The file includes
+answer category, scenario source, and binary flags for correctness and retrieval
+coverage in both conditions. The script reproduces the counts, comparison by
+answer mode and scenario source, and the 95% interval. The interval uses 10,000
+resamples of whole plant pairs, with the seed and index choices in the
+[configuration](replay-config.json).
+
+This replay begins with recorded correctness and coverage flags. It does not
+rerun the model or independently rescore its answers. The original prompts,
+source catalog and SQL data, and raw responses are outside this release.
