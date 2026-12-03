@@ -40,6 +40,7 @@ false alarms? The first case study uses public VisA images, not a production lin
 
 | Experiment | Track | Main result |
 |---|---|---|
+| IMC-EXP-024 · [Auto Ontology for plant downtime reporting](experiments/024-auto-ontology-downtime-retrieval/) | Manufacturing / reporting | On 240 paired questions, Auto Ontology scored 234/240 and plain-text search scored 231/240. The comparison did not establish an overall accuracy advantage. |
 | IMC-EXP-016 · [`016-grok-pcb-defect-inspection`](experiments/016-grok-pcb-defect-inspection/) | Manufacturing / visual inspection | On the same 802 VisA PCB images, four known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. Descriptive case study; no factory-readiness claim. |
 | IMC-EXP-014 · [`014-claude-failuresensoriq`](experiments/014-claude-failuresensoriq/) | Industrial sensor questions | On 250 shared questions, Opus 5.5 scored 66% and Sonnet 5.5 50% under strict output scoring; offline replay and relative cost metrics included. |
 | IMC-EXP-013 · `decision1-muse-glimmer-comparison` | Maintenance / local inference | Local Muse Glimmer finished 3/4 answers behind cloud-hosted Decision-1 on 487 matched binary questions; descriptive comparison only. |
