@@ -1,4 +1,4 @@
-# IMC-EXP-024 — Auto Ontology for plant downtime reporting
+# IMC-EXP-024 — Testing NVIDIA Auto Ontology
 
 This completed experiment compared plain-text search and NVIDIA Auto Ontology on
 240 held-out questions across 60 synthetic two-plant scenarios. The two conditions
