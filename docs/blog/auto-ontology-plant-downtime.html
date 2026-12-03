@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Testing Auto Ontology on plant downtime | Industrial Mind &amp; Code</title><meta name="description" content="With the same 17 downtime rules, Auto Ontology and plain text tied on the hard questions. Plain text had the lower median answer time.">
+<link rel="canonical" href="https://www.industrialmindandcode.ai/blog/auto-ontology-plant-downtime.html"><link rel="stylesheet" href="../site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
+<main id="main"><article class="article"><a class="icon-link" href="index.html"><span>All articles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><h1>Testing Auto Ontology on plant downtime</h1><p class="meta">Siddharth Srinivasan · December 2026</p>
+<p class="lead">At a morning production review, a manager asks, “Which line lost a larger share of its scheduled time to unplanned stops?” One line logs each stop. The other records the machine’s state over time. Comparing the two means deciding which events count as unplanned and which hours count as scheduled production.</p>
+<h2>TL;DR</h2>
+<p>I compared two ways of giving an AI model the same 17 downtime rules, using a plain-text rule sheet and an Auto Ontology glossary. Both versions got 11 of 12 hard questions right. Plain text had the lower median answer time.</p>
+<h2>Why the rules matter</h2>
+<p>Imagine a report that shows 30 minutes of unplanned downtime. The rate depends on how many hours the line was scheduled to run. A planned maintenance stop can stay in that total when it falls within scheduled production. Time already set aside for no production comes out. Two reports can agree on the minutes lost and still give different rates.</p>
+<p>An ontology gives an AI a structured map of business terms and the data behind them. I wanted to know whether presenting the downtime rules through NVIDIA’s open-source Auto Ontology library helped the model apply them. <a href="https://github.com/NVIDIA/auto-ontology">NVIDIA Auto Ontology</a></p>
+<h2>What I tested</h2>
+<p>I used Panos Ntoas’s stop records and documented shifts from a heavy-clay production line, and records from one packaging machine published by Diego Tosato and colleagues. I supplied a synthetic shift calendar for packaging. The records cover different periods, so the comparison is about the reporting method across two kinds of production data. <a href="https://doi.org/10.5281/zenodo.24553268">Heavy-clay downtime dataset</a> · <a href="https://doi.org/10.5281/zenodo.7071747">Packaging Industry Anomaly Detection dataset</a></p>
+<p>Both versions used GPT-6.2 Sol on Azure with the same read-only PostgreSQL database and the same tool for running SQL queries. In one version, the model received a rule sheet covering shift boundaries, stop categories, and how to calculate the rate. In the other, it received those same 17 rules as glossary entries. I used Auto Ontology’s search to put entries that matched the question first and included the rest after them.</p>
+<h2>How I checked the answers</h2>
+<p>I asked 24 questions in each version. Sixteen called for a number, including four simple checks and 12 that required applying the downtime rules. Four questions needed clarification. Another four asked for information the data could not supply.</p>
+<p>I checked the reference database queries against a separate calculation using the recorded time intervals. A numeric answer needed both a correct query result and an explanation supported by the data. Before the test, I set a threshold for pursuing the glossary approach further. It had to get at least three more of the hard questions right and do at least as well on clarification and unavailable-data questions.</p>
+<h2>What I found</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th scope="col">Measure</th>
+<th style="text-align: right;">Plain text</th>
+<th style="text-align: right;">Auto Ontology</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hard questions answered correctly</td>
+<td style="text-align: right;">11/12</td>
+<td style="text-align: right;">11/12</td>
+</tr>
+<tr>
+<td>Simple checks answered correctly</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">4/4</td>
+</tr>
+<tr>
+<td>Correct numeric query results</td>
+<td style="text-align: right;">15/16</td>
+<td style="text-align: right;">15/16</td>
+</tr>
+<tr>
+<td>Correct clarifications</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">4/4</td>
+</tr>
+<tr>
+<td>Correct unavailable-data answers</td>
+<td style="text-align: right;">4/4</td>
+<td style="text-align: right;">4/4</td>
+</tr>
+<tr>
+<td>Median answer time</td>
+<td style="text-align: right;">5.26 s</td>
+<td style="text-align: right;">7.34 s</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Answer time covers model calls and intermediate database queries. It excludes rule lookup and the separate execution of the final query for scoring.</em></p>
+<p>Each version got one hard question right that the other missed. The other ten tied. The rule-sheet version gave the correct figures for one clay question in its explanation. The accompanying SQL query failed to run. The glossary version counted the seconds twice in a packaging query, creating an apparent overlap in the calculation. It then incorrectly reported that the data could not answer the question.</p>
+<h2>What I’d use for this task</h2>
+<p>I’d start with the rule sheet for a report like this. With the full set of rules in each prompt, Auto Ontology showed no measurable benefit on the questions I tested and fell short of the three-win threshold. The pilot covers one model and two datasets, with a synthetic schedule for packaging.</p>
+<p>In a rollout across several plants, the definitions, shift calendars, and equipment mappings may live in different systems. I’d test whether an ontology helps the agent find and apply the right rules in that setting.</p>
+</article></main><footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer></div></body></html>
