@@ -1,23 +1,16 @@
 # Industrial Mind & Code
 
-Industrial Mind & Code is an independent research repository for testing AI — large language
-models and small local models — inside industrial engineering decision environments. The core
-question is practical rather than benchmark-oriented:
+I test large language models and small local models in industrial engineering
+workflows. My central question is practical.
 
 **Can probabilistic AI operate inside deterministic industrial systems without degrading the
 system it is placed into — and where exactly does it belong?**
 
-The studies place models in controlled settings, using deterministic/classical baselines or
-paired model configurations as appropriate. They report task outcomes (variance ratios,
-stockouts, diagnostic accuracy, defect detection, false alarms and output reliability)
-rather than judging prose alone. The studies use public, synthetic, or
-simulated data; no proprietary data is used. Findings are limited to the tested scope.
+I compare models with established methods or matched model configurations.
+I measure what matters to the task, such as order variance, stockouts,
+diagnostic accuracy, defect detection, false alarms, and output reliability.
 
-The public site is hosted through GitHub Pages at `industrialmindandcode.ai`. GitHub Pages
-deploys from `docs/`: the homepage is `docs/index.html`, and experiment writeups live under
-`docs/blog/`.
-
-[Browse the article archive](docs/blog/index.html) · [Experiment index](#experiment-index) · [Reproduction entry points](#reproduction-entry-points)
+[Browse the article archive](https://www.industrialmindandcode.ai/blog/index.html) · [Experiment index](#experiment-index) · [Replay the results](#replay-the-results)
 
 ## Experiment index
 
@@ -25,20 +18,21 @@ deploys from `docs/`: the homepage is `docs/index.html`, and experiment writeups
 
 | Study | Public materials | Main result |
 |---|---|---|
-| IMC-EXP-025 · [Wheel inspection in a physical AI simulation](docs/blog/physical-ai-wheel-inspection.html) | Article and media | An Isaac Sim demonstration of camera-based wheel inspection and robot positioning. |
-| IMC-EXP-024 · [Testing NVIDIA Auto Ontology](docs/blog/auto-ontology-plant-downtime.html) | [Experiment package](experiments/024-auto-ontology-downtime-retrieval/) | Auto Ontology scored 234/240 and plain-text search 231/240. The comparison did not establish an overall accuracy advantage. |
-| IMC-EXP-018 · [Three Decision Models on Industrial Sensor–Failure Knowledge](docs/blog/three-decision-models-failuresensoriq.html) | [Replay package](experiments/018-openai-decisions-failuresensoriq-binary487/) | Across both answer orders, Google Gemini scored 94.76%, Microsoft Decision-1 93.86%, and OpenAI Decisions 78.23%. |
-| IMC-EXP-016 · [Grok 4.7 for PCB Inspection With and Without Reference Images](docs/blog/grok-pcb-inspection.html) | [Replay package](experiments/016-grok-pcb-defect-inspection/) | Known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. |
-| IMC-EXP-014 · [Sonnet 5.5 vs Opus 5.5: Industrial Answers and Output Format](docs/blog/sonnet-opus-industrial-questions.html) | [Replay package](experiments/014-claude-failuresensoriq/) | On 250 shared questions, Opus scored 66% and Sonnet 50% under strict output scoring. |
-| IMC-EXP-013 · [Muse Glimmer vs Microsoft-Decision-1: Local AI Within Four Answers](docs/blog/muse-glimmer-vs-decision1.html) | [Replay package](experiments/decision1-muse-glimmer-comparison/) | Local Muse Glimmer finished three answers behind cloud-hosted Decision-1 in the original order and four behind after reversal. |
-| IMC-EXP-012 · [Gemini 4 Argon on IBM FailureSensorIQ: Testing at Provider Defaults](docs/blog/failuresensoriq-provider-defaults.html) | [Experiment package](experiments/012-ibm-failuresensoriq-provider-defaults/) | On 170 matched questions, Pro (93/170) and Flash (92/170) differed by one answer. Multiple selections affected strict accuracy. |
-| IMC-EXP-004 · [Can consistent AI classifications be trusted?](docs/blog/maintie-consistency-reliability.html) | [Evidence package](experiments/004-maintie-operational-reliability/) | Cross-level agreement identified more accurate subsets across repeated runs. Consistent mistakes remained common. |
+| IMC-EXP-025 · [Wheel inspection in a physical AI simulation](https://www.industrialmindandcode.ai/blog/physical-ai-wheel-inspection.html) | Article and media | An Isaac Sim demonstration of camera-based wheel inspection and robot positioning. |
+| IMC-EXP-024 · [Testing NVIDIA Auto Ontology](https://www.industrialmindandcode.ai/blog/auto-ontology-plant-downtime.html) | [Experiment package](experiments/024-auto-ontology-downtime-retrieval/) | Auto Ontology scored 234/240 and plain-text search 231/240. The comparison did not establish an overall accuracy advantage. |
+| IMC-EXP-018 · [Three Decision Models on Industrial Sensor–Failure Knowledge](https://www.industrialmindandcode.ai/blog/three-decision-models-failuresensoriq.html) | [Replay package](experiments/018-openai-decisions-failuresensoriq-binary487/) | Across both answer orders, Google Gemini scored 94.76%, Microsoft Decision-1 93.86%, and OpenAI Decisions 78.23%. |
+| IMC-EXP-016 · [Grok 4.7 for PCB Inspection With and Without Reference Images](https://www.industrialmindandcode.ai/blog/grok-pcb-inspection.html) | [Replay package](experiments/016-grok-pcb-defect-inspection/) | Known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. |
+| IMC-EXP-014 · [Sonnet 5.5 vs Opus 5.5: Industrial Answers and Output Format](https://www.industrialmindandcode.ai/blog/sonnet-opus-industrial-questions.html) | [Replay package](experiments/014-claude-failuresensoriq/) | On 250 shared questions, Opus scored 66% and Sonnet 50% under strict output scoring. |
+| IMC-EXP-013 · [Muse Glimmer vs Microsoft-Decision-1: Local AI Within Four Answers](https://www.industrialmindandcode.ai/blog/muse-glimmer-vs-decision1.html) | [Replay package](experiments/decision1-muse-glimmer-comparison/) | Local Muse Glimmer finished three answers behind cloud-hosted Decision-1 in the original order and four behind after reversal. |
+| IMC-EXP-012 · [Gemini 4 Argon on IBM FailureSensorIQ: Testing at Provider Defaults](https://www.industrialmindandcode.ai/blog/failuresensoriq-provider-defaults.html) | [Experiment package](experiments/012-ibm-failuresensoriq-provider-defaults/) | On 170 matched questions, Pro (93/170) and Flash (92/170) differed by one answer. Multiple selections affected strict accuracy. |
+| IMC-EXP-004 · [Can consistent AI classifications be trusted?](https://www.industrialmindandcode.ai/blog/maintie-consistency-reliability.html) | [Evidence package](experiments/004-maintie-operational-reliability/) | Cross-level agreement identified more accurate subsets across repeated runs. Consistent mistakes remained common. |
 
 ### Other published studies
 
-- [Microsoft-Decision-1 on industrial questions](docs/blog/microsoft-decision1-industrial-questions.html) · [Replay package](experiments/microsoft-decision1-industrial-answer-order/)
-- [Can small AI models diagnose machine faults?](docs/blog/small-language-models-fault-diagnosis.html) · [Experiment package](experiments/failuresensoriq-v1-reasoning-effect/)
-- [Finding out which part broke](docs/blog/pdm-component-attribution-v1-azure.html) · [Experiment package](experiments/pdm-component-attribution-v1-azure/)
+- [Microsoft-Decision-1 on industrial questions](https://www.industrialmindandcode.ai/blog/microsoft-decision1-industrial-questions.html) · [Replay package](experiments/microsoft-decision1-industrial-answer-order/)
+- [Can small AI models diagnose machine faults?](https://www.industrialmindandcode.ai/blog/small-language-models-fault-diagnosis.html) · [Experiment package](experiments/failuresensoriq-v1-reasoning-effect/)
+- [Finding out which part broke](https://www.industrialmindandcode.ai/blog/pdm-component-attribution-v1-azure.html) · [Experiment package](experiments/pdm-component-attribution-v1-azure/)
+- [Testing Shirudo on industrial use cases](https://www.industrialmindandcode.ai/blog/shirudo-dispatch-continuity-azure.html) · Article
 
 ### Supply-chain series
 
@@ -55,83 +49,48 @@ deploys from `docs/`: the homepage is `docs/index.html`, and experiment writeups
 
 - [Testing Auto Ontology on plant downtime](experiments/two-plant-downtime/). With the same downtime rules, both approaches answered 11 of 12 hard questions correctly.
 
-## Research tracks
+## Replay the results
 
-**1. Supply-chain agents (Agentic Bullwhip series).** Can LLM agents make replenishment
-decisions without amplifying demand variance? Eight published experiments traced a full arc:
-direct ordering, safety-stock control, and intent classification all amplified variance
-regardless of model quality; the first positive result came from changing the interface — the
-model selects a bounded smoothing parameter inside an exponential-smoothing formula, and the
-formula executes the order.
+Start with the guide for the study you want to explore. Each package lists
+its commands, input data, and prerequisites.
 
-**2. Maintenance and fault diagnosis.** Can models read industrial evidence — sensor summaries,
-error logs, replacement records, engineering questions — and support diagnosis? Published work
-includes a four-model baseline of 4B-class local models on IBM's FailureSensorIQ benchmark, a
-component-attribution study on simulated maintenance telemetry, and a repeated-run MaintIE study
-of whether independently consistent classifications are more likely to be correct.
+| What to revisit | Where to start | What is available |
+|---|---|---|
+| Auto Ontology and plant downtime | [IMC-EXP-024 replay](experiments/024-auto-ontology-downtime-retrieval/#replay-the-reported-scores) | Recompute the published comparison from included outcomes with `python3 replay.py`. No model, database, or credentials required. |
+| PCB inspection | [IMC-EXP-016 replay](experiments/016-grok-pcb-defect-inspection/#replay-the-published-results-offline) | Recompute the reported metrics from included responses with `python3 replay.py`. |
+| Industrial question answering | [Three decision models](experiments/018-openai-decisions-failuresensoriq-binary487/#reproduce-without-model-credentials) · [Sonnet and Opus](experiments/014-claude-failuresensoriq/#reproduce-the-saved-results) · [Muse Glimmer and Decision-1](experiments/decision1-muse-glimmer-comparison/#reproduce) · [Provider defaults](experiments/012-ibm-failuresensoriq-provider-defaults/) · [Decision-1 answer order](experiments/microsoft-decision1-industrial-answer-order/#public-files-and-offline-check) | Replay saved answers with the inputs specified in each guide. Some packages require downloading the original IBM dataset first. |
+| MaintIE consistency | [IMC-EXP-004 evidence and tests](experiments/004-maintie-operational-reliability/#inspection-and-limited-reproduction) | Inspect the analysis and run the package integrity tests. |
+| Supply-chain replenishment and fault diagnosis | [Supply-chain series](#supply-chain-series) · [Component attribution](experiments/pdm-component-attribution-v1-azure/) · [Small-model fault diagnosis](experiments/failuresensoriq-v1-reasoning-effect/) | Rerun simulations or baselines with the package setup. Fresh model runs require the model access described in each guide. |
+| Wheel inspection | [IMC-EXP-025 article and media](https://www.industrialmindandcode.ai/blog/physical-ai-wheel-inspection.html) | Read the article and watch the demonstration. This release contains the article, screenshots, and video. |
 
-**3. Manufacturing visual inspection.** How do reference images affect PCB defect
-detection and false alarms? How do camera measurement and robot positioning
-affect simulated wheel inspection? This track includes a public VisA benchmark
-and an Isaac Sim demonstration.
+An offline replay recomputes results from saved records. A fresh model run
+uses the deployment and data described in the package and may require credentials
+or incur charges.
 
-## Repository layout
+## Overall finding
 
-```text
-.
-├── docs/          # GitHub Pages site source (homepage + blog writeups)
-├── experiments/   # Reproducible experiment source, data pointers, reports, and results
-└── README.md
-```
+The clearest pattern in my experiments is that the evidence a model receives
+and the decision it controls both matter. In a simplified replenishment
+simulation, letting the model choose a bounded smoothing parameter kept order
+variance below demand variance in every tested model condition. The best condition
+performed within uncertainty of a fixed smoothing rule. In simulated maintenance
+telemetry, a trained classifier and a recent-error rule scored higher than the
+tested language models. In PCB inspection, reference images
+helped detect more defects and also increased false alarms. These results make
+the case for testing a model's specific role against a strong baseline and
+measuring the operational tradeoffs.
 
-The `experiments/` directory is the source of research truth. Each experiment folder contains
-some combination of `README.md`, a design document, a consolidated `FINDINGS.md`, code, data
-provenance (raw datasets are linked to their sources, not republished), and result summaries.
-The `docs/blog/` directory holds the published articles and the reader-facing archive.
+## Infrastructure stack
 
-## Reproduction entry points
-
-For the PCB case study, start with the [experiment README](experiments/016-grok-pcb-defect-inspection/).
-Its published results replay with Python's standard library and no API keys:
-
-```sh
-cd experiments/016-grok-pcb-defect-inspection
-python3 -m unittest -v test_replay.py
-python3 replay.py
-```
-
-The package also verifies externally acquired VisA files, renders the original
-scientific requests, and provides an optional paid runner for a reader's own
-Azure deployment. Images, credentials, hidden reasoning and private infrastructure
-metadata are not redistributed. A fresh stochastic run is separate from replaying
-the recorded results; see the experiment README for prerequisites and limits.
-
-Start with the package README for the study you want to inspect. It describes
-the available artifacts, prerequisites, and reproduction commands. Replay
-scripts may live at the package root or in a code directory. Studies linked
-directly to an article have the public materials described in their index row.
-
-## Method, in brief
-
-1. Compare against deterministic and classical baselines — a model result means little without
-   the floor it must beat.
-2. Measure operational outcomes, not textual quality.
-3. Test model placement inside the architecture, separating model capability from control-loop
-   or integration design.
-4. Prefer repeatable setups, transparent assumptions, and preserved negative results.
-5. Verify every claim against the underlying records before it is published.
-
-## Current technical takeaway
-
-The supply-chain and maintenance studies emphasize architecture. Across those tracks, model quality alone did
-not decide outcomes: in replenishment, variance amplification persisted until the interface
-changed; in diagnosis, a language model only became competitive once handed the site's
-historical statistics — and still did not exceed a simple rule those statistics imply. The
-productive question is not "which model is smartest" but "which control surfaces and evidence
-inputs let probabilistic reasoning help without destabilizing — or underperforming — the
-deterministic system around it."
+| Layer | What I used |
+|---|---|
+| Analysis and replay | Python for scoring, offline replay, simulation, and baseline comparisons. Package guides list the dependencies for each study. |
+| Model serving | Ollama and llama.cpp locally. Hosted experiments used Microsoft Foundry and APIs from OpenAI, Google, and Anthropic. |
+| Data and simulation | PostgreSQL for the Auto Ontology comparison, public benchmarks for question answering and PCB inspection, and NVIDIA Isaac Sim for the wheel cell. |
+| Publication | GitHub for the public packages and GitHub Pages for the article archive. |
 
 ---
 
-*Independent, self-funded personal research by Siddharth Srinivasan. Views are my own and do
-not represent my employer, any model or service provider, or any third party.*
+*Independent, self-funded personal research by Siddharth Srinivasan. The studies
+use public, synthetic, or simulated data. Findings apply to the conditions tested.
+Views are my own and do not represent my employer, any provider, or any third party.*
