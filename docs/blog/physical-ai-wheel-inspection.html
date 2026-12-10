@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wheel inspection in a physical AI simulation | Industrial Mind &amp; Code</title>
+  <meta name="description" content="An Isaac Sim wheel inspection experiment with a local vision model, a calibrated camera gauge, and a robot arm that corrects the wheel before capture.">
+  <meta name="study-type" content="experiment">
+  <meta name="experiment-id" content="IMC-EXP-025">
+  <link rel="canonical" href="https://www.industrialmindandcode.ai/blog/physical-ai-wheel-inspection.html">
+  <link rel="stylesheet" href="../site.css">
+  <style>
+    .inspection-media { margin: 26px 0 32px; }
+    .inspection-media video, .inspection-media img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
+    .inspection-media video { aspect-ratio: 16 / 9; background: #101923; }
+    .inspection-media figcaption, .capture-label { color: var(--quiet); font-size: 14px; line-height: 1.55; }
+    .inspection-media figcaption { margin-top: 10px; }
+    .inspection-single { max-width: 500px; }
+    .inspection-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .capture-label { display: block; margin-top: 6px; }
+    @media (max-width: 470px) { .inspection-pair { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="https://www.industrialmindandcode.ai/">Industrial Mind &amp; Code</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="https://www.industrialmindandcode.ai/">Home</a>
+      <a href="https://www.industrialmindandcode.ai/blog/" aria-current="page">Articles</a>
+      <a href="https://www.industrialmindandcode.ai/#about">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <article class="article">
+      <h1>Wheel inspection in a physical AI simulation</h1>
+      <p class="meta">Siddharth Srinivasan · December 2026 · IMC-EXP-025</p>
+      <p class="lead">I built a wheel inspection station in Isaac Sim to see what happens when a robot has to present a part to a camera before the station can make a quality decision.</p>
+      <p>The job was to sort wheels by diameter. The range was 645 to 695 mm. A wheel clearly outside that range could be rejected, and a reading too close to call would send the wheel for a manual check. I built the entire scene in code and set the wheel sizes myself. Every test image came from the station’s virtual inspection camera.</p>
+
+      <figure class="inspection-media">
+        <video controls playsinline preload="none" width="1920" height="1080" aria-label="Three-view Isaac Sim wheel sorting demonstration" poster="../media/physical-ai-wheel-inspection/wheel-sort-poster.webp">
+          <source src="../media/physical-ai-wheel-inspection/wheel-sorting-isaac-sim.mp4" type="video/mp4">
+          <a href="../media/physical-ai-wheel-inspection/wheel-sorting-isaac-sim.mp4">Watch the Isaac Sim video</a>
+        </video>
+        <figcaption>The arm picks each wheel from the stack, takes it to the camera, and puts it in the green accept, red reject, or amber review tray. The tilted wheel enters at 0:34. This is a separate three-wheel demonstration. Pick and place use programmed motion, and the alignment sequence uses simulated sensor feedback.</figcaption>
+      </figure>
+
+      <h2>I started with Gemma</h2>
+      <p>I ran <strong>Gemma 4 12B Unified</strong> locally on 208 images covering 16 wheel diameters and different positions, angles, and lighting. The model saw one image at a time, with close-ups of the minimum and maximum size marks. It got <strong>125 sorting decisions right</strong> and would have passed <strong>42 of the 104 out-of-spec presentations</strong>.</p>
+      <figure class="inspection-media inspection-single">
+        <img src="../media/physical-ai-wheel-inspection/gemma-inspection-input.webp" width="640" height="640" loading="lazy" alt="Inspection image supplied to Gemma with a front view of the wheel and enlarged maximum and minimum size marks">
+        <figcaption>One of the images Gemma saw. The simulated wheel measured 697 mm, above the 695 mm limit. Gemma called it standard.</figcaption>
+      </figure>
+      <p>I kept Gemma as an observer and gave the sorting decision to a camera gauge. It finds the wheel’s outline and converts the reading from pixels to millimeters. On a fresh set of 208 simulated presentations, it accepted <strong>zero out-of-spec wheels</strong> and held <strong>104 for review</strong>. On a production line, that would leave half the batch waiting for someone to measure it.</p>
+      <p>That’s the problem I’m interested in at Industrial Mind &amp; Code. I want the pass decision tied to a measurement, and I want the station to do what it can to get a usable reading before calling someone over.</p>
+
+      <h2>The same wheel at 25°</h2>
+      <p>I put a pink band behind the wheel to check the rim gauge. The wheel covers part of the stripe, giving me a second estimate of its diameter from the same image. If the rim gauge says pass and the band disagrees, the station holds the wheel. Both readings use the same four cyan dots for scale, so I checked calibration with two known-size wheels before a batch.</p>
+      <p>The band caught most of the bad passes when I added a small error to the rim gauge. Then I tilted a <strong>644.6 mm wheel by 25°</strong> and added a <strong>+0.5% error</strong> to the rim reading. The gauge said pass, and the band agreed. I straightened the same wheel and left the rim error in place. The band now sent the wheel to review.</p>
+      <figure class="inspection-media">
+        <div class="inspection-pair">
+          <div>
+            <img src="../media/physical-ai-wheel-inspection/wheel-tilted-25-degrees.webp" width="1280" height="1280" loading="lazy" alt="Inspection camera image of the 644.6 mm wheel tilted 25 degrees against the pink band">
+            <strong class="capture-label">At 25° · Band read 655.55 mm · Pass</strong>
+          </div>
+          <div>
+            <img src="../media/physical-ai-wheel-inspection/wheel-after-correction.webp" width="1280" height="1280" loading="lazy" alt="Inspection camera image of the same 644.6 mm wheel after the arm lined it up">
+            <strong class="capture-label">After correction · Band read 644.85 mm · Hold</strong>
+          </div>
+        </div>
+        <figcaption>Camera captures from the separate 25° control. Both images show the same simulated wheel, 0.4 mm below the lower limit. The +0.5% error was applied to the rim reading in both checks.</figcaption>
+      </figure>
+
+      <h2>Getting a picture I could measure</h2>
+      <p>I tested known-size wheels up to <strong>2 mm and 2°</strong> away from the target. At <strong>640 × 640</strong>, one or both readings were more than 1.25 mm off in <strong>18 of 279 checks</strong>. I kept the same field of view and switched to <strong>1280 × 1280</strong>, giving the gauge more pixels to locate the edges. All 279 checks met the error limit.</p>
+      <p>That gave me a rule for the camera. Wait until the wheel is within 2 mm and 2° of the target and has held still for <strong>200 ms</strong>. If the wheel arrives crooked, give the arm a chance to line it up.</p>
+      <figure class="inspection-media">
+        <img src="../media/physical-ai-wheel-inspection/arm-aligning-wheel.webp" width="1600" height="900" loading="lazy" alt="Side and overhead views of the robot arm adjusting the wheel while the inspection panel waits for capture">
+        <figcaption>At 0:43 in the three-wheel demonstration, the arm is still correcting the tilt. The inspection panel stays blank until the wheel is lined up and still.</figcaption>
+      </figure>
+      <p>I started with a preset return move. Then I randomized how the wheel started and let the controller use simulated position and tilt readings to work out each correction. It moved a little and checked again. When I deliberately stalled the arm, the station called for manual review after <strong>four seconds</strong>, without taking an inspection picture.</p>
+
+      <h2>What the arm recovered</h2>
+      <p>After Claude Opus 5.5 reviewed the 12-case pilot, I tested the same <strong>96 simulated presentations</strong> three ways. Each method saw 48 in-spec and 48 out-of-spec presentations and used the same diameter rules.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Results on the same 96 presentations under nominal calibration</caption>
+          <thead><tr><th scope="col">How the station took the picture</th><th scope="col">In spec and passed</th><th scope="col">In spec and held</th><th scope="col">Out of spec and passed</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Take the picture immediately</th><td>24</td><td>24</td><td>0</td></tr>
+            <tr><th scope="row">Check alignment before capture</th><td>6</td><td>42</td><td>0</td></tr>
+            <tr><th scope="row">Check alignment and let the arm correct</th><td>24</td><td>24</td><td>0</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The camera got a usable reading in all <strong>72 cases</strong> where the arm had to reposition the wheel. All 48 out-of-spec presentations went to review in this batch. The video uses a separate, clearly oversized wheel to show the reject route.</p>
+
+      <h2>Conclusion</h2>
+      <p>A good wheel can end up in manual review just because it’s crooked. Giving the arm a chance to line it up got <strong>18 more good wheels</strong> through compared with checking alignment alone. The gauge still made the pass decision. The result comes from a simulated fixture and motion. A physical trial would show how often the arm could recover those inspections within a real machine’s cycle time.</p>
+    </article>
+  </main>
+  <footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer>
+</div>
+</body>
+</html>
