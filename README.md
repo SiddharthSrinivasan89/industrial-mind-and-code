@@ -40,10 +40,13 @@ false alarms? The first case study uses public VisA images, not a production lin
 
 | Experiment | Track | Main result |
 |---|---|---|
+| IMC-EXP-025 · [Wheel inspection in a physical AI simulation](docs/blog/physical-ai-wheel-inspection.html) | Manufacturing / visual inspection | An Isaac Sim demonstration of camera-based wheel inspection and robot positioning. The public release is the article and its media. |
 | IMC-EXP-024 · [Testing NVIDIA Auto Ontology](experiments/024-auto-ontology-downtime-retrieval/) | Manufacturing / reporting | On 240 paired questions, Auto Ontology scored 234/240 and plain-text search scored 231/240. The comparison did not establish an overall accuracy advantage. |
+| IMC-EXP-018 · [Three Decision Models on FailureSensorIQ](experiments/018-openai-decisions-failuresensoriq-binary487/) | Industrial sensor questions | Saved-choice replay and analysis for three models across both answer orders. |
 | IMC-EXP-016 · [`016-grok-pcb-defect-inspection`](experiments/016-grok-pcb-defect-inspection/) | Manufacturing / visual inspection | On the same 802 VisA PCB images, four known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. Descriptive case study; no factory-readiness claim. |
 | IMC-EXP-014 · [`014-claude-failuresensoriq`](experiments/014-claude-failuresensoriq/) | Industrial sensor questions | On 250 shared questions, Opus 5.5 scored 66% and Sonnet 5.5 50% under strict output scoring; offline replay and relative cost metrics included. |
-| IMC-EXP-013 · `decision1-muse-glimmer-comparison` | Maintenance / local inference | Local Muse Glimmer finished 3/4 answers behind cloud-hosted Decision-1 on 487 matched binary questions; descriptive comparison only. |
+| IMC-EXP-013 · [Muse Glimmer vs Microsoft-Decision-1](experiments/decision1-muse-glimmer-comparison/) | Maintenance / local inference | Local Muse Glimmer finished 3/4 answers behind cloud-hosted Decision-1 on 487 matched binary questions; descriptive comparison only. |
+| [Microsoft-Decision-1 answer-order study](experiments/microsoft-decision1-industrial-answer-order/) | Industrial sensor questions | Public reproduction package for the answer-order comparison. |
 | `agentic-bullwhip-v1-direct-ordering` | Supply chain | All LLM configurations amplified demand variance. |
 | `agentic-bullwhip-v2-context-model-interactions` | Supply chain | Every heuristic beat every LLM condition on OVAR and stockouts. |
 | `agentic-bullwhip-v2a-sarvam-evaluation` | Supply chain | sarvam-30b showed no meaningful difference from gpt-oss 120B in the tested conditions. |
@@ -53,8 +56,8 @@ false alarms? The first case study uses public VisA images, not a production lin
 | `agentic-bullwhip-v6-stateless-swing` | Supply chain | First positive result: every AI condition dampened variance below OVAR 1.0; best condition matched the fixed α=0.3 baseline within uncertainty. |
 | `failuresensoriq-v1-reasoning-effect` | Diagnosis | Best 4B local model reached 51.8% on 2,667 questions — assistance, not autonomy; sampling settings and serving health moved results as much as model choice. |
 | `pdm-component-attribution-v1-azure` | Diagnosis | On simulated maintenance telemetry, a trained classifier (0.995 macro-F1) and a one-line recent-error rule (0.923) beat every LLM; models reached 0.86–0.91 only when given the training-period history, and never exceeded the rule. |
-| `004-maintie-operational-reliability` | Maintenance classification | Cross-level consistency repeatedly marked more accurate subsets across five new runs per model, but consistent mistakes remained common. |
-| `012-ibm-failuresensoriq-provider-defaults` | Diagnosis | On 170 matched questions at provider defaults, Pro93/170 and Flash92/170 differed by one answer; multiple selections materially affected strict accuracy. |
+| IMC-EXP-004 · [MaintIE operational reliability](experiments/004-maintie-operational-reliability/) | Maintenance classification | Cross-level consistency repeatedly marked more accurate subsets across five new runs per model, but consistent mistakes remained common. |
+| IMC-EXP-012 · [FailureSensorIQ at provider defaults](experiments/012-ibm-failuresensoriq-provider-defaults/) | Diagnosis | On 170 matched questions at provider defaults, Pro (93/170) and Flash (92/170) differed by one answer. Multiple selections affected strict accuracy. |
 
 ## Published pilots
 
@@ -91,10 +94,10 @@ Azure deployment. Images, credentials, hidden reasoning and private infrastructu
 metadata are not redistributed. A fresh stochastic run is separate from replaying
 the recorded results; see the experiment README for prerequisites and limits.
 
-Start with the experiment README for the study you want to inspect — each states
-prerequisites, data fetch, run commands, and where results land. Most folders include a
-`code/` directory with a runnable entry point; result summaries are stored as JSON under each
-experiment's `results/` tree.
+Start with the package README for the study you want to inspect. It describes
+the available artifacts, prerequisites, and reproduction commands. Replay
+scripts may live at the package root or in a code directory. Studies linked
+directly to an article have the public materials described in their index row.
 
 ## Method, in brief
 

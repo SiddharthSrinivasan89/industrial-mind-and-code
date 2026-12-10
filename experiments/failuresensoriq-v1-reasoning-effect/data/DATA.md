@@ -4,7 +4,7 @@ Source: HuggingFace `ibm-research/FailureSensorIQ`, revision
 `5f9a736201916597345285bb6e712e3b8f4f0cfe`, downloaded 2026-06-20 (UTC).
 Per-file SHA-256 + byte sizes in [PROVENANCE.json](PROVENANCE.json). Raw files in
 `raw/`. Dataset card preserved at `raw/README.md`. Pulled via
-[../fetch_data.py](../fetch_data.py); schema confirmed via [../inspect_data.py](../inspect_data.py).
+[../fetch_data.py](../fetch_data.py).
 
 **License is unresolved.** HF card metadata says `apache-2.0`; the GitHub README says
 `CC-BY-4.0`. Both require attribution; resolve which governs before any redistribution
