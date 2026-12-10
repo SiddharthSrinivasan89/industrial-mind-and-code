@@ -1,4 +1,7 @@
-# pdm-component-attribution-v1-azure
+# Finding out which part broke
+
+[Published article](../../docs/blog/pdm-component-attribution-v1-azure.html) ·
+[Experiment findings](FINDINGS.md)
 
 Can a large language model name which machine component failed, from the evidence available just
 before the breakdown — and does it beat the classical tools used for this today? I tested three

@@ -17,6 +17,44 @@ The public site is hosted through GitHub Pages at `industrialmindandcode.ai`. Gi
 deploys from `docs/`: the homepage is `docs/index.html`, and experiment writeups live under
 `docs/blog/`.
 
+[Browse the article archive](docs/blog/index.html) · [Experiment index](#experiment-index) · [Reproduction entry points](#reproduction-entry-points)
+
+## Experiment index
+
+### Numbered experiments
+
+| Study | Public materials | Main result |
+|---|---|---|
+| IMC-EXP-025 · [Wheel inspection in a physical AI simulation](docs/blog/physical-ai-wheel-inspection.html) | Article and media | An Isaac Sim demonstration of camera-based wheel inspection and robot positioning. |
+| IMC-EXP-024 · [Testing NVIDIA Auto Ontology](docs/blog/auto-ontology-plant-downtime.html) | [Experiment package](experiments/024-auto-ontology-downtime-retrieval/) | Auto Ontology scored 234/240 and plain-text search 231/240. The comparison did not establish an overall accuracy advantage. |
+| IMC-EXP-018 · [Three Decision Models on Industrial Sensor–Failure Knowledge](docs/blog/three-decision-models-failuresensoriq.html) | [Replay package](experiments/018-openai-decisions-failuresensoriq-binary487/) | Across both answer orders, Google Gemini scored 94.76%, Microsoft Decision-1 93.86%, and OpenAI Decisions 78.23%. |
+| IMC-EXP-016 · [Grok 4.7 for PCB Inspection With and Without Reference Images](docs/blog/grok-pcb-inspection.html) | [Replay package](experiments/016-grok-pcb-defect-inspection/) | Known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. |
+| IMC-EXP-014 · [Sonnet 5.5 vs Opus 5.5: Industrial Answers and Output Format](docs/blog/sonnet-opus-industrial-questions.html) | [Replay package](experiments/014-claude-failuresensoriq/) | On 250 shared questions, Opus scored 66% and Sonnet 50% under strict output scoring. |
+| IMC-EXP-013 · [Muse Glimmer vs Microsoft-Decision-1: Local AI Within Four Answers](docs/blog/muse-glimmer-vs-decision1.html) | [Replay package](experiments/decision1-muse-glimmer-comparison/) | Local Muse Glimmer finished three answers behind cloud-hosted Decision-1 in the original order and four behind after reversal. |
+| IMC-EXP-012 · [Gemini 4 Argon on IBM FailureSensorIQ: Testing at Provider Defaults](docs/blog/failuresensoriq-provider-defaults.html) | [Experiment package](experiments/012-ibm-failuresensoriq-provider-defaults/) | On 170 matched questions, Pro (93/170) and Flash (92/170) differed by one answer. Multiple selections affected strict accuracy. |
+| IMC-EXP-004 · [Can consistent AI classifications be trusted?](docs/blog/maintie-consistency-reliability.html) | [Evidence package](experiments/004-maintie-operational-reliability/) | Cross-level agreement identified more accurate subsets across repeated runs. Consistent mistakes remained common. |
+
+### Other published studies
+
+- [Microsoft-Decision-1 on industrial questions](docs/blog/microsoft-decision1-industrial-questions.html) · [Replay package](experiments/microsoft-decision1-industrial-answer-order/)
+- [Can small AI models diagnose machine faults?](docs/blog/small-language-models-fault-diagnosis.html) · [Experiment package](experiments/failuresensoriq-v1-reasoning-effect/)
+- [Finding out which part broke](docs/blog/pdm-component-attribution-v1-azure.html) · [Experiment package](experiments/pdm-component-attribution-v1-azure/)
+
+### Supply-chain series
+
+| Version | Study package |
+|---|---|
+| 1 | [Direct ordering with AI](experiments/agentic-bullwhip-v1-direct-ordering/) |
+| 2 | [Language models against ordering rules](experiments/agentic-bullwhip-v2-context-model-interactions/) · [Sarvam and GPT OSS comparison](experiments/agentic-bullwhip-v2a-sarvam-evaluation/) |
+| 3 | [World-events simulation](experiments/agentic-bullwhip-v3-world-events/) · [AI-adjusted safety stock](experiments/agentic-bullwhip-v3b-hybrid-architecture/) |
+| 4 | [Intent classification](experiments/agentic-bullwhip-v4a-intent-classifier/) · [Intent classification under disruptions](experiments/agentic-bullwhip-v4b-world-events/) |
+| 5 | [Limits of the ordering formula](experiments/agentic-bullwhip-v5-control-architecture/) |
+| 6 | [Adaptive smoothing in supply-chain replenishment](experiments/agentic-bullwhip-v6-stateless-swing/) |
+
+## Published pilots
+
+- [Testing Auto Ontology on plant downtime](experiments/two-plant-downtime/). With the same downtime rules, both approaches answered 11 of 12 hard questions correctly.
+
 ## Research tracks
 
 **1. Supply-chain agents (Agentic Bullwhip series).** Can LLM agents make replenishment
@@ -32,36 +70,10 @@ includes a four-model baseline of 4B-class local models on IBM's FailureSensorIQ
 component-attribution study on simulated maintenance telemetry, and a repeated-run MaintIE study
 of whether independently consistent classifications are more likely to be correct.
 
-**3. Manufacturing visual inspection.** How do general vision models classify,
-name and locate PCB defects, and how do reference images affect detection and
-false alarms? The first case study uses public VisA images, not a production line.
-
-## Published experiments
-
-| Experiment | Track | Main result |
-|---|---|---|
-| IMC-EXP-025 · [Wheel inspection in a physical AI simulation](docs/blog/physical-ai-wheel-inspection.html) | Manufacturing / visual inspection | An Isaac Sim demonstration of camera-based wheel inspection and robot positioning. The public release is the article and its media. |
-| IMC-EXP-024 · [Testing NVIDIA Auto Ontology](experiments/024-auto-ontology-downtime-retrieval/) | Manufacturing / reporting | On 240 paired questions, Auto Ontology scored 234/240 and plain-text search scored 231/240. The comparison did not establish an overall accuracy advantage. |
-| IMC-EXP-018 · [Three Decision Models on FailureSensorIQ](experiments/018-openai-decisions-failuresensoriq-binary487/) | Industrial sensor questions | Saved-choice replay and analysis for three models across both answer orders. |
-| IMC-EXP-016 · [`016-grok-pcb-defect-inspection`](experiments/016-grok-pcb-defect-inspection/) | Manufacturing / visual inspection | On the same 802 VisA PCB images, four known-good references increased detection from 238/400 to 341/400 and false alarms from 64/402 to 142/402. Descriptive case study; no factory-readiness claim. |
-| IMC-EXP-014 · [`014-claude-failuresensoriq`](experiments/014-claude-failuresensoriq/) | Industrial sensor questions | On 250 shared questions, Opus 5.5 scored 66% and Sonnet 5.5 50% under strict output scoring; offline replay and relative cost metrics included. |
-| IMC-EXP-013 · [Muse Glimmer vs Microsoft-Decision-1](experiments/decision1-muse-glimmer-comparison/) | Maintenance / local inference | Local Muse Glimmer finished 3/4 answers behind cloud-hosted Decision-1 on 487 matched binary questions; descriptive comparison only. |
-| [Microsoft-Decision-1 answer-order study](experiments/microsoft-decision1-industrial-answer-order/) | Industrial sensor questions | Public reproduction package for the answer-order comparison. |
-| `agentic-bullwhip-v1-direct-ordering` | Supply chain | All LLM configurations amplified demand variance. |
-| `agentic-bullwhip-v2-context-model-interactions` | Supply chain | Every heuristic beat every LLM condition on OVAR and stockouts. |
-| `agentic-bullwhip-v2a-sarvam-evaluation` | Supply chain | sarvam-30b showed no meaningful difference from gpt-oss 120B in the tested conditions. |
-| `agentic-bullwhip-v3-world-events` / `v3b-hybrid-architecture` | Supply chain | Formula execution helped, but AI-controlled multipliers still amplified variance. |
-| `agentic-bullwhip-v4a-intent-classifier` / `v4b-world-events` | Supply chain | Better label accuracy did not lower OVAR; the Equaliser Effect appeared. |
-| `agentic-bullwhip-v5-control-architecture` | Supply chain | Perfect oracle labels still failed; the intent-classification lineage closed. |
-| `agentic-bullwhip-v6-stateless-swing` | Supply chain | First positive result: every AI condition dampened variance below OVAR 1.0; best condition matched the fixed α=0.3 baseline within uncertainty. |
-| `failuresensoriq-v1-reasoning-effect` | Diagnosis | Best 4B local model reached 51.8% on 2,667 questions — assistance, not autonomy; sampling settings and serving health moved results as much as model choice. |
-| `pdm-component-attribution-v1-azure` | Diagnosis | On simulated maintenance telemetry, a trained classifier (0.995 macro-F1) and a one-line recent-error rule (0.923) beat every LLM; models reached 0.86–0.91 only when given the training-period history, and never exceeded the rule. |
-| IMC-EXP-004 · [MaintIE operational reliability](experiments/004-maintie-operational-reliability/) | Maintenance classification | Cross-level consistency repeatedly marked more accurate subsets across five new runs per model, but consistent mistakes remained common. |
-| IMC-EXP-012 · [FailureSensorIQ at provider defaults](experiments/012-ibm-failuresensoriq-provider-defaults/) | Diagnosis | On 170 matched questions at provider defaults, Pro (93/170) and Flash (92/170) differed by one answer. Multiple selections affected strict accuracy. |
-
-## Published pilots
-
-- [Testing Auto Ontology on plant downtime](experiments/two-plant-downtime/). With the same downtime rules, both approaches answered 11 of 12 hard questions correctly.
+**3. Manufacturing visual inspection.** How do reference images affect PCB defect
+detection and false alarms? How do camera measurement and robot positioning
+affect simulated wheel inspection? This track includes a public VisA benchmark
+and an Isaac Sim demonstration.
 
 ## Repository layout
 
@@ -75,7 +87,7 @@ false alarms? The first case study uses public VisA images, not a production lin
 The `experiments/` directory is the source of research truth. Each experiment folder contains
 some combination of `README.md`, a design document, a consolidated `FINDINGS.md`, code, data
 provenance (raw datasets are linked to their sources, not republished), and result summaries.
-The `docs/blog/` HTML files are hand-authored public writeups derived from those artifacts.
+The `docs/blog/` directory holds the published articles and the reader-facing archive.
 
 ## Reproduction entry points
 

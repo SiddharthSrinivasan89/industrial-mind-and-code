@@ -1,20 +1,25 @@
-# Experiment18: Three Decision Models on FailureSensorIQ
+# IMC-EXP-018 · Three Decision Models on Industrial Sensor–Failure Knowledge
 
-Five fresh rounds for Microsoft-Decision-1, OpenAI gpt-6-luna Decisions and Google gemini-decision-1;487distinct two-option questions, both content orders,14610responses.
+Microsoft-Decision-1, OpenAI gpt-6-luna Decisions, and Google gemini-decision-1
+each answered 487 distinct two-option questions in both answer orders over
+five fresh rounds. The comparison includes 14,610 responses.
 
-Read [the article](ARTICLE.md), [provenance and limitations](provenance.json), and [complete published analysis](expected.json).
+[Published article](../../docs/blog/three-decision-models-failuresensoriq.html) ·
+[Article source](ARTICLE.md) · [Provenance and limitations](provenance.json) ·
+[Published analysis](expected.json)
 
-| Model | Average accuracy | Incorrect /4870 |
+| Model | Average accuracy | Incorrect (of 4,870) |
 |---|---:|---:|
-| Google gemini-decision-1 |94.763860%|255|
-| Microsoft-Decision-1 |93.860370%|299|
-| OpenAI gpt-6-luna Decisions |78.234086%|1060|
+| Google gemini-decision-1 | 94.763860% | 255 |
+| Microsoft-Decision-1 | 93.860370% | 299 |
+| OpenAI gpt-6-luna Decisions | 78.234086% | 1,060 |
 
 Accuracy means agreement with released reference answers. No significance test or general field-performance claim. Source is a constructed knowledge benchmark; related items and repeated observations are not independent engineering examples.
 
 ## Reproduce without model credentials
 
-Python3 standard library only. Obtain the original source from its owner, then replay entirely offline:
+The replay uses the Python 3 standard library. Use `curl` to download the
+original source from its owner, then run the replay offline:
 
 ```sh
 curl -L --fail 'https://huggingface.co/datasets/ibm-research/FailureSensorIQ/resolve/5f9a736201916597345285bb6e712e3b8f4f0cfe/failuresensoriq_standard/all.jsonl' -o /tmp/failuresensoriq-original.jsonl
