@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini Decision 2, Microsoft Decision‑1.1, and Gemini Decision 1 on FailureSensorIQ | Industrial Mind &amp; Code</title>
+  <meta name="description" content="On 487 FailureSensorIQ questions in both answer orders, Gemini Decision 2 matched 95.89% of reference answers, Microsoft Decision‑1.1 matched 95.07%, and Gemini Decision 1 matched 94.76%.">
+  <meta name="study-type" content="experiment">
+  <meta name="experiment-id" content="IMC-EXP-018">
+  <link rel="canonical" href="https://www.industrialmindandcode.ai/blog/gemini-decision-2-microsoft-decision-1-1.html">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
+    <main id="main">
+    <article class="article">
+      <h1>Gemini Decision 2, Microsoft Decision‑1.1, and Gemini Decision 1 on FailureSensorIQ</h1>
+      <p class="meta">Siddharth Srinivasan · December 2026 · IMC-EXP-018</p>
+
+      <h2>TL;DR</h2>
+      <p>On 487 industrial sensor–failure questions, Gemini Decision 2 matched the reference answers 95.89% of the time across both answer orders. Microsoft Decision‑1.1 scored 95.07%, and Gemini Decision 1 scored 94.76%. When the choices switched places, Decision 2 and Microsoft each changed their answer on eight questions per round. Gemini Decision 1 changed its answer on 25.</p>
+
+      <h2>Abstract</h2>
+      <p>A maintenance engineer weighing two sensors for a fault cares which sensor is useful. A model can also be influenced by which option appears first. In the original IMC-EXP-018 study, Gemini Decision 1 led a comparison with Microsoft Decision 1 and OpenAI Decisions. I returned to the same questions to compare Gemini Decision 2 with a fresh Gemini Decision 1 run and a separate Microsoft Decision‑1.1 run. <a href="https://www.industrialmindandcode.ai/blog/three-decision-models-failuresensoriq.html">Original three-model study</a></p>
+
+      <h2>The Questions</h2>
+      <p>How much did Gemini Decision 2 improve on Decision 1, and where did Microsoft Decision‑1.1 finish on the same questions? I also checked whether the models kept their choices across repeated runs and when the answer options traded places.</p>
+
+      <h2>The Models</h2>
+      <p>I tested Google’s <code>gemini-decision-1</code> and <code>gemini-decision-2</code>, and Microsoft’s <code>Microsoft-Decision-1.1</code>, version 1. Each model selected one of two choices through its provider’s native decision API. Within the Gemini comparison, the two versions received the same request for each question and order, with only the model ID changed.</p>
+
+      <h2>The Deployment Architecture</h2>
+      <p>The Gemini runs used the Google Gemini Developer API. The client tested both models and both orders in four-call blocks, one request at a time, balancing which combination went first. Microsoft Decision‑1.1 ran afterward through Azure AI Foundry in its own serial run. Each model completed five rounds in both answer orders, producing 4,870 scored selections per model and 14,610 in total. The six warm-up calls were excluded.</p>
+
+      <h2>The Dataset</h2>
+      <p>All three models saw the same 487 two-option, single-answer questions from IBM FailureSensorIQ. The questions cover relationships between sensors, equipment, and failure modes. Of those questions, 476 ask which option is irrelevant and 11 ask which is relevant. For the reversed version, I kept the labels A and B in place and swapped the answer text. Scoring followed the reference answer’s content. <a href="https://huggingface.co/datasets/ibm-research/FailureSensorIQ">IBM FailureSensorIQ</a></p>
+
+      <h2>The Analysis</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>Agreement with the reference answers. Each round included all 487 questions in each order.</caption>
+          <thead>
+            <tr><th scope="col">Measure</th><th scope="col">Gemini Decision 2</th><th scope="col">Microsoft Decision‑1.1</th><th scope="col">Gemini Decision 1</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Original order, per round</th><td>467/487 (95.89%)</td><td>464/487 (95.28%)</td><td>464/487 (95.28%)</td></tr>
+            <tr><th scope="row">Reversed order, per round</th><td>467/487 (95.89%)</td><td>462/487 (94.87%)</td><td>459/487 (94.25%)</td></tr>
+            <tr><th scope="row">Both orders, all five rounds</th><td>4,670/4,870 (95.89%)</td><td>4,630/4,870 (95.07%)</td><td>4,615/4,870 (94.76%)</td></tr>
+            <tr><th scope="row">Answers changed after reversal, per round</th><td>8</td><td>8</td><td>25</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Decision 2 finished 0.82 percentage points ahead of Microsoft Decision‑1.1 and 1.13 points ahead of Gemini Decision 1. Microsoft tied Gemini Decision 1 in the original order and got three more questions right per round in the reversed order. Between the two Gemini versions, Decision 2 alone was correct on 95 matched presentations. Decision 1 alone was correct on 40. Those totals include all five repetitions.</p>
+      <p>The median time from starting a request to parsing the result was about 450 ms for Gemini Decision 1 and 220 ms for Decision 2. Microsoft’s separate run included 73 transient failures, two increases in configured deployment capacity, and an operator pause. Its completion times reflect those conditions.</p>
+      <p>The recorded input usage and paid list rates imply about $0.065 for the scored Gemini Decision 1 calls and $0.057 for Decision 2. Known Microsoft usage implies about $0.016, with usage unavailable for 73 failed attempts. Actual invoices were unavailable for all three.</p>
+
+      <h2>The Inferences</h2>
+      <p>All three models repeated their choices across all five rounds of each order, including their errors. Decision 2 and Microsoft each changed eight choices when the options moved. For Decision 2, four changes improved the answer and four worsened it, so its accuracy stayed the same. For Microsoft, three improved and five worsened, so it lost two correct answers. Decision 2 missed 16 questions in both orders. Microsoft missed 20 and Gemini Decision 1 missed 13. A model can be consistent and still miss the same question each time.</p>
+
+      <h2>The Assumptions</h2>
+      <p>Accuracy here means agreement with the dataset’s released reference answers. Some questions reuse related stems, and most ask about irrelevance. Repeating the questions measures consistency on this set. It does not broaden the test to more equipment or operating conditions. The accuracy scores describe each model with its native API setup. The Gemini latency figures include network and service time as observed by the client.</p>
+
+      <h2>The Conclusion</h2>
+      <p>Gemini Decision 2 had the highest agreement on this benchmark. Microsoft Decision‑1.1 came within one percentage point and matched it on how often a choice changed when the options moved. If I were evaluating these APIs for a maintenance workflow, I’d test both answer orders and look closely at the missed questions that carry the most operational weight.</p>
+
+      <h2>Full Wrap</h2>
+      <p>The original study compared three providers. This follow-up revisited the same questions with two fresh Gemini runs and a separate Microsoft Decision‑1.1 run. The scores show how the three tested versions performed on the same questions. A field evaluation would need to show whether the differences carry over to decisions drawn from real maintenance cases.</p>
+      <p class="meta">Code, source pin and offline score replay.</p>
+      <div class="actions"><a href="https://github.com/SiddharthSrinivasan89/industrial-mind-and-code/tree/main/experiments/018-openai-decisions-failuresensoriq-binary487/decision-model-followup">Reproduce the reported scores on GitHub</a></div>
+    </article>
+    </main>
+    <footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer>
+  </div>
+</body>
+</html>
