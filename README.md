@@ -18,6 +18,7 @@ diagnostic accuracy, defect detection, false alarms, and output reliability.
 
 | Study | Public materials | Main result |
 |---|---|---|
+| IMC-EXP-027 · [Bullwhip V9](https://www.industrialmindandcode.ai/blog/bullwhip-v9-astra.html) | [Replay package](experiments/027-bullwhip-v9/) | Astra chose orders without the formula. The fixed rule kept upstream orders steadier and filled more demand with less inventory. |
 | IMC-EXP-026 · Bullwhip V8 | [Replay package](experiments/026-bullwhip-v8/) | Article withdrawn. The prompt supplied the replenishment formula, so the study did not test independent ordering without that formula. |
 | IMC-EXP-025 · [Wheel inspection in a physical AI simulation](https://www.industrialmindandcode.ai/blog/physical-ai-wheel-inspection.html) | Article and media | An Isaac Sim demonstration of camera-based wheel inspection and robot positioning. |
 | IMC-EXP-024 · [Testing NVIDIA Auto Ontology](https://www.industrialmindandcode.ai/blog/auto-ontology-plant-downtime.html) | [Experiment package](experiments/024-auto-ontology-downtime-retrieval/) | Auto Ontology scored 234/240 and plain-text search 231/240. The comparison did not establish an overall accuracy advantage. |

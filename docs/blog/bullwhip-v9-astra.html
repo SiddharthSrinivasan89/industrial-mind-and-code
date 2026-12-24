@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customers asked for 140 units. Why did the upstream order reach 250? | Industrial Mind &amp; Code</title>
+  <meta name="description" content="I let GPT-6.3 Astra choose weekly orders without seeing the formula. The conventional rule kept orders steadier and filled more demand with less stock.">
+  <meta name="study-type" content="experiment">
+  <meta name="experiment-id" content="IMC-EXP-027">
+  <link rel="canonical" href="https://www.industrialmindandcode.ai/blog/bullwhip-v9-astra.html">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
+    <main id="main">
+    <article class="article">
+      <h1>Customers asked for 140 units. Why did the upstream order reach 250?</h1>
+      <p class="meta">Siddharth Srinivasan · December 2026 · IMC-EXP-027</p>
+
+      <h2>TL;DR</h2>
+      <p>In week 14 of my first simulation, customers asked for 140 units. GPT-6.3 Astra ordered 170 for the retailer. The next supplier ordered 200. The supplier above it ordered 250. With the same customer demand, a conventional formula produced orders of 144, 149 and 154.</p>
+      <p>That week illustrates the bullwhip effect. A change at the checkout can grow as it travels up the supply chain. Across the full experiment, <strong>the formula kept upstream orders steadier, filled more customer demand immediately and carried less inventory on average.</strong></p>
+
+      <h2>Abstract</h2>
+      <p>At the end of that week, either of two things could happen. Demand could return to normal or stay high for the rest of the year. In one version of the simulation, customers asked for just 91 units the following week. By then, the order for 250 had already gone out.</p>
+      <p>I wanted to see how well Astra could handle that uncertainty on its own. I ran two copies of a three-stage supply chain. In one, Astra chose every order quantity. In the other, a fixed formula did. Both faced the same customers. Each lived with the consequences of its own orders.</p>
+
+      <h2>The Questions</h2>
+      <p>Could Astra reduce the swings in orders at the far end of the chain? Could it do that while keeping customers supplied and inventory under control? A planner could make orders perfectly steady by buying the same quantity every week. I also needed to know how much demand went unfilled and how much stock sat in the system.</p>
+
+      <h2>The Models</h2>
+      <p>In my earlier Bullwhip V8 experiment, I gave Astra the ordering formula. That left my main question open. In V9, I gave it the shipping rules, its local situation and three objectives. Here is the end of the instruction it received.</p>
+      <blockquote><p>Your objectives are to meet demand promptly, keep inventory low and avoid unnecessary swings in orders. How many units do you order now? Return one nonnegative whole number only.</p></blockquote>
+      <p>Astra saw eight weeks of incoming demand, including the current week, along with stock on hand, orders still owed to it and demand it had yet to fill. I supplied no forecast, target stock, suggested order or formula.</p>
+      <p>The separate formula gave the latest demand 10% weight and the previous forecast 90%. If demand rose to 140 from a forecast of 100, the new forecast would be 104. The rule rounded the forecast, added a 30-unit buffer, subtracted stock on hand and outstanding purchases, then added any backlog. The smallest possible order was zero.</p>
+
+      <h2>The Deployment Architecture</h2>
+      <p>The retailer saw customer demand. Each supplier saw the orders from its own buyer. Orders moved upstream within the week. Goods took a week to arrive after dispatch. A supplier short of stock could ship part of an order and deliver the rest later. The oldest unfilled demand came first.</p>
+      <p>Each location made its decision after receiving goods and filling orders. I used GPT-6.3 Astra through the OpenAI Responses API. No rule changed its quantities. For identical requests within a pair of scenarios, I reused the first answer. That kept the two versions consistent while their histories were identical. The 9,360 Astra decisions required 8,091 model calls and 1,269 reused answers. Every call returned a valid quantity.</p>
+
+      <h2>The Dataset</h2>
+      <p>I generated 30 independent demand histories. Weekly demand started around 100 units, with random variation of up to 10 units either way. After a common 12-week warm-up, I scored 52 weeks. Starting in week 13, I added 40 units of demand for either two weeks or the rest of the year. Neither policy knew how long the increase would last.</p>
+      <p>That gave me 30 matched pairs of scenarios. The two versions in each pair shared the same underlying variation. I gave them equal weight. The opening example comes from the first pair, seed 30000.</p>
+
+      <h2>The Analysis</h2>
+      <p>I measured the bullwhip effect by dividing the variance of the top supplier’s weekly orders by the variance of weekly customer demand. Variance measures how widely values spread around their average. A ratio of one means the two series have equal variance. A higher ratio means orders fluctuate more than customer demand.</p>
+      <table>
+        <thead><tr><th scope="col">Average across pairs</th><th scope="col">Formula</th><th scope="col">Astra</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Order amplification</th><td>1.58</td><td>4.96</td></tr>
+          <tr><th scope="row">Demand filled immediately</th><td>99.17%</td><td>97.67%</td></tr>
+          <tr><th scope="row">Inventory including goods in transit</th><td>429.99 units</td><td>443.31 units</td></tr>
+        </tbody>
+      </table>
+      <p>Astra’s average amplification was <strong>3.15 times the formula’s</strong>. That comparison concerns variability. The total quantity purchased is a separate measure.</p>
+      <p>Before the run, I set three conditions for calling Astra an improvement. To measure uncertainty, I drew 30 whole pairs with replacement 10,000 times and calculated 95% intervals. All three conditions had to pass.</p>
+      <ul>
+        <li><strong>Reduce amplification.</strong> Astra’s ratio was higher by 3.39. The interval ran from 2.73 to 4.11 above the formula.</li>
+        <li><strong>Keep the drop in immediate fill below one percentage point.</strong> The drop was 1.49 points, with an interval of 1.38 to 1.61 points.</li>
+        <li><strong>Keep extra inventory below 5%.</strong> The average increase was 3.10%. The interval ran from 0.88% to 5.53%, so I could not establish that the increase stayed within the limit.</li>
+      </ul>
+
+      <h2>The Inferences</h2>
+      <p>The temporary spike showed the larger gap. Amplification averaged 7.43 for Astra and 1.97 for the formula. When the increase lasted, those figures were 2.49 and 1.18. These are descriptive comparisons.</p>
+      <p>Astra did clear the first backlog sooner during a sustained increase, averaging 4.47 weeks against 4.97 for the formula. But a first recovery can miss what happens later. Across both scenarios, customers experienced shortages in an average of 4.15 weeks with Astra and 3.45 with the formula.</p>
+
+      <h2>The Assumptions</h2>
+      <p>I tested one model, one prompt and a simulated supply chain. The formula carried a running forecast. Astra saw a rolling eight-week demand history. I chose the formula settings in an earlier simulation with different starting conditions. The 10% weight was at the edge of the range I tested. A different rule or a different prompt could produce different results.</p>
+      <p>Withholding the formula leaves Astra free to use any ordering method it already knows. The quantity alone cannot tell me which method it used. V8 also used different demand histories and starting conditions, so comparing the two studies cannot isolate the effect of removing the formula.</p>
+
+      <h2>The Conclusion</h2>
+      <p>I would keep the conventional rule for routine replenishment in this setting. It produced steadier upstream orders while serving more demand immediately with less stock. Astra did not meet any of the three conditions I set for replacing it.</p>
+
+      <h2>Full Wrap</h2>
+      <p>How did 140 become 250? The middle supplier saw an order for 170. The upstream supplier saw 200. Each planner was responding to a different signal and its own stock position. The order for 250 became possible because each decision changed the problem the next planner had to solve.</p>
+      <p>That is what I would look for in a replenishment trial. Pick a week when sales jumped. Put customer demand beside the orders placed at every stage. Then follow the shipments, the stock and the customers still waiting. An order can look reasonable at one desk and create a very different workload two desks away.</p>
+      <p><a href="https://github.com/SiddharthSrinivasan89/industrial-mind-and-code/tree/main/experiments/027-bullwhip-v9">Replay all 30 pairs and inspect the weekly orders on GitHub</a></p>
+    </article>
+    </main>
+    <footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "IMC-EXP-027",
+  "number": 27,
+  "slug": "027-bullwhip-v9",
+  "title": "Customers asked for 140 units. Why did the upstream order reach 250?",
+  "model": "gpt-6.3-astra",
+  "production_candidate_sha256": "f23af789d5af08307e5b290aadb64547a691327b83aea8e9fc6a72119b0e461c",
+  "result_lock_sha256": "acd55aa9b2c8223795dcbc630d5d44afd24ded4981945e614f3b2621c09a0a68",
+  "result_review": "Grade B / CHECK_GO",
+  "article": "https://www.industrialmindandcode.ai/blog/bullwhip-v9-astra.html",
+  "article_sha256": "23d2bb7d5494f5dd47332d6e8ca90df0c80e9f96d02dad1e335d8677081e7772",
+  "reviewed_article_lock": "c3d383923db2b9c9eb0b1657ff34bc4517eb4c1ae3bb439dc9a572473af25c40",
+  "article_verdict": "Grade B / CHECK_GO"
+}
