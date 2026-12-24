@@ -3,9 +3,9 @@
   "number": 26,
   "slug": "026-bullwhip-v8",
   "title": "Can GPT-6.3 Astra beat a replenishment formula at reducing the bullwhip effect?",
-  "article": "https://www.industrialmindandcode.ai/blog/bullwhip-v8-astra.html",
   "model": "gpt-6.3-astra",
   "production_candidate_sha256": "15c4951153349e1e29e44db8fe91f9897fb47185431db75407562f867e703a49",
   "result_lock_sha256": "46c836109a93aa89a97a9d395a5e0339aade71bb02f2a98d733a992679f0934f",
-  "result_review": "Grade B / CHECK_GO"
+  "result_review": "Grade B / CHECK_GO",
+  "article_status": "withdrawn"
 }

@@ -18,7 +18,7 @@ diagnostic accuracy, defect detection, false alarms, and output reliability.
 
 | Study | Public materials | Main result |
 |---|---|---|
-| IMC-EXP-026 · [Can GPT-6.3 Astra beat a replenishment formula at reducing the bullwhip effect?](https://www.industrialmindandcode.ai/blog/bullwhip-v8-astra.html) | [Replay package](experiments/026-bullwhip-v8/) | Checked AI did not reduce upstream order amplification. Astra matched the reference formula in 8,095 of 8,100 distinct quantity requests. |
+| IMC-EXP-026 · Bullwhip V8 | [Replay package](experiments/026-bullwhip-v8/) | Article withdrawn. The prompt supplied the replenishment formula, so the study did not test independent ordering without that formula. |
 | IMC-EXP-025 · [Wheel inspection in a physical AI simulation](https://www.industrialmindandcode.ai/blog/physical-ai-wheel-inspection.html) | Article and media | An Isaac Sim demonstration of camera-based wheel inspection and robot positioning. |
 | IMC-EXP-024 · [Testing NVIDIA Auto Ontology](https://www.industrialmindandcode.ai/blog/auto-ontology-plant-downtime.html) | [Experiment package](experiments/024-auto-ontology-downtime-retrieval/) | Auto Ontology scored 234/240 and plain-text search 231/240. The comparison did not establish an overall accuracy advantage. |
 | IMC-EXP-018 · [Three Decision Models on Industrial Sensor–Failure Knowledge](https://www.industrialmindandcode.ai/blog/three-decision-models-failuresensoriq.html) | [Replay package](experiments/018-openai-decisions-failuresensoriq-binary487/) | Across both answer orders, Google Gemini scored 94.76%, Microsoft Decision-1 93.86%, and OpenAI Decisions 78.23%. |

@@ -1,6 +1,8 @@
 # IMC-EXP-026 · Bullwhip V8
 
-[Read my article](https://www.industrialmindandcode.ai/blog/bullwhip-v8-astra.html) · [Experiment index](../../README.md#experiment-index)
+[Experiment index](../../README.md#experiment-index)
+
+**Article withdrawn.** I supplied the reference formula and its settings to Astra. This experiment cannot establish how Astra would order using only the situation and business objectives.
 
 I tested whether GPT-6.3 Astra with a three-week inventory limit reduced upstream order amplification while preserving customer service and controlling inventory. The hypothesis was not supported. Direct quantity answers matched the reference rule in 8,095 of 8,100 distinct requests. The inventory limit never intervened.
 
