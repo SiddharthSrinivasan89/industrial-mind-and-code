@@ -1,0 +1,814 @@
+{
+  "seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    1020,
+    1021,
+    1022,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031
+  ],
+  "selected": {
+    "alpha": 0.1,
+    "safety": 30,
+    "eligible": 42,
+    "boundary": true
+  },
+  "grid": [
+    {
+      "alpha": 0.1,
+      "safety": 0,
+      "temporary": {
+        "amplification": 1.7793179884032153,
+        "fill": 0.9150539627700174,
+        "inventory": 312.8094951923077
+      },
+      "sustained": {
+        "amplification": 1.2574264903812595,
+        "fill": 0.8019870504110288,
+        "inventory": 399.40625
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 10,
+      "temporary": {
+        "amplification": 1.7789441284386625,
+        "fill": 0.9732381646409473,
+        "inventory": 337.06971153846155
+      },
+      "sustained": {
+        "amplification": 1.2612879409530924,
+        "fill": 0.9142598946438607,
+        "inventory": 414.90564903846155
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 20,
+      "temporary": {
+        "amplification": 1.7782254800643014,
+        "fill": 0.9853889489978777,
+        "inventory": 365.99459134615387
+      },
+      "sustained": {
+        "amplification": 1.2634573541412486,
+        "fill": 0.9630802768728731,
+        "inventory": 438.68810096153845
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 30,
+      "temporary": {
+        "amplification": 1.773234597720191,
+        "fill": 0.9945858380915126,
+        "inventory": 395.2121394230769
+      },
+      "sustained": {
+        "amplification": 1.264185970301221,
+        "fill": 0.9874919145298633,
+        "inventory": 465.65685096153845
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 40,
+      "temporary": {
+        "amplification": 1.7757947628406134,
+        "fill": 0.998760254900444,
+        "inventory": 424.93569711538464
+      },
+      "sustained": {
+        "amplification": 1.2679495603945676,
+        "fill": 0.9982676374072601,
+        "inventory": 494.4098557692308
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 50,
+      "temporary": {
+        "amplification": 1.7760125382956669,
+        "fill": 0.999988138166635,
+        "inventory": 454.9657451923077
+      },
+      "sustained": {
+        "amplification": 1.2701379172261844,
+        "fill": 0.9999907939313596,
+        "inventory": 524.3485576923077
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 60,
+      "temporary": {
+        "amplification": 1.7758397923858635,
+        "fill": 1.0,
+        "inventory": 485.12439903846155
+      },
+      "sustained": {
+        "amplification": 1.2724163364967722,
+        "fill": 1.0,
+        "inventory": 554.5012019230769
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 70,
+      "temporary": {
+        "amplification": 1.7718187239667424,
+        "fill": 1.0,
+        "inventory": 515.2830528846154
+      },
+      "sustained": {
+        "amplification": 1.2726894993632594,
+        "fill": 1.0,
+        "inventory": 584.6664663461538
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 80,
+      "temporary": {
+        "amplification": 1.7740851326619522,
+        "fill": 1.0,
+        "inventory": 545.4429086538462
+      },
+      "sustained": {
+        "amplification": 1.2766141567410814,
+        "fill": 1.0,
+        "inventory": 614.828125
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 90,
+      "temporary": {
+        "amplification": 1.7761503414780335,
+        "fill": 1.0,
+        "inventory": 575.5889423076923
+      },
+      "sustained": {
+        "amplification": 1.279247094354056,
+        "fill": 1.0,
+        "inventory": 644.9819711538462
+      }
+    },
+    {
+      "alpha": 0.1,
+      "safety": 100,
+      "temporary": {
+        "amplification": 1.7757191871092959,
+        "fill": 1.0,
+        "inventory": 605.7457932692307
+      },
+      "sustained": {
+        "amplification": 1.2795077168720472,
+        "fill": 1.0,
+        "inventory": 675.1454326923077
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 0,
+      "temporary": {
+        "amplification": 4.800774677907345,
+        "fill": 0.8958630132941118,
+        "inventory": 314.44290865384613
+      },
+      "sustained": {
+        "amplification": 1.8232784947819554,
+        "fill": 0.8869684613120942,
+        "inventory": 403.2620192307692
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 10,
+      "temporary": {
+        "amplification": 4.8014140158847045,
+        "fill": 0.9710682846430827,
+        "inventory": 336.82872596153845
+      },
+      "sustained": {
+        "amplification": 1.8241968301982998,
+        "fill": 0.9616147883974013,
+        "inventory": 423.52163461538464
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 20,
+      "temporary": {
+        "amplification": 4.800913191480012,
+        "fill": 0.9846067439841275,
+        "inventory": 365.4645432692308
+      },
+      "sustained": {
+        "amplification": 1.8245551480430835,
+        "fill": 0.9799274297105565,
+        "inventory": 451.13882211538464
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 30,
+      "temporary": {
+        "amplification": 4.801842855523634,
+        "fill": 0.9938139983459559,
+        "inventory": 394.53365384615387
+      },
+      "sustained": {
+        "amplification": 1.8253027176691758,
+        "fill": 0.9908938754724066,
+        "inventory": 479.70913461538464
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 40,
+      "temporary": {
+        "amplification": 4.802606708012459,
+        "fill": 0.9983873659357185,
+        "inventory": 424.0751201923077
+      },
+      "sustained": {
+        "amplification": 1.8264066063415594,
+        "fill": 0.9976148598945125,
+        "inventory": 508.83653846153845
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 50,
+      "temporary": {
+        "amplification": 4.803592600823734,
+        "fill": 0.9999704159682482,
+        "inventory": 453.92127403846155
+      },
+      "sustained": {
+        "amplification": 1.8267910083418593,
+        "fill": 0.9999770273734948,
+        "inventory": 538.5348557692307
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 60,
+      "temporary": {
+        "amplification": 4.804255336949749,
+        "fill": 1.0,
+        "inventory": 483.921875
+      },
+      "sustained": {
+        "amplification": 1.8271421423683107,
+        "fill": 1.0,
+        "inventory": 568.5354567307693
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 70,
+      "temporary": {
+        "amplification": 4.802192502849259,
+        "fill": 1.0,
+        "inventory": 513.9236778846154
+      },
+      "sustained": {
+        "amplification": 1.8274097229300992,
+        "fill": 1.0,
+        "inventory": 598.5372596153846
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 80,
+      "temporary": {
+        "amplification": 4.802439525888438,
+        "fill": 1.0,
+        "inventory": 543.9278846153846
+      },
+      "sustained": {
+        "amplification": 1.8278858141880263,
+        "fill": 1.0,
+        "inventory": 628.5414663461538
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 90,
+      "temporary": {
+        "amplification": 4.800548688356931,
+        "fill": 1.0,
+        "inventory": 573.9320913461538
+      },
+      "sustained": {
+        "amplification": 1.8277221908782189,
+        "fill": 1.0,
+        "inventory": 658.5456730769231
+      }
+    },
+    {
+      "alpha": 0.3,
+      "safety": 100,
+      "temporary": {
+        "amplification": 4.8014436297789205,
+        "fill": 1.0,
+        "inventory": 603.9356971153846
+      },
+      "sustained": {
+        "amplification": 1.8283301116404276,
+        "fill": 1.0,
+        "inventory": 688.5492788461538
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 0,
+      "temporary": {
+        "amplification": 11.820561453259982,
+        "fill": 0.86751356159337,
+        "inventory": 317.37259615384613
+      },
+      "sustained": {
+        "amplification": 3.281328200990483,
+        "fill": 0.8856425433341535,
+        "inventory": 406.50240384615387
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 10,
+      "temporary": {
+        "amplification": 11.82041477740984,
+        "fill": 0.9666789302909329,
+        "inventory": 337.3058894230769
+      },
+      "sustained": {
+        "amplification": 3.281407581216129,
+        "fill": 0.966906030274787,
+        "inventory": 425.87319711538464
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 20,
+      "temporary": {
+        "amplification": 11.82041477740984,
+        "fill": 0.9839395165511254,
+        "inventory": 365.55709134615387
+      },
+      "sustained": {
+        "amplification": 3.281407581216129,
+        "fill": 0.981896484253907,
+        "inventory": 453.91646634615387
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 30,
+      "temporary": {
+        "amplification": 11.820370771271548,
+        "fill": 0.9930440255366554,
+        "inventory": 394.6340144230769
+      },
+      "sustained": {
+        "amplification": 3.281396298061012,
+        "fill": 0.9907675638709962,
+        "inventory": 482.7578125
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 40,
+      "temporary": {
+        "amplification": 11.821093934754176,
+        "fill": 0.9980333340967228,
+        "inventory": 424.1280048076923
+      },
+      "sustained": {
+        "amplification": 3.2816161541532534,
+        "fill": 0.9968665280787752,
+        "inventory": 511.9609375
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 50,
+      "temporary": {
+        "amplification": 11.821093934754176,
+        "fill": 0.9998993094777954,
+        "inventory": 453.9387019230769
+      },
+      "sustained": {
+        "amplification": 3.2816161541532534,
+        "fill": 0.9998711173688496,
+        "inventory": 541.5685096153846
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 60,
+      "temporary": {
+        "amplification": 11.82063266588784,
+        "fill": 1.0,
+        "inventory": 483.9284855769231
+      },
+      "sustained": {
+        "amplification": 3.2816104145743217,
+        "fill": 1.0,
+        "inventory": 571.5516826923077
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 70,
+      "temporary": {
+        "amplification": 11.820124539052724,
+        "fill": 1.0,
+        "inventory": 513.9278846153846
+      },
+      "sustained": {
+        "amplification": 3.2813257451274476,
+        "fill": 1.0,
+        "inventory": 601.5510817307692
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 80,
+      "temporary": {
+        "amplification": 11.819441061680083,
+        "fill": 1.0,
+        "inventory": 543.9272836538462
+      },
+      "sustained": {
+        "amplification": 3.281117099930261,
+        "fill": 1.0,
+        "inventory": 631.5504807692307
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 90,
+      "temporary": {
+        "amplification": 11.819698925422236,
+        "fill": 1.0,
+        "inventory": 573.9266826923077
+      },
+      "sustained": {
+        "amplification": 3.28119824354197,
+        "fill": 1.0,
+        "inventory": 661.5498798076923
+      }
+    },
+    {
+      "alpha": 0.5,
+      "safety": 100,
+      "temporary": {
+        "amplification": 11.820008332505477,
+        "fill": 1.0,
+        "inventory": 603.9266826923077
+      },
+      "sustained": {
+        "amplification": 3.2811766198675483,
+        "fill": 1.0,
+        "inventory": 691.5498798076923
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 0,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 0.825107028782893,
+        "inventory": 322.95913461538464
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 0.8580567024713562,
+        "inventory": 411.54447115384613
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 10,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 0.9532694953422408,
+        "inventory": 339.89242788461536
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 0.9580780267420507,
+        "inventory": 428.40384615384613
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 20,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 0.9821931431736183,
+        "inventory": 366.9609375
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 0.9810887396241303,
+        "inventory": 455.39903846153845
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 30,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 0.9915428487121145,
+        "inventory": 396.01322115384613
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 0.9899915852538826,
+        "inventory": 484.23677884615387
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 40,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 0.9974108802585779,
+        "inventory": 425.4188701923077
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 0.9958732757996549,
+        "inventory": 513.46875
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 50,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 0.9997688167243499,
+        "inventory": 455.1796875
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 0.9994105759486271,
+        "inventory": 543.0066105769231
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 60,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 1.0,
+        "inventory": 485.15625
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 1.0,
+        "inventory": 572.9296875
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 70,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 1.0,
+        "inventory": 515.15625
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 1.0,
+        "inventory": 602.9296875
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 80,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 1.0,
+        "inventory": 545.15625
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 1.0,
+        "inventory": 632.9296875
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 90,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 1.0,
+        "inventory": 575.15625
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 1.0,
+        "inventory": 662.9296875
+      }
+    },
+    {
+      "alpha": 0.7,
+      "safety": 100,
+      "temporary": {
+        "amplification": 26.751563364342786,
+        "fill": 1.0,
+        "inventory": 605.15625
+      },
+      "sustained": {
+        "amplification": 7.380015953234658,
+        "fill": 1.0,
+        "inventory": 692.9296875
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 0,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 0.772479559218003,
+        "inventory": 331.8635817307692
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 0.8079152565164975,
+        "inventory": 420.13521634615387
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 10,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 0.9225714089123117,
+        "inventory": 346.4777644230769
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 0.9275546041025093,
+        "inventory": 434.33653846153845
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 20,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 0.976776538447408,
+        "inventory": 370.9561298076923
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 0.9757244858655706,
+        "inventory": 458.0192307692308
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 30,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 0.98923774326665,
+        "inventory": 399.69290865384613
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 0.9883687783642677,
+        "inventory": 486.36778846153845
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 40,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 0.9959098606165077,
+        "inventory": 429.0168269230769
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 0.9944513749474619,
+        "inventory": 515.5733173076923
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 50,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 0.9994904176312346,
+        "inventory": 458.65384615384613
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 0.9984670259541494,
+        "inventory": 545.0486778846154
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 60,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 1.0,
+        "inventory": 488.60216346153845
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 0.9998894879322674,
+        "inventory": 574.8629807692307
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 70,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 1.0,
+        "inventory": 518.6021634615385
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 1.0,
+        "inventory": 604.8485576923077
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 80,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 1.0,
+        "inventory": 548.6021634615385
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 1.0,
+        "inventory": 634.8485576923077
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 90,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 1.0,
+        "inventory": 578.6021634615385
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 1.0,
+        "inventory": 664.8485576923077
+      }
+    },
+    {
+      "alpha": 0.9,
+      "safety": 100,
+      "temporary": {
+        "amplification": 61.03720698859944,
+        "fill": 1.0,
+        "inventory": 608.6021634615385
+      },
+      "sustained": {
+        "amplification": 18.92923080592543,
+        "fill": 1.0,
+        "inventory": 694.8485576923077
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can GPT-6.3 Astra beat a replenishment formula at reducing the bullwhip effect? | Industrial Mind &amp; Code</title>
+  <meta name="description" content="I gave Astra the ordering formula and let it choose the quantity. It matched the formula in 8,095 of 8,100 distinct answers.">
+  <meta name="study-type" content="experiment">
+  <meta name="experiment-id" content="IMC-EXP-026">
+  <link rel="canonical" href="https://www.industrialmindandcode.ai/blog/bullwhip-v8-astra.html">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header class="site-header"><a class="brand" href="../index.html">Industrial Mind &amp; Code</a><nav class="site-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../blog/index.html" aria-current="page">Articles</a><a href="../index.html#about">About</a></nav></header>
+    <main id="main">
+    <article class="article">
+      <h1>Can GPT-6.3 Astra beat a replenishment formula at reducing the bullwhip effect?</h1>
+      <p class="meta">Siddharth Srinivasan · December 2026 · IMC-EXP-026</p>
+
+      <h2>TL;DR</h2>
+      <p>I gave Astra the ordering formula and let it choose the quantity. It matched the formula in 8,095 of 8,100 distinct answers. <strong>In my simulation, the conventional formula held its ground.</strong> Adding Astra and an inventory check left customer service unchanged and did not reduce swings in upstream orders.</p>
+
+      <h2>Abstract</h2>
+      <p>Imagine selling about 100 units a week. For two weeks, customers buy about 140. How many units would you order tonight?</p>
+      <p>If the surge ends tomorrow, extra stock could sit on the shelf. If it lasts, customers could be left waiting. And your supplier has a problem of its own. It sees what you order, which may vary more than what your customers buy. When those swings grow as orders travel up the supply chain, that’s the bullwhip effect.</p>
+      <p>In Bullwhip V8, I tested a conventional formula and an AI planner against the same customer demand histories. I tracked what happened to orders, shipments, inventory and customers waiting for stock.</p>
+
+      <h2>The Questions</h2>
+      <p>Could an AI planner with an inventory limit keep upstream orders steadier than a conventional formula while maintaining service and controlling stock? Would the limit ever change a decision? And what would happen if I let the model choose how quickly the forecast reacted to new demand?</p>
+
+      <h2>The Models</h2>
+      <p>I tuned a conventional ordering formula on separate simulations. It gave the latest week’s demand a 10% weight and the previous forecast a 90% weight. It aimed to cover one week of forecast demand plus 30 safety units, counting stock already on order and accounting for unfilled obligations.</p>
+      <p>Suppose the previous forecast was 100 and the latest demand was 140. The forecast would rise to 104. Add 30 safety units and the target becomes 134. If the planner already has 40 units on hand and 60 on order, with no backlog, it orders <strong>34 units</strong>.</p>
+      <p>I gave GPT-6.3 Astra the same formula and settings in the prompt. It could choose its own quantity. In a separate policy, Astra chose a forecasting weight from 10%, 30%, 50%, 70% or 90%, and the formula calculated the quantity.</p>
+
+      <h2>The Deployment Architecture</h2>
+      <p>I ran a weekly simulation with three tiers. A retailer ordered from a supplier, who ordered from an upstream supplier. Each tier filled older obligations first. Orders moved upstream within the week. Only goods actually dispatched arrived the following week.</p>
+      <p>I called Astra through the OpenAI Responses API. Each tier saw its last eight weeks of incoming demand, current stock, open orders and backlog. I kept future demand and the type of surge hidden. Within each pair of simulations, I reused the answer whenever the exact same request came up again.</p>
+      <p>I ran five policies. Alongside the formula, direct AI orders and AI-selected forecasting weights, I tested both the formula and direct AI orders with an inventory limit. If a proposed order would push the inventory position above three weeks of recent average demand, the check substituted the conventional order, reduced as needed to fit the remaining space.</p>
+
+      <h2>The Dataset</h2>
+      <p>I generated 30 pairs of demand histories. Each pair shared the same weekly fluctuations around 100 units. In week 13, demand rose by 40 units. In one history the increase lasted two weeks. In the other it continued through week 52. The histories looked identical through week 14.</p>
+      <p>Each policy started from the same conditions after a 12-week warm-up. The 60 histories were separate from the data I used to tune the formula and determine the sample size.</p>
+
+      <h2>The Analysis</h2>
+      <p>I divided the variance of orders at the most upstream tier by the variance of customer demand. Variance measures how much a series fluctuates around its average. A ratio of 1 means the two series have equal variance. Lower ratios mean steadier upstream orders for the same customer demand.</p>
+      <div class="table-scroll" role="region" aria-label="Policy results" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Ordering policy</th><th scope="col">Variance ratio</th><th scope="col">Units filled immediately</th><th scope="col">Mean inventory, units</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Formula</th><td>1.522</td><td>99.10%</td><td>430.86</td></tr>
+            <tr><th scope="row">Formula with limit</th><td>1.522</td><td>99.10%</td><td>430.86</td></tr>
+            <tr><th scope="row">Astra orders</th><td>1.529</td><td>99.10%</td><td>430.88</td></tr>
+            <tr><th scope="row">Astra orders with limit</th><td>1.529</td><td>99.10%</td><td>430.88</td></tr>
+            <tr><th scope="row">Astra sets forecast weight</th><td>7.071</td><td>99.32%</td><td>442.77</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For checked AI orders to win, I required lower amplification, less than a one percentage point loss in immediate fill and less than a 5% increase in inventory, including goods in transit. I applied all three tests to 95% intervals calculated by resampling whole pairs 10,000 times.</p>
+      <p>Service and inventory passed. Amplification did not. The checked AI ratio minus the formula’s ratio averaged +0.00696, with an interval from 0 to +0.01977. I needed the entire interval below zero to claim an improvement. It also includes zero, so I cannot conclude that Astra increased amplification.</p>
+
+      <h2>The Inferences</h2>
+      <p>The most revealing number for me was five. That’s how many distinct quantity answers differed from the formula. All five were larger orders at the most upstream tier soon after demand rose. Across the 30 pairs, checked AI tied the formula on amplification in 27 and had higher amplification in three.</p>
+      <p>The inventory limit never changed an order. That leaves open what it would do in a supply chain where planners regularly order more than the limit allows.</p>
+      <p>Letting Astra change the forecasting weight gave customers fewer weeks with shortages, averaging 2.52 versus 3.63. The first backlog after the shock also cleared sooner, in 2.68 weeks versus 3.55. Yet the whole chain accumulated more unfilled demand over time, averaging 216 versus 152 unit-weeks. One unit waiting one week counts as one unit-week.</p>
+      <p>The difference in order swings was largest when the surge ended quickly. In that scenario the variance ratio was 11.217 with AI-selected weights and 1.784 with the conventional formula. During the lasting increase, the ratios were 2.924 and 1.260. These are descriptive comparisons.</p>
+
+      <h2>The Assumptions</h2>
+      <p>The prompt showed Astra the formula. This experiment tells me how often it chose to depart from a known rule. It cannot tell me whether it would have discovered the rule on its own.</p>
+      <p>The conventional policy was the best eligible choice within my tuning grid. Its 10% weight was the lowest option I tested in that grid. Exploratory checks on tuning data found lower amplification at smaller weights. The sizing pilot also saw very few departures from the formula, which limits confidence in how reliably the study could detect a benefit if the policies behaved differently.</p>
+
+      <h2>The Conclusion</h2>
+      <p>For this ordering task, I would keep the conventional formula. It delivered the same immediate service as checked AI with nearly identical inventory, and Astra did not reduce the bullwhip effect.</p>
+
+      <h2>Full Wrap</h2>
+      <p>The original problem was deciding what to order after two weeks of unusual sales. The useful question for a planner is when to override the rule already in place. I would start by recording those exceptions and following each one through to shipments, shortages and stock. In this experiment, 8,100 distinct quantity decisions left just five exceptions to investigate.</p>
+      <p><a href="https://github.com/SiddharthSrinivasan89/industrial-mind-and-code/tree/main/experiments/026-bullwhip-v8">Replay the experiment and inspect the ordering decisions on GitHub</a></p>
+    </article>
+    </main>
+    <footer class="site-footer">Industrial Mind &amp; Code · Independent academic research by Siddharth Srinivasan.<br>Views are my own and do not represent my employer or any model or service provider.</footer>
+  </div>
+</body>
+</html>

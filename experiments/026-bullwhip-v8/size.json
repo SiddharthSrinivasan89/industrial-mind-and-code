@@ -1,0 +1,1 @@
+{"decision_slots":28080,"estimates":{"amplification":{"distance":0.1,"n":1,"sd":0.013530732176814131},"fill":{"distance":0.01,"n":0,"sd":0.0},"inventory":{"distance":21.602724358974356,"n":1,"sd":0.1542219786745457}},"first_seed":10000,"last_seed":10029,"pairs":30}
